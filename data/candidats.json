@@ -1897,6 +1897,10 @@
     "precisions": [],
     "liens_officiels": [
       {
+        "libelle": "Site de campagne",
+        "url": "https://www.dupontaignan.fr/"
+      },
+      {
         "libelle": "Site de Debout la France",
         "url": "https://www.debout-la-france.fr/"
       }
@@ -4397,6 +4401,10 @@
     ],
     "liens_officiels": [
       {
+        "libelle": "Site de campagne",
+        "url": "https://marinelepen.com/"
+      },
+      {
         "libelle": "Site du Rassemblement national",
         "url": "https://rassemblementnational.fr"
       }
@@ -5827,6 +5835,10 @@
       }
     ],
     "liens_officiels": [
+      {
+        "libelle": "Site de campagne « Avec Retailleau »",
+        "url": "https://www.avecretailleau.fr/"
+      },
       {
         "libelle": "Site des Républicains",
         "url": "https://republicains.fr"
@@ -8243,7 +8255,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne « La France qu’on veut »",
+        "url": "https://www.riner2027.fr/"
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "photo": null,
     "biographie": {
