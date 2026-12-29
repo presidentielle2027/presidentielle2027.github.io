@@ -52,7 +52,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
               type="checkbox"
               checked={masquerVides}
               onChange={(e) => setMasquerVides(e.target.checked)}
-              className="size-4.5 rounded border-encre-400"
+              className="size-5 shrink-0 rounded border-encre-400"
             />
             Masquer ceux sans position relevée
           </label>
@@ -62,7 +62,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                 type="checkbox"
                 checked={masquerNonEngages}
                 onChange={(e) => setMasquerNonEngages(e.target.checked)}
-                className="size-4.5 rounded border-encre-400"
+                className="size-5 shrink-0 rounded border-encre-400"
               />
               Masquer les pressentis et les retraits ({horsLice})
             </label>

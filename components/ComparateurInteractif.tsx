@@ -102,13 +102,13 @@ export default function ComparateurInteractif({
           {selectionnes.map((candidat) => (
             <span
               key={candidat.id}
-              className="inline-flex items-center gap-2 rounded-full bg-encre-100 py-1 pl-2.5 pr-1.5 text-sm dark:bg-encre-800"
+              className="inline-flex items-center gap-2 rounded-full bg-encre-100 pl-3.5 pr-0.5 text-sm dark:bg-encre-800"
             >
               {nomComplet(candidat)}
               <button
                 type="button"
                 onClick={() => setSelection(selection.filter((id) => id !== candidat.id))}
-                className="grid size-7 place-items-center rounded-full text-encre-600 hover:bg-encre-200 hover:text-encre-900 dark:text-encre-300 dark:hover:bg-encre-700 dark:hover:text-encre-100"
+                className="grid size-10 place-items-center rounded-full text-encre-600 hover:bg-encre-200 hover:text-encre-900 dark:text-encre-300 dark:hover:bg-encre-700 dark:hover:text-encre-100"
                 aria-label={`Retirer ${nomComplet(candidat)} de la comparaison`}
               >
                 <span aria-hidden="true">✕</span>
@@ -124,7 +124,7 @@ export default function ComparateurInteractif({
               onChange={(e) => {
                 if (e.target.value !== '') setSelection([...selection, e.target.value]);
               }}
-              className="min-h-11 w-full min-w-0 rounded-md border border-encre-300 bg-white px-2.5 py-2 text-sm disabled:opacity-50 sm:min-h-0 sm:w-auto sm:py-1.5 dark:border-encre-700 dark:bg-nuit-clair"
+              className="min-h-11 w-full min-w-0 rounded-md border border-encre-300 bg-white px-2.5 py-2 text-base disabled:opacity-50 sm:w-auto sm:text-sm dark:border-encre-700 dark:bg-nuit-clair"
             >
               <option value="">
                 {complet ? `Maximum ${MAX_CANDIDATS} candidats` : '+ Ajouter un candidat'}
@@ -158,7 +158,7 @@ export default function ComparateurInteractif({
                 type="checkbox"
                 checked={masquerVides}
                 onChange={(e) => setMasquerVides(e.target.checked)}
-                className="size-4.5 rounded border-encre-400"
+                className="size-5 shrink-0 rounded border-encre-400"
               />
               Masquer les thèmes sans aucune position
             </label>

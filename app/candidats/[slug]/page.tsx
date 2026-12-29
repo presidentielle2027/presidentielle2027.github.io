@@ -266,7 +266,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
           /* Replié au-delà de quelques noms : cinquante-quatre soutiens
              repoussaient tout le reste de la fiche hors de l'écran. */
           <details open={candidat.soutiens.length <= 8}>
-            <summary className="cursor-pointer text-sm text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100">
+            <summary className="cursor-pointer py-2.5 text-sm text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100">
               Afficher les {candidat.soutiens.length} soutiens recensés
             </summary>
             <ul className="mt-3 space-y-2">

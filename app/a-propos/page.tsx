@@ -35,7 +35,7 @@ export default function PageAPropos() {
             href={DEPOT}
             target="_blank"
             rel="noopener noreferrer"
-            className="lien"
+            className="lien break-words"
           >
             github.com/presidentielle2027/presidentielle2027.github.io
             <span aria-hidden="true"> ↗</span>

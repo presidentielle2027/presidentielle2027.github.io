@@ -278,7 +278,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
                           {membres.length > 1 && (
                             <Link
                               href={`/candidats/${proposition.candidat_id}/#${proposition.theme_id}`}
-                              className="text-sm font-medium underline-offset-2 hover:underline"
+                              className="inline-block py-1.5 text-sm font-medium underline-offset-2 hover:underline"
                             >
                               {candidat ? nomComplet(candidat) : proposition.candidat_id}
                             </Link>

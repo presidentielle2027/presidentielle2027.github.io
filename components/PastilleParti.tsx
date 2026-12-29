@@ -39,7 +39,7 @@ export default function PastilleParti({
       {lien ? (
         <Link
           href={`/partis/${parti.id}/`}
-          className="inline-flex items-center gap-1.5 rounded underline decoration-encre-400 underline-offset-2 hover:decoration-encre-900 dark:decoration-encre-500 dark:hover:decoration-encre-200"
+          className="inline-flex min-h-7 items-center gap-1.5 rounded underline decoration-encre-400 underline-offset-2 hover:decoration-encre-900 dark:decoration-encre-500 dark:hover:decoration-encre-200"
         >
           {contenu}
         </Link>

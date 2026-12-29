@@ -195,7 +195,7 @@ export default function Questionnaire({
             Ils compteront double. Vous pouvez n’en choisir aucun.
           </p>
         </div>
-        <div role="group" aria-label="Thèmes prioritaires" className="grid gap-2.5 sm:grid-cols-2">
+        <div role="group" aria-label="Thèmes prioritaires" className="grid grid-cols-2 gap-2.5">
           {themes.map((theme) => {
             const choisi = prioritaires.includes(theme.id);
             return (

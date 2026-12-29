@@ -6,6 +6,8 @@ import { usePathname } from 'next/navigation';
 export interface LienNav {
   href: string;
   libelle: string;
+  /** Libellé abrégé, pour la barre du bas sur téléphone. */
+  court?: string;
 }
 
 /**
@@ -15,7 +17,7 @@ export interface LienNav {
  * repère, on ne sait plus d'où l'on vient. La marque est portée par le texte
  * et par `aria-current`, jamais par la seule couleur.
  */
-function estCourant(chemin: string, href: string) {
+export function estCourant(chemin: string, href: string) {
   return chemin === href || chemin.startsWith(href);
 }
 
@@ -56,11 +58,10 @@ export default function NavigationPrincipale({
   }
 
   return (
-    <nav aria-label="Navigation principale" className="lg:hidden">
+    <nav aria-label="Navigation principale" className="hidden sm:block lg:hidden">
       {/*
-        La barre de défilement est masquée, et les sept pastilles ne tiennent
-        pas sur un écran de téléphone : la dernière était coupée sans que rien
-        n'indique qu'on pouvait faire défiler. Le dégradé du bord droit le dit.
+        Tablettes seulement : sur téléphone, les dernières rubriques sortaient de
+        l'écran, et c'est BarreMobile qui les porte toutes.
       */}
       <ul className="sans-barre-defilement indice-defilement -mx-4 flex gap-1 overflow-x-auto px-4 pb-2 sm:-mx-6 sm:px-6">
         {liens.map((lien) => {

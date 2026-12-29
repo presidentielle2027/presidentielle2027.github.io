@@ -70,7 +70,7 @@ export default function ChoixTheme() {
       aria-pressed={theme === 'sombre'}
       aria-label={theme === 'sombre' ? 'Passer au thème clair' : 'Passer au thème sombre'}
       title={theme === 'sombre' ? 'Thème clair' : 'Thème sombre'}
-      className="grid size-9 shrink-0 place-items-center rounded-full border border-white/25 bg-white/10 text-white transition-colors hover:border-white/50 hover:bg-white/20 active:scale-95 motion-safe:transition-transform"
+      className="grid size-11 shrink-0 lg:size-10 place-items-center rounded-full border border-white/25 bg-white/10 text-white transition-colors hover:border-white/50 hover:bg-white/20 active:scale-95 motion-safe:transition-transform"
     >
       {monte && theme === 'sombre' ? <IconeSoleil /> : <IconeLune />}
     </button>

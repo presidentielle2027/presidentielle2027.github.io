@@ -227,7 +227,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                 )}
 
                 <details className="group mt-3.5">
-                  <summary className="inline-flex cursor-pointer items-center gap-1.5 text-sm text-encre-600 transition-colors hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100">
+                  <summary className="inline-flex min-h-10 cursor-pointer items-center gap-1.5 text-sm text-encre-600 transition-colors hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100">
                     <span aria-hidden="true" className="transition-transform group-open:rotate-90">
                       ›
                     </span>
@@ -245,7 +245,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                           <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                             <Link
                               href={`/candidats/${proposition.candidat_id}/#${proposition.theme_id}`}
-                              className="text-sm font-medium underline-offset-2 hover:underline"
+                              className="inline-block py-1.5 text-sm font-medium underline-offset-2 hover:underline"
                             >
                               {candidat ? nomComplet(candidat) : proposition.candidat_id}
                             </Link>

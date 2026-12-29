@@ -50,7 +50,7 @@ export default function ParcoursCandidat({ jalons }: { jalons: Jalon[] }) {
 
       {anciens.length > 0 && (
         <details className="group">
-          <summary className="cursor-pointer text-sm text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100">
+          <summary className="cursor-pointer py-2.5 text-sm text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100">
             {anciens.length === 1
               ? 'Afficher la fonction antérieure'
               : `Afficher les ${anciens.length} fonctions antérieures`}

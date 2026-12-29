@@ -109,6 +109,19 @@
     scroll-margin-top: 6rem;
   }
 
+  /* Un élément atteint au clavier ne se cache ni sous l'en-tête, ni sous la
+     barre du bas. */
+  html {
+    scroll-padding-block: 1rem 4.5rem;
+  }
+
+  /* Téléphone tenu à l'horizontale : l'en-tête fixe mangeait un quart de l'écran. */
+  @media (height <= 30rem) {
+    .entete {
+      position: static !important;
+    }
+  }
+
   /* Anneau de focus visible et contrasté sur les deux thèmes. */
   :focus-visible {
     outline: 2px solid var(--color-primaire);
@@ -613,6 +626,15 @@
 
 @utility zone-sure-bas {
   padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Le pied de page s'arrête au-dessus de la barre de navigation du téléphone. */
+@utility pied-de-page {
+  padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
+
+  @media (width >= 40rem) {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
 }
 
 /* Rangée défilante sans barre visible (navigation sur mobile). */

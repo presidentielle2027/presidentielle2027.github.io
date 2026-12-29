@@ -55,7 +55,7 @@ export default async function PageQuestion({ params }: Params) {
 
       {muets.length > 0 && (
         <details className="carte p-4 text-sm">
-          <summary className="cursor-pointer font-medium">
+          <summary className="cursor-pointer py-2 font-medium">
             Non communiqué : {muets.length} {pluriel(muets.length, 'candidat', 'candidats')}
           </summary>
           <p className="mt-2 leading-relaxed text-encre-600 dark:text-encre-400">

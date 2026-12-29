@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import BarreMobile from './BarreMobile';
 import ChoixTheme from './ChoixTheme';
 import NavigationPrincipale from './NavigationPrincipale';
 import RechercheGlobale from './RechercheGlobale';
@@ -6,7 +7,7 @@ import { questionnaireActif } from '@/lib/test';
 
 /** Cinq entrées au plus. Les pages de référence sont dans le pied de page. */
 const LIENS = [
-  { href: '/pour-ou-contre/', libelle: 'Pour ou contre' },
+  { href: '/pour-ou-contre/', libelle: 'Pour ou contre', court: 'Pour/contre' },
   { href: '/candidats/', libelle: 'Candidats' },
   { href: '/themes/', libelle: 'Thèmes' },
   { href: '/comparateur/', libelle: 'Comparer' },
@@ -15,24 +16,27 @@ const LIENS = [
 export default function EnTete() {
   // Le questionnaire n'entre dans le menu que lorsqu'il est utilisable.
   const liens = questionnaireActif()
-    ? [{ href: '/test/', libelle: 'Questionnaire' }, ...LIENS]
+    ? [{ href: '/test/', libelle: 'Questionnaire', court: 'Test' }, ...LIENS]
     : LIENS;
 
   return (
-    <header className="entete zone-sure-haut sticky top-0 z-40 bg-primaire-fonce text-white">
-      <div className="gouttiere mx-auto w-full max-w-6xl">
-        <div className="flex items-center justify-between gap-4 pb-1 pt-3 lg:pb-3">
-          <Link href="/" className="whitespace-nowrap font-titre text-xl font-extrabold tracking-tight">
-            Présidentielle <span className="text-miel">2027</span>
-          </Link>
-          <NavigationPrincipale liens={liens} variante="ligne" />
-          <div className="flex shrink-0 items-center gap-2">
-            <RechercheGlobale />
-            <ChoixTheme />
+    <>
+      <header className="entete zone-sure-haut sticky top-0 z-40 bg-primaire-fonce text-white">
+        <div className="gouttiere mx-auto w-full max-w-6xl">
+          <div className="flex items-center justify-between gap-4 py-2.5 sm:pb-1 sm:pt-3 lg:pb-3">
+            <Link href="/" className="inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap font-titre text-xl font-extrabold tracking-tight">
+              Présidentielle <span className="text-miel">2027</span>
+            </Link>
+            <NavigationPrincipale liens={liens} variante="ligne" />
+            <div className="flex shrink-0 items-center gap-2">
+              <RechercheGlobale />
+              <ChoixTheme />
+            </div>
           </div>
+          <NavigationPrincipale liens={liens} variante="defilante" />
         </div>
-        <NavigationPrincipale liens={liens} variante="defilante" />
-      </div>
-    </header>
+      </header>
+      <BarreMobile liens={liens} />
+    </>
   );
 }

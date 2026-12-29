@@ -38,7 +38,7 @@ export default function LienSource({ source }: { source: Source }) {
       target="_blank"
       rel="noopener noreferrer nofollow"
       title={source.titre}
-      className="inline-flex flex-wrap items-baseline gap-x-1.5 text-xs text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 hover:decoration-encre-600 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100"
+      className="inline-flex flex-wrap items-baseline gap-x-1.5 py-1.5 text-xs text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 hover:decoration-encre-600 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100"
     >
       <span className="font-medium">{LIBELLES_TYPE_SOURCE[source.type]}</span>
       <span aria-hidden="true">·</span>

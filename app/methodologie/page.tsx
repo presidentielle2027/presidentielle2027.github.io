@@ -99,7 +99,7 @@ export default function PageMethodologie() {
             {sourcesDesPropositions.sourceUnique} n’ont qu’une seule source.
           </p>
           <details>
-            <summary className="cursor-pointer font-medium">
+            <summary className="cursor-pointer py-2 font-medium">
               Voir les {sourcesDesPropositions.medias.length} sources utilisées
             </summary>
             <ul className="mt-2 space-y-0.5">

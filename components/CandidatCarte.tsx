@@ -11,7 +11,7 @@ export default function CandidatCarte({ candidat }: { candidat: CandidatResume }
     <li className="h-full">
       <Link
         href={`/candidats/${candidat.id}/`}
-        className="carte carte-interactive relative flex h-full flex-col gap-4 p-5"
+        className="carte carte-interactive relative flex h-full flex-col gap-3 p-4 sm:gap-4 sm:p-5"
       >
         <div className="flex items-center gap-4">
           <PortraitCandidat candidat={candidat} taille={80} />
@@ -41,7 +41,7 @@ export default function CandidatCarte({ candidat }: { candidat: CandidatResume }
             </span>
           </div>
 
-          <span className="block pt-1 font-semibold text-primaire dark:text-primaire-clair">
+          <span className="hidden pt-1 font-semibold sm:block text-primaire dark:text-primaire-clair">
             Voir ses positions <span aria-hidden="true">→</span>
           </span>
         </div>

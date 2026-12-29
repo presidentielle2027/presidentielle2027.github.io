@@ -30,13 +30,13 @@ export default function BlocProposition({ proposition }: { proposition: Proposit
       )}
 
       <details className="group">
-        <summary className="inline-flex cursor-pointer items-center gap-1.5 text-sm text-encre-600 transition-colors hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100">
+        <summary className="inline-flex min-h-10 cursor-pointer items-center gap-1.5 text-sm text-encre-600 transition-colors hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100">
           <span aria-hidden="true" className="transition-transform group-open:rotate-90">
             ›
           </span>
           Détail de la proposition
         </summary>
-        <p className="mt-2.5 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+        <p className="mt-1 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           {proposition.detail}
         </p>
       </details>

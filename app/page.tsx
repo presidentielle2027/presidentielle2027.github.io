@@ -100,7 +100,7 @@ export default function Accueil() {
           [documents.length, 'documents de programme'],
           [nombre, 'mesures pour ou contre'],
         ].map(([valeur, libelle]) => (
-          <div key={libelle} className="flex flex-col-reverse">
+          <div key={libelle} className="flex flex-col-reverse justify-end">
             <dt className="text-sm text-encre-700 dark:text-encre-300">{libelle}</dt>
             <dd className="font-titre text-4xl font-extrabold tabular-nums tracking-tight text-primaire sm:text-5xl dark:text-primaire-clair">
               {valeur}

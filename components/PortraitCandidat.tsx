@@ -22,7 +22,7 @@ export default function PortraitCandidat({
       <span
         aria-hidden="true"
         className="grid shrink-0 place-items-center rounded-full bg-papier-ombre font-semibold tracking-wide text-encre-600 ring-2 ring-white dark:ring-nuit-bord dark:bg-nuit dark:text-encre-300"
-        style={{ width: taille, height: taille, fontSize: Math.round(taille * 0.3) }}
+        style={{ width: taille, height: taille, fontSize: Math.max(12, Math.round(taille * 0.3)) }}
       >
         {initiales(candidat)}
       </span>
