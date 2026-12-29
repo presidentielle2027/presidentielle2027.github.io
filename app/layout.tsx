@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     ? new URL(process.env.NEXT_PUBLIC_SITE_URL)
     : undefined,
   title: {
-    default: 'Présidentielle 2027 - candidats, partis et programmes',
+    default: 'Présidentielle 2027 : candidats, programmes et comparateur',
     template: '%s - Présidentielle 2027',
   },
   description:
@@ -43,14 +43,7 @@ export const metadata: Metadata = {
     icon: [{ url: `${base}/favicon.png`, sizes: '32x32', type: 'image/png' }],
     apple: [{ url: `${base}/apple-touch-icon.png`, sizes: '180x180', type: 'image/png' }],
   },
-  /*
-   * Les liens du comparateur sont faits pour être partagés : sans image, ils
-   * apparaissaient comme une vignette vide dans les messageries.
-   *
-   * Pas de préfixe `base` ici, contrairement au manifeste et aux icônes :
-   * les URL d'Open Graph sont résolues contre `metadataBase`, qui contient
-   * déjà le chemin de base. Les préfixer le doublait.
-   */
+  // Repli pour la page introuvable : les autres ont leur image (lib/metadonnees.ts).
   openGraph: {
     type: 'website',
     locale: 'fr_FR',

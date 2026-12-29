@@ -12,6 +12,8 @@ import { pluriel } from '@/lib/format';
 import { enLice } from '@/lib/schemas';
 import { questionsActives } from '@/lib/test';
 import { resumeDuCandidat } from '@/lib/vues';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
 export function generateStaticParams() {
   return themes.map((t) => ({ slug: t.id }));
@@ -23,12 +25,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const theme = getTheme(slug);
-  if (!theme) return { title: 'Thème introuvable' };
-  return {
-    title: theme.libelle,
-    description: `Positions des candidats à l’élection présidentielle de 2027 sur le thème « ${theme.libelle} ».`,
-  };
+  return getTheme(slug) ? metadonnees(`/themes/${slug}/`) : { title: 'Thème introuvable' };
 }
 
 /** En dessous, le thème est signalé comme en cours de collecte. */
@@ -61,6 +58,7 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
 
   return (
     <article className="space-y-10">
+      <DonneesStructurees chemin={`/themes/${slug}/`} />
       <header className="space-y-2">
         <div className="mb-6">
           <LienRetour href="/themes/" libelle="Tous les thèmes" />

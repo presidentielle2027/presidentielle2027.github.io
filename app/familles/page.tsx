@@ -1,21 +1,19 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import { derniereMiseAJour } from '@/lib/data';
 import { famillesPeuplees } from '@/lib/familles';
 import { pluriel } from '@/lib/format';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Familles politiques',
-  description:
-    'Composition de chaque famille politique en vue de l’élection présidentielle de 2027, et ce que ses candidats ont déclaré, thème par thème.',
-};
+export const metadata = metadonnees('/familles/');
 
 export default function PageFamilles() {
   const familles = famillesPeuplees();
 
   return (
     <div className="space-y-6">
+      <DonneesStructurees chemin="/familles/" />
       <header className="space-y-3">
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">Familles politiques</h1>

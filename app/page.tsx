@@ -7,6 +7,10 @@ import { candidats, documents, getCandidat, getParti, nombrePropositions, statis
 import { nomComplet, nomListe, pluriel } from '@/lib/format';
 import { enLice, type Avis } from '@/lib/schemas';
 import { questionnaireActif, questionsActives, type QuestionPositions } from '@/lib/test';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
+
+export const metadata = metadonnees('/');
 
 /**
  * Les trois questions de l'accueil sont choisies par une règle, pas à la main :
@@ -45,6 +49,7 @@ export default function Accueil() {
 
   return (
     <div className="space-y-14 sm:space-y-20">
+      <DonneesStructurees chemin="/" />
       <section className="panneau grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:p-14">
         <div>
           <p className="etiquette">Premier tour le 11 avril, second tour le 25 avril</p>

@@ -1,20 +1,18 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import AppelQuestionnaire from '@/components/AppelQuestionnaire';
 import EntetePage from '@/components/EntetePage';
 import IconeTheme from '@/components/IconeTheme';
 import { derniereMiseAJour, propositionsDuTheme, themes } from '@/lib/data';
 import { pluriel } from '@/lib/format';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Thèmes',
-  description:
-    'Les douze thèmes suivis pour l’élection présidentielle de 2027, avec les positions de tous les candidats.',
-};
+export const metadata = metadonnees('/themes/');
 
 export default function PageThemes() {
   return (
     <div className="space-y-8">
+      <DonneesStructurees chemin="/themes/" />
       <EntetePage etiquette={`${themes.length} thèmes`} titre="Les thèmes" date={derniereMiseAJour}>
         <p>Sur chaque thème, les positions de tous les candidats, présentées de la même façon.</p>
       </EntetePage>

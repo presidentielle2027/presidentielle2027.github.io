@@ -1,14 +1,11 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import { derniereMiseAJour, journal } from '@/lib/data';
 import { formaterDate } from '@/lib/format';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Journal des données',
-  description:
-    'Ce qui a changé dans les données du site, à quelle date, et le lien vers la modification.',
-};
+export const metadata = metadonnees('/journal/');
 
 const DEPOT = 'https://github.com/presidentielle2027/presidentielle2027.github.io';
 
@@ -26,6 +23,7 @@ const LIBELLES_FICHIER: Record<string, string> = {
 export default function PageJournal() {
   return (
     <div className="space-y-8">
+      <DonneesStructurees chemin="/journal/" />
       <header className="space-y-3">
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">Journal des données</h1>

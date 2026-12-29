@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import AppelQuestionnaire from '@/components/AppelQuestionnaire';
 import BadgeAvis from '@/components/BadgeAvis';
@@ -6,17 +5,16 @@ import EntetePage from '@/components/EntetePage';
 import IconeTheme from '@/components/IconeTheme';
 import { derniereMiseAJour, themes } from '@/lib/data';
 import { questionsActives } from '@/lib/test';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Pour ou contre',
-  description:
-    'Des mesures concrètes, et ce que chaque candidat à la présidentielle de 2027 en a dit : pour, contre ou entre les deux, avec la source.',
-};
+export const metadata = metadonnees('/pour-ou-contre/');
 
 export default function PagePourOuContre() {
   const questions = questionsActives();
   return (
     <div className="space-y-10">
+      <DonneesStructurees chemin="/pour-ou-contre/" />
       <EntetePage etiquette={`${questions.length} mesures`} titre="Pour ou contre" date={derniereMiseAJour}>
         <p>Une mesure, et ce que chaque candidat en a dit, avec la source.</p>
       </EntetePage>

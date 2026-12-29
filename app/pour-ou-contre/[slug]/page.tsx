@@ -7,6 +7,8 @@ import LienRetour from '@/components/LienRetour';
 import { getCandidat, getTheme } from '@/lib/data';
 import { nomComplet, pluriel } from '@/lib/format';
 import { idsEnLice, questionsActives } from '@/lib/test';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
 export const dynamicParams = false;
 
@@ -16,14 +18,13 @@ export function generateStaticParams() {
 
 type Params = { params: Promise<{ slug: string }> };
 
-export async function generateMetadata({ params }: Params): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const { slug } = await params;
-  const trouvee = questionsActives().find((q) => q.question.id === slug);
-  if (!trouvee) return { title: 'Question introuvable' };
-  return {
-    title: trouvee.question.intitule,
-    description: `${trouvee.question.intitule} Les positions des candidats à la présidentielle de 2027, avec leurs sources.`,
-  };
+  return questionsActives().some((q) => q.question.id === slug) ? metadonnees(`/pour-ou-contre/${slug}/`) : { title: 'Question introuvable' };
 }
 
 export default async function PageQuestion({ params }: Params) {
@@ -37,6 +38,7 @@ export default async function PageQuestion({ params }: Params) {
 
   return (
     <article className="space-y-8">
+      <DonneesStructurees chemin={`/pour-ou-contre/${slug}/`} />
       <header>
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <LienRetour href="/pour-ou-contre/" libelle="Toutes les questions" />

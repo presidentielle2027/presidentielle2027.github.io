@@ -27,6 +27,8 @@ import {
 } from '@/lib/data';
 import { questionsActives } from '@/lib/test';
 import { formaterDate, nomComplet, elider, pluriel } from '@/lib/format';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
 export function generateStaticParams() {
   return candidats.map((c) => ({ slug: c.id }));
@@ -38,12 +40,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const candidat = getCandidat(slug);
-  if (!candidat) return { title: 'Candidat introuvable' };
-  return {
-    title: nomComplet(candidat),
-    description: `Parcours, parti, soutiens et positions par thème ${elider('de', nomComplet(candidat))} pour l’élection présidentielle de 2027.`,
-  };
+  return getCandidat(slug) ? metadonnees(`/candidats/${slug}/`) : { title: 'Candidat introuvable' };
 }
 
 export default async function PageCandidat({ params }: { params: Promise<{ slug: string }> }) {
@@ -78,6 +75,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
 
   return (
     <article className="space-y-12">
+      <DonneesStructurees chemin={`/candidats/${slug}/`} />
       <header className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <LienRetour href="/candidats/" libelle="Tous les candidats" />

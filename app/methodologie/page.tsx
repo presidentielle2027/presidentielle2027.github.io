@@ -1,16 +1,13 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import BadgeNature from '@/components/BadgeNature';
 import BadgeStatut from '@/components/BadgeStatut';
 import { candidats, derniereMiseAJour, sourcesDesPropositions, statistiques } from '@/lib/data';
 import { LIBELLES_FAMILLE, STATUTS, type Proposition } from '@/lib/schemas';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Méthodologie',
-  description:
-    'Sources, règles de rédaction, critères d’inclusion et limites connues des données publiées sur ce site.',
-};
+export const metadata = metadonnees('/methodologie/');
 
 /**
  * Propositions fictives servant uniquement à montrer les trois repères. Elles
@@ -67,6 +64,7 @@ const CORRESPONDANCE_FAMILLES: { famille: keyof typeof LIBELLES_FAMILLE; nuances
 export default function PageMethodologie() {
   return (
     <article className="space-y-10">
+      <DonneesStructurees chemin="/methodologie/" />
       <header className="space-y-2">
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">Méthodologie</h1>

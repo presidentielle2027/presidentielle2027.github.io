@@ -13,6 +13,8 @@ import { candidatsDuParti, derniereMiseAJour, getCandidat } from '@/lib/data';
 import { synthetiserFamille } from '@/lib/familles';
 import { nomComplet, pluriel } from '@/lib/format';
 import { FAMILLES, Famille, LIBELLES_FAMILLE } from '@/lib/schemas';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
 /** Nuances du ministère regroupées sous chaque famille, comme sur la Méthodologie. */
 const NUANCES: Record<string, string> = {
@@ -36,12 +38,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const resultat = Famille.safeParse(slug);
-  if (!resultat.success) return { title: 'Famille introuvable' };
-  return {
-    title: LIBELLES_FAMILLE[resultat.data],
-    description: `Partis, candidats et positions de la famille « ${LIBELLES_FAMILLE[resultat.data]} » pour l’élection présidentielle de 2027.`,
-  };
+  return Famille.safeParse(slug).success ? metadonnees(`/familles/${slug}/`) : { title: 'Famille introuvable' };
 }
 
 export default async function PageFamille({ params }: { params: Promise<{ slug: string }> }) {
@@ -53,6 +50,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
 
   return (
     <article className="space-y-10">
+      <DonneesStructurees chemin={`/familles/${slug}/`} />
       <header className="space-y-3">
         <LienRetour href="/familles/" libelle="Toutes les familles" />
         <DerniereMiseAJour date={derniereMiseAJour} />

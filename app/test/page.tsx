@@ -1,14 +1,11 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import Questionnaire from '@/components/Questionnaire';
 import { getCandidat, getParti, getTheme } from '@/lib/data';
 import { idsEnLice, questionnaireActif, questionsActives } from '@/lib/test';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Questionnaire',
-  description:
-    'Donnez votre avis sur des mesures concrètes et découvrez de quels candidats à la présidentielle de 2027 vous êtes proche. Vos réponses restent dans votre navigateur.',
-};
+export const metadata = metadonnees('/test/');
 
 /** Les thèmes alternent, pour ne pas poser quatre questions de suite sur un seul. */
 function enAlternant<T extends { question: { theme_id: string } }>(questions: T[]): T[] {
@@ -42,21 +39,24 @@ export default function PageTest() {
   }
 
   return (
-    <Questionnaire
-      questions={enAlternant(questionsActives()).map(({ question, positions }) => ({
-        id: question.id,
-        theme: {
-          id: question.theme_id,
-          libelle: getTheme(question.theme_id)?.libelle ?? question.theme_id,
-        },
-        intitule: question.intitule,
-        contexte: question.contexte,
-        positions,
-      }))}
-      candidats={idsEnLice().map((id) => {
-        const { nom, prenom, photo, parti_id } = getCandidat(id)!;
-        return { id, nom, prenom, photo, parti: getParti(parti_id)?.sigle ?? null };
-      })}
-    />
+    <>
+      <DonneesStructurees chemin="/test/" />
+      <Questionnaire
+        questions={enAlternant(questionsActives()).map(({ question, positions }) => ({
+          id: question.id,
+          theme: {
+            id: question.theme_id,
+            libelle: getTheme(question.theme_id)?.libelle ?? question.theme_id,
+          },
+          intitule: question.intitule,
+          contexte: question.contexte,
+          positions,
+        }))}
+        candidats={idsEnLice().map((id) => {
+          const { nom, prenom, photo, parti_id } = getCandidat(id)!;
+          return { id, nom, prenom, photo, parti: getParti(parti_id)?.sigle ?? null };
+        })}
+      />
+    </>
   );
 }

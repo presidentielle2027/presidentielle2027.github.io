@@ -1,19 +1,17 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import { derniereMiseAJour } from '@/lib/data';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'À propos',
-  description:
-    'Qui publie ce site, comment signaler une erreur, et ce que le site ne fait pas.',
-};
+export const metadata = metadonnees('/a-propos/');
 
 const DEPOT = 'https://github.com/presidentielle2027/presidentielle2027.github.io';
 
 export default function PageAPropos() {
   return (
     <div className="space-y-10">
+      <DonneesStructurees chemin="/a-propos/" />
       <header className="space-y-3">
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">À propos</h1>

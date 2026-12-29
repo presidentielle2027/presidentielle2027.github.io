@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import DocumentsProgramme from '@/components/DocumentsProgramme';
@@ -13,12 +12,10 @@ import {
 } from '@/lib/data';
 import { nomComplet } from '@/lib/format';
 import { enLice } from '@/lib/schemas';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Les programmes officiels',
-  description:
-    'Les programmes publiés par les candidats et leurs partis, en lien direct : documents téléchargeables et programmes en ligne, avec leur pagination, leur poids et leur date quand ils en ont.',
-};
+export const metadata = metadonnees('/programmes/');
 
 export default function PageProgrammes() {
   const avecDocument = candidats.filter((c) => documentsDuCandidat(c.id).length > 0);
@@ -32,6 +29,7 @@ export default function PageProgrammes() {
 
   return (
     <div className="space-y-10">
+      <DonneesStructurees chemin="/programmes/" />
       <header className="space-y-3">
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">Les programmes officiels</h1>

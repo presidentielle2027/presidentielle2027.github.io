@@ -1,19 +1,17 @@
-import type { Metadata } from 'next';
 import ComparateurInteractif from '@/components/ComparateurInteractif';
 import EntetePage from '@/components/EntetePage';
 import { MAX_CANDIDATS, MIN_CANDIDATS } from '@/lib/comparateur';
 import { derniereMiseAJour, propositions, statistiques, themes } from '@/lib/data';
 import { resumesCandidats } from '@/lib/vues';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Comparateur',
-  description:
-    'Comparer de 2 à 4 candidats à l’élection présidentielle de 2027, thème par thème, en alignant les chiffres qu’ils ont eux-mêmes énoncés.',
-};
+export const metadata = metadonnees('/comparateur/');
 
 export default function PageComparateur() {
   return (
     <div className="space-y-8">
+      <DonneesStructurees chemin="/comparateur/" />
       <EntetePage etiquette="2 à 4 candidats" titre="Comparer" date={derniereMiseAJour}>
         <p>
           Sélectionnez de {MIN_CANDIDATS} à {MAX_CANDIDATS} candidats. L’adresse de la page suit

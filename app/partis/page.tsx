@@ -1,20 +1,18 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import BadgeStatut from '@/components/BadgeStatut';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import { candidatsDuParti, derniereMiseAJour, partis } from '@/lib/data';
 import { nomComplet } from '@/lib/format';
 import { LIBELLES_FAMILLE } from '@/lib/schemas';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
-export const metadata: Metadata = {
-  title: 'Partis',
-  description:
-    'Les partis engagés dans l’élection présidentielle de 2027, leurs candidats et leur processus de désignation.',
-};
+export const metadata = metadonnees('/partis/');
 
 export default function PagePartis() {
   return (
     <div className="space-y-5">
+      <DonneesStructurees chemin="/partis/" />
       <header className="space-y-2">
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">Partis</h1>

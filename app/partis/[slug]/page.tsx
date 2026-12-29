@@ -13,6 +13,8 @@ import { candidatsDuParti, getCandidat, getParti, nombrePropositions, partis } f
 import { synthetiserGroupe } from '@/lib/synthese';
 import { formaterDate, nomComplet, pluriel } from '@/lib/format';
 import { LIBELLES_FAMILLE } from '@/lib/schemas';
+import DonneesStructurees from '@/components/DonneesStructurees';
+import { metadonnees } from '@/lib/metadonnees';
 
 const LIBELLES_DESIGNATION: Record<string, string> = {
   'primaire-ouverte': 'Primaire ouverte',
@@ -33,12 +35,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const parti = getParti(slug);
-  if (!parti) return { title: 'Parti introuvable' };
-  return {
-    title: `${parti.nom} (${parti.sigle})`,
-    description: `Fondation, dirigeant, candidats et propositions de ${parti.nom} pour l’élection présidentielle de 2027.`,
-  };
+  return getParti(slug) ? metadonnees(`/partis/${slug}/`) : { title: 'Parti introuvable' };
 }
 
 export default async function PageParti({ params }: { params: Promise<{ slug: string }> }) {
@@ -51,6 +48,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
 
   return (
     <article className="space-y-10">
+      <DonneesStructurees chemin={`/partis/${slug}/`} />
       <header className="space-y-4">
         <LienRetour href="/partis/" libelle="Tous les partis" />
         <DerniereMiseAJour date={parti.derniere_verification} />
