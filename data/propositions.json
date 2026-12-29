@@ -174,9 +174,15 @@
         "valeur_comparable": 62
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+        "titre": "French presidential hopeful Mélenchon launches campaign by vowing lower retirement age",
+        "type": "article-de-presse",
+        "date": "2026-11-07"
+      },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
         "titre": "Reculer ou avancer l’âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats à l’élection présidentielle sur les retraites",
@@ -276,9 +282,15 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+        "titre": "140 milliards d’euros d’économies d’ici 2032 : « l’effort radical » proposé par Marine Le Pen pour « redresser » les finances publiques",
+        "type": "article-de-presse",
+        "date": "2026-10-06"
+      },
       {
         "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-promet-140-milliards-d-euros-nets-d-economies-d-ici-a-2032_8224807.html",
         "titre": "Présidentielle 2027 : Marine Le Pen promet « 140 milliards d'euros net d'économies » d'ici à 2032",

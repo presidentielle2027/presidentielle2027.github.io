@@ -11,6 +11,55 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Relais du 29 décembre 2026 (21h47 UTC) : sites bloqués dans cet environnement
+Dans cette exécution, l'environnement cloud a refusé (403, réglage réseau de la
+session) l'accès à `ericzemmour.fr`, `upr.fr`, `huffingtonpost.fr`,
+`bfmtv.com`, `lemonde.fr`, `20minutes.fr`, `la-croix.com`, `radiofrance.fr` et
+`la1ere.franceinfo.fr`. Restaient joignables : `franceinfo.fr`,
+`publicsenat.fr`, `lcp.fr`, `vie-publique.fr`, `france24.com`. Cinq éléments de
+la file n'ont donc pas pu être tranchés, faute d'avoir pu lire l'article
+précis cité :
+- `page-ericzemmour-fr-a9127e8c1f` et `page-upr-fr-6bf26e0a86` (pages
+  réécrites, contenu non relu) ;
+- `mesure-raphael-glucksmann-2026-12-27` (HuffPost, 27 décembre) : une
+  recherche via franceinfo.fr trouve une mise en garde de Glucksmann contre les
+  candidats « vassaux de Poutine » après des incursions de drones (27
+  décembre), mais sans confirmation que c'est bien l'article visé par « cet
+  incident en Pologne » plutôt qu'un autre épisode (finlandais) ;
+- `mesure-marine-le-pen-2026-12-28` (Le Monde) : la mesure (retraite par
+  capitalisation) semble déjà documentée dans `le-pen-retraites`, dont les
+  sources (17 novembre 2026, publicsenat.fr et franceinfo.fr) décrivent le
+  même étage obligatoire de capitalisation. Mais l'article du Monde du 28
+  décembre lui-même, qui relève des « questions en suspens », n'a pas été lu ;
+- `mesure-jean-luc-melenchon-2026-12-28` (BFMTV) : franceinfo.fr, france24.com,
+  lcp.fr et publicsenat.fr couvrent la même déclaration (27-28 décembre) :
+  Mélenchon dit que, s'il en avait les moyens, il demanderait à la marine
+  nationale de se poster aux Antilles après les frappes américaines sur Cuba.
+  C'est une réaction à une crise en cours, conditionnelle, pas une mesure de
+  programme au sens où ce dépôt l'entend ; à juger par un humain si elle doit
+  devenir une position « défense/international » pour ce candidat, qui n'en a
+  aucune actuellement sur ce thème.
+
+Ces cinq éléments restent ouverts dans `veille/file-attente.json` : ni
+appliqués, ni écartés, ni consignés comme décidés, faute d'avoir pu lire
+l'article précis qu'ils citent.
+
+### Relecture du 29 décembre 2026 : positions de plus de 45 jours
+`melenchon-retraites` et `le-pen-fiscalite` ont été revérifiées (sources plus
+récentes lues en entier - franceinfo.fr, publicsenat.fr, france24.com -
+disant la même chose) et leur `derniere_verification` mise à jour.
+
+- **`retailleau-retraites`** : lors d'un débat le 17 novembre 2026 (LCP), un
+  compte rendu cite Retailleau défendant « un âge légal de départ à la
+  retraite fixé à 65 ans », alors que la fiche dit un âge minimal de 63 ans et
+  un taux plein à 65 ans. Possible confusion de l'article entre « taux plein »
+  et « âge légal », ou évolution réelle de la position : le doute n'est pas
+  levé, rien n'a été changé dans `data/`.
+- **`roussel-retraites`** : aucune source de 2026 ou 2027 trouvée confirmant la
+  position actuelle. Seuls des articles de 2019 et 2022 (piège des articles de
+  2022, écarté) sont ressortis. `derniere_verification` n'a pas été mise à
+  jour ; une vérification avec une source récente reste à faire.
+
 ### Correctif du 29 décembre 2026 : dates du scrutin et quatre candidatures
 - **Les dates du scrutin ont changé** le 23 décembre 2026 : 11 et 25 avril 2027,
   au lieu des 18 avril et 2 mai (info.gouv.fr, LCP, Outre-mer La 1ère). La

@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-29",
+    "resume": "2 positions revérifiées (Mélenchon, Le Pen) — retraites",
+    "fichiers": [
+      "propositions.json"
+    ],
+    "commit": "30316f0c1d"
+  },
+  {
+    "date": "2026-12-29",
     "resume": "40 positions ajoutées ou mises à jour · 11 documents de programme ajoutés · 1 candidature modifiée — réforme des retraites de Marine Le Pen, septennat de David Lisnard, votations d'Édouard Philippe ; Bruno Le Maire ne concourt plus",
     "fichiers": [
       "candidats.json",
