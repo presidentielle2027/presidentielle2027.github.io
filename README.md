@@ -285,9 +285,9 @@ décision écrite.
 
 | Contrôle | Ce qui entre dans la file |
 |---|---|
-| **Une vingtaine de fils de presse** | Changements de statut, candidatures inconnues, programmes et mesures annoncés, regroupés par candidat. |
+| **Une trentaine de fils de presse** | Changements de statut, candidatures inconnues, programmes et mesures annoncés, regroupés par candidat. |
 | **Panoramas de rédaction** | Les noms de candidats que le site ne connaît pas. |
-| **Sites officiels** | Les pages de programme qui apparaissent. |
+| **Sites officiels** | Les pages de programme qui apparaissent, sur la page d'accueil ou dans le plan du site (`sitemap.xml`). |
 | **Pages et documents cités** | Les passages nouveaux ou retirés, avec un extrait, et les fichiers remplacés. |
 | **Sources** | Les liens morts, y compris les pages d'erreur qui répondent « 200 ». |
 

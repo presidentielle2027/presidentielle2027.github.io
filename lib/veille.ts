@@ -218,6 +218,21 @@ export function passages(html: string): string[] {
 }
 
 /** Une page d'erreur servie avec un code 200 reste une page disparue. */
+/**
+ * Lit un plan de site (sitemap.xml) : pages annoncées et sous-plans. Les
+ * sous-plans d'images, d'auteurs et de mots-clés n'annoncent aucune page utile.
+ */
+export function lirePlan(xml: string): { pages: string[]; sousPlans: string[] } {
+  const adresses = [...xml.matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)/gi)].map((m) =>
+    m[1].replace(/&amp;/g, '&'),
+  );
+  if (!/<sitemapindex/i.test(xml)) return { pages: adresses, sousPlans: [] };
+  return {
+    pages: [],
+    sousPlans: adresses.filter((a) => !/image|video|author|auteur|tag|categor/i.test(a)),
+  };
+}
+
 export function pageIntrouvable(html: string): boolean {
   const titres = [...html.matchAll(/<(title|h1)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((m) =>
     aplatir(m[2].replace(/<[^>]+>/g, ' ')),

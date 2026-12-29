@@ -34,6 +34,7 @@ import {
   ajouterArticle,
   ajouterConstat,
   lienMort,
+  lirePlan,
   candidatsCites,
   enRetard,
   genreDuTitre,
@@ -54,7 +55,7 @@ const ecrire = process.argv.includes('--ecrire');
 const jour = new Date().toISOString().slice(0, 10);
 
 /**
- * Fils d'actualité. Vingt rédactions plutôt que trois : un même fait vu par
+ * Fils d'actualité. De nombreuses rédactions plutôt que trois : un même fait vu par
  * deux d'entre elles donne d'emblée la seconde source qu'exige un statut. Les
  * titres payants servent à repérer, jamais de source unique.
  */
@@ -79,6 +80,13 @@ const FLUX: [string, string][] = [
   ['L’Express', 'https://www.lexpress.fr/arc/outboundfeeds/rss/politique.xml'],
   ['Sud Ouest', 'https://www.sudouest.fr/politique/rss.xml'],
   ['Euronews', 'https://fr.euronews.com/rss?level=theme&name=news'],
+  ['Le Parisien', 'https://feeds.leparisien.fr/leparisien/rss/politique'],
+  ['Le JDD', 'https://www.lejdd.fr/rss.xml'],
+  ['Europe 1', 'https://www.europe1.fr/rss.xml'],
+  ['CNEWS', 'https://www.cnews.fr/rss.xml'],
+  ['Sud Radio', 'https://www.sudradio.fr/feed'],
+  ['Le Grand Continent', 'https://legrandcontinent.eu/fr/feed/'],
+  ['Les Surligneurs', 'https://lessurligneurs.eu/feed/'],
 ];
 
 /** Un article plus ancien n'est plus une actualité : il est ignoré. */
@@ -460,6 +468,64 @@ async function verifierLesDocuments(): Promise<void> {
   });
 }
 
+/**
+ * Sites de campagne qui publient leurs propositions ailleurs que sous un
+ * chemin « programme » : rubriques à suivre dans leur plan.
+ */
+const RUBRIQUES: Record<string, RegExp> = {
+  'marinelepen.com': /\/(?:actualites|materiel-de-campagne)\/(?!.*\/telecharger$)./,
+  'dupontaignan.fr': /\/actualite\/./,
+  'riner2027.fr': /\/article\/./,
+  'glucks2027.fr': /\/revolution-ecologique\b/,
+  'fabienroussel2027.fr': /\/(?:pages|posts)\/./,
+  'edouardphilippe.fr': /\/questions-reponses\/./,
+};
+
+/** Sous-plans lus par site : au-delà, ce sont des archives. */
+const SOUS_PLANS_MAX = 12;
+
+/**
+ * Pages de programme annoncées par le plan d'un site. Le premier passage
+ * mémorise sans rien signaler : sans cela, chaque site ajouté remplirait la
+ * file de pages anciennes. Rend les pages lues, que la page d'accueil n'a plus
+ * à signaler.
+ */
+async function lireLePlan(site: string, connues: Set<string>): Promise<Set<string>> {
+  const adresse = new URL('/sitemap.xml', site).toString();
+  const cle = `plan ${hoteDe(site)}`;
+  const reponse = await recuperer(adresse);
+  if ('erreur' in reponse) return new Set();
+  const plan = lirePlan(reponse.html);
+  const annoncees = [...plan.pages];
+  // Les sous-plans récents sont numérotés en dernier.
+  for (const sousPlan of plan.sousPlans.slice(-SOUS_PLANS_MAX)) {
+    if (hoteDe(sousPlan) !== hoteDe(site)) continue;
+    const suite = await recuperer(sousPlan);
+    if (!('erreur' in suite)) annoncees.push(...lirePlan(suite.html).pages);
+  }
+  const rubrique = RUBRIQUES[hoteDe(site)];
+  const pages = new Set(annoncees.map(normaliser).filter((p) => candidateProgramme(p) || rubrique?.test(p)));
+  const vus = new Set(decouper(empreintes[cle]?.blocs));
+  const inedites = [...pages].filter((p) => !vus.has(court(p)));
+  if (inedites.length === 0) return pages;
+  const aLire = inedites.filter((p) => !connues.has(p));
+  if (empreintes[cle] && aLire.length > 0) {
+    const suite = aLire.length > 8 ? ` et ${aLire.length - 8} autre(s)` : '';
+    constater(
+      `plan ${hoteDe(site)} ${court(aLire.join())}`,
+      'programme',
+      hoteDe(site),
+      `${aLire.length} page(s) de programme ajoutée(s) : ${aLire.slice(0, 8).join(' ')}${suite}`,
+      jour,
+    );
+  }
+  // Les pages déjà vues restent en mémoire : un plan tronqué un jour ne les
+  // fait pas passer pour nouvelles le lendemain.
+  const blocs = [...vus, ...inedites.map(court)];
+  empreintes[cle] = { hachage: court(blocs.join()), vu: jour, blocs: blocs.join('') };
+  return pages;
+}
+
 /** Une page de programme est-elle apparue sur un site officiel ? */
 async function visiterLesSites(): Promise<void> {
   const connues = new Set([...sources.keys(), ...documents.map((d) => d.url)].map(normaliser));
@@ -468,6 +534,7 @@ async function visiterLesSites(): Promise<void> {
     ...candidats.flatMap((c) => c.liens_officiels.map((l) => l.url)),
   ]);
   await parcourir([...sites], (s) => s, async (site) => {
+    const annoncees = await lireLePlan(site, connues);
     const reponse = await recuperer(site);
     if ('erreur' in reponse) return;
     for (const [, href] of reponse.html.matchAll(/href="([^"#?]+)"/gi)) {
@@ -479,6 +546,7 @@ async function visiterLesSites(): Promise<void> {
       }
       if (!candidateProgramme(lien) || connues.has(lien) || empreintes[lien]) continue;
       empreintes[lien] = { hachage: 'decouvert', vu: jour };
+      if (annoncees.has(lien)) continue;
       constater(`programme ${lien}`, 'programme', hoteDe(site), `Page de programme apparue : ${lien}`, jour);
     }
   });

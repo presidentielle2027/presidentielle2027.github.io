@@ -6,6 +6,7 @@ import {
   enRetard,
   genreDuTitre,
   lienMort,
+  lirePlan,
   ouverts,
   pageIntrouvable,
   passages,
@@ -94,6 +95,23 @@ describe('pages', () => {
   it('reconnaît une page d’erreur servie en 200', () => {
     expect(pageIntrouvable('<h1>Page introuvable</h1>')).toBe(true);
     expect(pageIntrouvable('<title>Notre programme</title><p>404 mesures</p>')).toBe(false);
+  });
+});
+
+describe('plan de site', () => {
+  it('rend les pages, ou les sous-plans qui en contiennent', () => {
+    expect(lirePlan('<urlset><url><loc> https://a.fr/projet?x=1&amp;y=2 </loc></url></urlset>')).toEqual({
+      pages: ['https://a.fr/projet?x=1&y=2'],
+      sousPlans: [],
+    });
+    const index = ['page-sitemap.xml', 'post_tag-sitemap.xml', 'image-sitemap.xml']
+      .map((f) => `<sitemap><loc><![CDATA[https://a.fr/${f}]]></loc></sitemap>`)
+      .join('');
+    expect(lirePlan(`<sitemapindex>${index}</sitemapindex>`)).toEqual({
+      pages: [],
+      sousPlans: ['https://a.fr/page-sitemap.xml'],
+    });
+    expect(lirePlan('<h1>Page introuvable</h1>')).toEqual({ pages: [], sousPlans: [] });
   });
 });
 

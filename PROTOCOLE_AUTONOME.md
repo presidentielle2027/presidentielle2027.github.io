@@ -217,7 +217,7 @@ façon de vérifier que le protocole a été suivi.
 
 **La veille**, dans `.github/workflows/veille.yml`, tourne chez GitHub à 6 h,
 12 h et 18 h UTC, même machine éteinte, sans modèle et sans coût. Elle lit une
-vingtaine de fils de presse, les sources citées, les documents et les sites
+trentaine de fils de presse, les sources citées, les documents et les sites
 officiels, et remplit `veille/file-attente.json`. Elle n'écrit jamais dans
 `data/`. Elle tient deux tickets : l'état de la file, et un ticket de
 **retard** qui s'ouvre quand un élément attend depuis trois jours ou qu'aucune
