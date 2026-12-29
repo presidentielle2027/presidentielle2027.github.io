@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-30",
+    "resume": "4 sites de campagne ajoutés (Dupont-Aignan, Le Pen, Retailleau, Riner)",
+    "fichiers": [
+      "candidats.json"
+    ],
+    "commit": "2a86aab385"
+  },
+  {
     "date": "2026-12-29",
     "resume": "94 positions ajoutées pour 17 candidats qui n’en avaient aucune · 26 réponses ajoutées au questionnaire · 13 sites officiels ajoutés",
     "fichiers": [
