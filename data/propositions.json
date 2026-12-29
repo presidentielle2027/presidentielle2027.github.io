@@ -5232,5 +5232,2219 @@
         "date": "2026-11-04"
       }
     ]
+  },
+  {
+    "id": "kazib-pouvoir-d-achat",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Porter le SMIC à 2 000 euros net, augmenter les salaires de 500 euros et les indexer sur l'inflation.",
+    "detail": "Le programme prévoit aussi de revaloriser toutes les allocations, d'interdire les licenciements et de passer à une semaine de 28 heures sans baisse de salaire.",
+    "citation": "SMIC à 2000 € net, revalorisation de toutes les allocations",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "SMIC visé, en net",
+        "valeur": 2000,
+        "unite": "euros nets",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-retraites",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "retraites",
+    "resume": "Ramener la retraite à 60 ans, et à 55 ans pour les métiers pénibles.",
+    "detail": "Ces âges s'appliqueraient sans condition d'annuités, c'est-à-dire sans durée minimale de cotisation.",
+    "citation": "Retraite à 60 ans et 55 ans pour les métiers pénibles",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Âge légal de départ",
+        "valeur": 60,
+        "unite": "ans",
+        "valeur_comparable": 60
+      },
+      {
+        "libelle": "Départ anticipé possible dès",
+        "valeur": 55,
+        "unite": "ans",
+        "valeur_comparable": 55
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-logement",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "logement",
+    "resume": "Exproprier les logements vides, plafonner et geler les loyers.",
+    "detail": "Le programme prévoit aussi des prêts à taux zéro, après l'expropriation des groupes bancaires. Il ne précise pas le niveau du plafond des loyers.",
+    "citation": "Expropriation des logements vides, plafonnement et gel des loyers.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-fiscalite",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer les aides publiques aux grandes entreprises et exproprier les banques et les secteurs stratégiques.",
+    "detail": "L'énergie, les transports, les banques et la santé seraient placés sous le contrôle des travailleurs. Le programme estime que taxer les riches « ne suffit pas ».",
+    "citation": "Suppression des aides publiques aux grandes entreprises.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-immigration",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "immigration",
+    "resume": "Régulariser tous les sans-papiers et instaurer la liberté de circulation et d'installation.",
+    "detail": "Le programme demande aussi l'abrogation des lois qu'il qualifie de racistes et d'islamophobes, à commencer par celle de 2004 sur les signes religieux à l'école.",
+    "citation": "Régularisation de tous les sans-papiers, liberté de circulation et d’installation.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-securite",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "securite",
+    "resume": "Dissoudre les corps spéciaux de police et abroger les lois sécuritaires.",
+    "detail": "Le programme prévoit aussi l'amnistie des manifestants, des jeunes de quartiers populaires et des syndicalistes réprimés.",
+    "citation": "Dissolution des corps spéciaux de police.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-institutions",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "institutions",
+    "resume": "Mettre fin à la Ve République, au Sénat et à la fonction de président.",
+    "detail": "Le programme défend une société « dirigée par en bas », où la production serait planifiée de façon démocratique. Il ne détaille pas les institutions qui remplaceraient les actuelles.",
+    "citation": "du Sénat et de la figure présidentielle",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-defense",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "defense",
+    "resume": "Ne plus consacrer d'argent à la guerre et retirer les troupes françaises de l'étranger.",
+    "detail": "Le programme s'oppose aussi au service national universel et à la présence de l'armée dans les écoles et les universités.",
+    "citation": "Retrait des troupes françaises à l’étranger.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-education",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "education",
+    "resume": "Verser aux étudiants un revenu équivalent au SMIC, payé par les employeurs.",
+    "detail": "Le programme refuse par ailleurs le service national universel et la militarisation des écoles et des facs. Il ne détaille pas d'autre mesure scolaire.",
+    "citation": "Revenu étudiant à hauteur du SMIC, financé par le patronat.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-ecologie",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "ecologie",
+    "resume": "Planifier la production en respectant l'environnement et confier la dépollution à des comités de travailleurs, de scientifiques et de riverains.",
+    "detail": "Ces comités coordonneraient la dépollution des sols et de l'eau. L'énergie passerait sous le contrôle des travailleurs après expropriation du secteur.",
+    "citation": "coordonner la dépollution des sols et de l’eau",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "kazib-sante",
+    "candidat_id": "anasse-kazib",
+    "theme_id": "sante",
+    "resume": "Rendre libres et gratuits l'avortement, la procréation médicalement assistée et les transitions de genre.",
+    "detail": "Le programme prévoit aussi des investissements massifs dans les services publics et l'expropriation du secteur de la santé, placé sous le contrôle des travailleurs.",
+    "citation": "Avortement, PMA, transitions libres et gratuits.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://anasse2027.fr/programme",
+        "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "mathieu-institutions",
+    "candidat_id": "benoit-mathieu",
+    "theme_id": "institutions",
+    "resume": "Faire écrire une nouvelle Constitution par 500 citoyens tirés au sort, puis la soumettre à référendum.",
+    "detail": "Les 500 citoyens travailleraient neuf mois, en douze sessions de trois jours. Le président assurerait la transition, puis transmettrait ses responsabilités selon les nouvelles règles. Le programme fixe une méthode, pas le contenu du texte. Il évalue le coût total entre 167 et 253 millions d'euros.",
+    "citation": "Une présidence de transition pour redonner aux Français le pouvoir de décider.",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Citoyens tirés au sort",
+        "valeur": 500,
+        "unite": "citoyens",
+        "valeur_comparable": null
+      },
+      {
+        "libelle": "Durée des travaux",
+        "valeur": 9,
+        "unite": "mois",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://benoitmathieu2027.fr/programme",
+        "titre": "Programme de Benoit Mathieu - Démocratie et présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "mlekuz-institutions",
+    "candidat_id": "manolo-mlekuz",
+    "theme_id": "institutions",
+    "resume": "Confier à une assemblée de citoyens tirés au sort l'écriture d'une VIe République, soumise à référendum fin 2028.",
+    "detail": "Un double référendum lancerait le processus en juin ou juillet 2027. L'assemblée travaillerait neuf mois, prolongeables de trois. La VIe République commencerait le 1er janvier 2029. Le candidat quitterait la présidence ensuite, que le texte soit adopté ou rejeté.",
+    "citation": "nous quittons la présidence de la République une fois le processus terminé",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Durée des travaux",
+        "valeur": 9,
+        "unite": "mois",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://trajectoire2027.fr/programme",
+        "titre": "Programme - Trajectoire",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-ces-candidats-citoyens-qui-revent-de-se-faire-une-place-dans-la-campagne-8c3de4b8-9236-11f1-836e-318a0522cae2",
+        "titre": "Présidentielle : ces candidats citoyens qui rêvent de se faire une place dans la campagne",
+        "type": "article-de-presse",
+        "date": "2026-08-07"
+      }
+    ]
+  },
+  {
+    "id": "legendre-institutions",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "institutions",
+    "resume": "Gouverner par des référendums fréquents, à l'initiative du gouvernement ou des citoyens.",
+    "detail": "Le résultat de chaque référendum deviendrait une loi. Ceux du gouvernement auraient trois niveaux : un million ou dix millions de personnes tirées au sort, ou tout le pays. La Constitution serait modifiée pour cela.",
+    "citation": "Il n'y aura pas de limite au nombre de RIG annuels.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.anousmaintenant.fr/",
+        "titre": "À nous maintenant - site du mouvement",
+        "type": "site-de-campagne",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-fiscalite",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "fiscalite",
+    "resume": "Voter des budgets à l'équilibre en réduisant les aides et les prestations, et augmenter les impôts des seuls hauts revenus.",
+    "detail": "Le manifeste prévoit moins de prestations sociales, de niches fiscales et d'aides aux entreprises, et une forte réduction de l'optimisation fiscale. Les efforts seraient proposés par une assemblée citoyenne puis soumis à référendum. Les nouvelles entreprises ne paieraient pas d'impôt pendant trois ans.",
+    "citation": "L'augmentation des impôts concernera uniquement les hauts revenus",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.anousmaintenant.fr/",
+        "titre": "À nous maintenant - site du mouvement",
+        "type": "site-de-campagne",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-logement",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "logement",
+    "resume": "Encourager les habitants des villes à s'installer à la campagne, avec un ministère de la Relocalisation verte.",
+    "detail": "Le manifeste veut repeupler les villages et y recréer des commerces, des écoles et des services. Il s'interroge aussi sur le remplacement des aides au logement par un encadrement des loyers, sans l'annoncer comme une mesure.",
+    "citation": "Un Ministère de la Relocalisation Verte sera créé",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.anousmaintenant.fr/",
+        "titre": "À nous maintenant - site du mouvement",
+        "type": "site-de-campagne",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-ecologie",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "ecologie",
+    "resume": "Développer le nucléaire, la réparation et le recyclage, et réduire les produits phytosanitaires.",
+    "detail": "Le manifeste prévoit aussi de généraliser la consigne des bouteilles en verre, d'éliminer peu à peu les produits jetables, d'imposer des durées de garantie et de faire de l'agriculture biologique une priorité.",
+    "citation": "Nous sommes résolument en faveur du nucléaire",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-europe",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "europe",
+    "resume": "Rester dans l'Union européenne et renégocier les règles jugées trop pénalisantes pour les États.",
+    "detail": "Le manifeste cite le marché de l'électricité, la privatisation des barrages et l'accord avec le Mercosur. Il souhaite aussi supprimer la règle de l'unanimité entre les États membres.",
+    "citation": "trop pénalisantes pour les États et devront être renégociées",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-securite",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "securite",
+    "resume": "Créer de nouvelles unités du RAID et du GIGN, ouvrir des commissariats et alourdir les peines.",
+    "detail": "Le manifeste prévoit davantage de moyens pour la justice et des procédures plus simples. Si les prisons débordent, des accords seraient conclus avec des pays acceptant d'accueillir des condamnés.",
+    "citation": "De nouvelles unités du RAID et du GIGN seront créées.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-immigration",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "immigration",
+    "resume": "Accueillir temporairement les réfugiés, exiger une demande préalable des migrants économiques et renvoyer les clandestins.",
+    "detail": "Les réfugiés effectueraient des travaux ou prestations bénévoles durant leur séjour et repartiraient quand la situation de leur pays le permet. Ils ne pourraient pas obtenir la nationalité française. Un contribuable français pourrait se porter garant d'un migrant.",
+    "citation": "voués à être renvoyés dans leur pays d'origine",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-defense",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "defense",
+    "resume": "Garder les alliances et la dissuasion nucléaire, sans passer à une économie de guerre.",
+    "detail": "Le manifeste juge que l'armée, la force nucléaire et les alliances, dont l'OTAN, suffisent à la sécurité du pays. Il envisage de développer les drones.",
+    "citation": "une économie de guerre n'est pas une bonne décision",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-education",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "education",
+    "resume": "Réduire la scolarité de 15 à 12 ans, avec davantage de stages et d'enseignements pratiques.",
+    "detail": "Ce sont des pistes, à discuter avec les enseignants. Le manifeste s'interroge aussi sur le maintien du baccalauréat et veut enseigner un bon usage des réseaux sociaux.",
+    "citation": "réduite à 12 ans au lieu de 15",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Durée de la scolarité envisagée",
+        "valeur": 12,
+        "unite": "ans",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "legendre-sante",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "sante",
+    "resume": "Réduire les remboursements de soins et de médicaments pour équilibrer les comptes, tout en préservant le système.",
+    "detail": "Le manifeste dit vouloir préserver la prise en charge actuelle, mais demande des efforts pendant quelques années. Il veut aussi analyser la hausse des arrêts maladie. L'hôpital n'y est pas traité.",
+    "citation": "moins de remboursements pour les actes médicaux et les médicaments",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-ecologie",
+    "candidat_id": "olivier-becht",
+    "theme_id": "ecologie",
+    "resume": "Sortir des énergies fossiles avec des carburants de synthèse, le nucléaire, les renouvelables et le stockage.",
+    "detail": "Le projet vise la neutralité carbone plus tôt que les objectifs européens. Il prévoit aussi de se passer des pesticides d'ici dix ans, à condition de maintenir la production et le revenu des agriculteurs.",
+    "citation": "un mix associant nucléaire, énergies renouvelables et nouvelles technologies de stockage",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-energie/",
+        "titre": "L'énergie - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://becht2027.fr/chapitre/partie-8/",
+        "titre": "Un nouveau modèle d'organisation de la République et des Libertés - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-pouvoir-d-achat",
+    "candidat_id": "olivier-becht",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Créer un contrat de travail unique, gardé toute la vie, avec un revenu jamais inférieur au salaire minimum.",
+    "detail": "Ce « CDI universel » suivrait la personne d'un employeur à l'autre et remplacerait l'assurance chômage, le RSA et les aides au logement. Sans poste, il faudrait se former ou donner 25 heures par semaine à une collectivité ou une association. Les allocations familiales commenceraient dès le premier enfant.",
+    "citation": "un revenu permanent jamais en deçà du salaire minimum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+        "titre": "La refondation sociale - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://becht2027.fr/chapitre/partie-5/",
+        "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-retraites",
+    "candidat_id": "olivier-becht",
+    "theme_id": "retraites",
+    "resume": "Passer à une retraite par points, où chacun choisit son âge de départ après un certain nombre de trimestres.",
+    "detail": "Chaque euro cotisé donnerait un point et la pension varierait selon le nombre d'actifs. Une épargne par capitalisation pourrait la compléter. Aucune retraite pour une carrière complète ne serait inférieure à 1 200 euros par mois. La réforme serait négociée puis soumise à référendum.",
+    "citation": "chaque euro cotisé donne un point",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Âge légal de départ",
+        "valeur": "choisi par chacun, selon les trimestres cotisés",
+        "unite": null,
+        "valeur_comparable": null
+      },
+      {
+        "libelle": "Pension minimale pour une carrière complète",
+        "valeur": 1200,
+        "unite": "euros par mois",
+        "valeur_comparable": 1200
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/chapitre/partie-5/",
+        "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-logement",
+    "candidat_id": "olivier-becht",
+    "theme_id": "logement",
+    "resume": "Rénover les logements anciens, construire des logements résistant au climat et créer assez de places d'hébergement d'urgence.",
+    "detail": "Le projet veut faciliter la reconversion des bureaux et des friches, préférer les petites unités de logement social aux grands ensembles et y donner la priorité à ceux qui servent la société, comme les soignants et les pompiers.",
+    "citation": "rénover l’existant pour faire disparaître l’insalubre, et construire du neuf",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/chapitre/partie-5/",
+        "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-sante",
+    "candidat_id": "olivier-becht",
+    "theme_id": "sante",
+    "resume": "Garantir un médecin traitant et une pharmacie à moins de 30 minutes, consultables sous 48 heures.",
+    "detail": "Un spécialiste serait accessible à moins d'une heure et sous trois mois, un scanner ou une IRM en moins d'un mois. Le projet veut former plus de soignants, fusionner cinq agences de santé et intégrer la carte Vitale à la carte d'identité.",
+    "citation": "un médecin traitant et une pharmacie se trouvent à moins de trente minutes",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Temps d'accès maximal à un médecin traitant",
+        "valeur": 30,
+        "unite": "minutes",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sante/",
+        "titre": "La santé - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-securite",
+    "candidat_id": "olivier-becht",
+    "theme_id": "securite",
+    "resume": "Recruter 10 000 policiers, ouvrir des centres de redressement encadrés par des militaires et juger chaque affaire en 18 mois au plus.",
+    "detail": "Le projet prévoit davantage de places dans des prisons de haute sécurité, des travaux d'intérêt général pour les petits délits, la confiscation des avoirs criminels et une protection des policiers agissant en légitime défense.",
+    "citation": "Nous recruterons 10 000 policiers supplémentaires",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Policiers supplémentaires",
+        "valeur": 10000,
+        "unite": "policiers",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+        "titre": "La sécurité - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-immigration",
+    "candidat_id": "olivier-becht",
+    "theme_id": "immigration",
+    "resume": "Fonder l'accueil des étrangers sur le mérite et les projets, et faire de l'intégration une condition du séjour.",
+    "detail": "Le code de l'entrée et du séjour serait entièrement remanié. Le projet maintient l'accueil des personnes dont la demande d'asile est légitime.",
+    "citation": "une politique migratoire fondée sur le mérite et les projets",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-securite/",
+        "titre": "La sécurité - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-institutions",
+    "candidat_id": "olivier-becht",
+    "theme_id": "institutions",
+    "resume": "Créer un référendum d'initiative citoyenne, reconnaître le vote blanc et permettre aux départements de fusionner en provinces.",
+    "detail": "Le référendum demanderait les signatures de 2 % des électeurs en six mois et au moins 50 % de participation. Si le vote blanc atteignait la moitié des votants, l'élection serait rejouée. L'État consacrerait 10 milliards d'euros sur cinq ans aux territoires.",
+    "citation": "Nous instaurerons également un véritable référendum d’initiative citoyenne",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Signatures requises pour un référendum",
+        "valeur": 2,
+        "unite": "% des électeurs",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-democratique-territoriale/",
+        "titre": "Le pacte démocratique et territorial - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://becht2027.fr/chapitre/partie-8/",
+        "titre": "Un nouveau modèle d'organisation de la République et des Libertés - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-education",
+    "candidat_id": "olivier-becht",
+    "theme_id": "education",
+    "resume": "Supprimer Parcoursup, recréer des écoles normales et augmenter le salaire des enseignants.",
+    "detail": "Une épreuve ajoutée au baccalauréat remplacerait Parcoursup. Un professeur des écoles débuterait à 1,8 SMIC. Un brevet serait passé en fin de primaire. Chaque étudiant pourrait emprunter environ 50 000 euros sur cinq ans avec la garantie de l'État.",
+    "citation": "Parcoursup sera supprimé et remplacé par une épreuve complémentaire au baccalauréat",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/chapitre/partie-4/",
+        "titre": "Un nouveau modèle économique - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://becht2027.fr/projet-france/les-5-refondations/refondation-sociale/",
+        "titre": "La refondation sociale - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://becht2027.fr/chapitre/partie-5/",
+        "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-europe",
+    "candidat_id": "olivier-becht",
+    "theme_id": "europe",
+    "resume": "Construire une Europe en trois cercles, avec au centre une confédération de 6 à 10 pays volontaires.",
+    "detail": "Cette confédération s'occuperait de la défense, de l'innovation, de l'énergie, du financement de l'économie et de la diplomatie. L'Union à 27 et une grande Europe de 46 États formeraient les deux autres cercles.",
+    "citation": "Nous avons besoin d’une Europe des 3 cercles, claire, démocratique et puissante.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/chapitre/partie-9/",
+        "titre": "Un nouveau modèle de rayonnement - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-defense",
+    "candidat_id": "olivier-becht",
+    "theme_id": "defense",
+    "resume": "Bâtir une défense européenne commune, tout en gardant l'arme nucléaire française sous la seule autorité du président.",
+    "detail": "Les armées resteraient nationales mais pourraient agir sous un commandement européen. Pour défendre la confédération, l'usage du nucléaire exigerait l'accord du président français et du président de la confédération.",
+    "citation": "une défense efficace sans dépendre des États-Unis",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/chapitre/partie-9/",
+        "titre": "Un nouveau modèle de rayonnement - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "becht-fiscalite",
+    "candidat_id": "olivier-becht",
+    "theme_id": "fiscalite",
+    "resume": "Ne pas toucher aux taux d'impôt et baisser toutes les dépenses publiques de 3 %.",
+    "detail": "Cette baisse égale pour tous représenterait environ 50 milliards d'euros. Avec les réformes, la croissance et la lutte contre la fraude, le projet vise l'équilibre des comptes en moins de sept ans.",
+    "citation": "le taux des impôts n’augmentera pas, mais ne baissera pas non plus",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Baisse des dépenses publiques",
+        "valeur": 3,
+        "unite": "%",
+        "valeur_comparable": 3
+      },
+      {
+        "libelle": "Économies immédiates annoncées",
+        "valeur": 50,
+        "unite": "milliards d'euros",
+        "valeur_comparable": 50
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://becht2027.fr/chapitre/partie-10/",
+        "titre": "Un nouveau modèle pour redresser nos comptes publics - Olivier Becht Président 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-sante",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "sante",
+    "resume": "Donner plus de moyens à la santé et y réinvestir chaque euro économisé par une meilleure organisation.",
+    "detail": "Il cite les actes médicaux en double et le manque de coordination entre médecine de ville et hôpital. Il demande que le ministère de la Santé, et non celui des Finances, fixe les priorités. Il ne donne pas de montant.",
+    "citation": "Ce n’est pas à Bercy de définir les priorités de notre politique de santé.",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+        "titre": "Santé : « On ne redressera pas la France en renonçant à soigner les Français »",
+        "type": "site-de-campagne",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-fiscalite",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "fiscalite",
+    "resume": "Réduire la dépense publique, mais miser autant sur la croissance que sur les économies.",
+    "detail": "Il veut lever les freins à l'investissement et à l'embauche : normes, complexité administrative, lenteur des décisions. Il refuse d'annoncer un montant d'économies.",
+    "citation": "Le redressement de la France ne peut pas se résumer à un exercice comptable.",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-finances-publiques-croissance/",
+        "titre": "Finances publiques : « Nous ne redresserons pas la France sans croissance forte »",
+        "type": "site-de-campagne",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-institutions",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "institutions",
+    "resume": "Recentrer l'État sur moins de missions et laisser plus de liberté aux territoires pour appliquer les règles.",
+    "detail": "L'État garderait les missions régaliennes et les grandes orientations. Il propose de donner aux préfets davantage de liberté pour adapter les règles aux réalités locales.",
+    "citation": "Un État qui s’occupe de moins de choses, mais qui s’en occupe mieux.",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-republique-des-territoires/",
+        "titre": "La République des territoires : faire enfin confiance aux maires et aux régions",
+        "type": "site-de-campagne",
+        "date": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "platret-immigration",
+    "candidat_id": "gilles-platret",
+    "theme_id": "immigration",
+    "resume": "Rétablir les frontières et réduire fortement le nombre de titres de séjour.",
+    "detail": "Une loi d'assimilation interdirait notamment le voile dans l'espace public. Le communiqué ne chiffre pas la baisse des titres de séjour.",
+    "citation": "réduction drastique de la délivrance des titres de séjour",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "platret-retraites",
+    "candidat_id": "gilles-platret",
+    "theme_id": "retraites",
+    "resume": "Revenir à la semaine de 39 heures pour limiter le recul de l'âge de départ à la retraite.",
+    "detail": "La loi sur les 35 heures serait abolie. Le candidat admet donc un recul de l'âge légal, sans dire lequel.",
+    "citation": "limiter le recul de l'âge légal de départ en retraite",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "platret-fiscalite",
+    "candidat_id": "gilles-platret",
+    "theme_id": "fiscalite",
+    "resume": "Rétablir les comptes publics et ramener la dette sous 100 % du PIB.",
+    "detail": "Le communiqué ne précise ni les économies, ni la date visée.",
+    "citation": "réduction de la dette en-dessous de 100% du PIB",
+    "nature": "declaration_publique",
+    "indicateurs": [
+      {
+        "libelle": "Dette publique visée",
+        "valeur": 100,
+        "unite": "% du PIB",
+        "valeur_comparable": 100
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "platret-education",
+    "candidat_id": "gilles-platret",
+    "theme_id": "education",
+    "resume": "Rétablir la discipline en classe et mettre fin à l'autonomie des universités.",
+    "detail": "Il veut aussi mettre fin au « pédagogique » à l'école, au profit de la transmission des savoirs. Il justifie la mesure sur les universités par la lutte contre ce qu'il appelle le « wokisme ».",
+    "citation": "retour de la discipline en classe, fin de l'autonomie des Universités",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "platret-institutions",
+    "candidat_id": "gilles-platret",
+    "theme_id": "institutions",
+    "resume": "Élire les députés au scrutin uninominal à un tour et réduire les compétences du Conseil constitutionnel.",
+    "detail": "Le vote à un tour, comme au Royaume-Uni, viserait à dégager une majorité stable. Le Conseil constitutionnel reviendrait à son rôle d'avant 1971, quand il a commencé à juger les lois au regard des droits et libertés.",
+    "citation": "instauration du mode de scrutin uninominal à un tour aux législatives",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "platret-securite",
+    "candidat_id": "gilles-platret",
+    "theme_id": "securite",
+    "resume": "Donner beaucoup plus de moyens à la police et à la justice, et interdire les Frères musulmans.",
+    "detail": "L'interdiction viserait aussi les mouvements islamistes et ceux que le candidat désigne comme leurs soutiens d'ultragauche. Le montant des moyens n'est pas précisé.",
+    "citation": "des moyens largement supérieurs à ceux d'aujourd'hui",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "platret-defense",
+    "candidat_id": "gilles-platret",
+    "theme_id": "defense",
+    "resume": "Accélérer le réarmement de la France.",
+    "detail": "Il justifie cet effort par les menaces extérieures. Le communiqué ne donne ni montant ni calendrier.",
+    "citation": "accélération du réarmement militaire français face aux menaces extérieures",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s'est lancé dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "labib-pouvoir-d-achat",
+    "candidat_id": "selma-labib",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Augmenter les salaires et les pensions de 400 euros par mois, avec aucun revenu sous 2 000 euros net.",
+    "detail": "Elle demande aussi d'interdire tous les licenciements et de partager le temps de travail sans perte de salaire. Elle présente ces mesures comme des objectifs à obtenir par les luttes, et non comme des promesses.",
+    "citation": "Il ne faut pas un seul revenu sous les 2000 euros net.",
+    "nature": "declaration_publique",
+    "indicateurs": [
+      {
+        "libelle": "Hausse mensuelle des salaires et pensions",
+        "valeur": 400,
+        "unite": "euros par mois",
+        "valeur_comparable": 400
+      },
+      {
+        "libelle": "Revenu minimal visé",
+        "valeur": 2000,
+        "unite": "euros nets",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+        "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+        "type": "discours",
+        "date": "2026-09-12"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+        "titre": "Meeting de lancement de campagne de Selma Labib",
+        "type": "discours",
+        "date": "2026-11-28"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/articles/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe",
+        "titre": "Dans le Lyon Bondy Blog, Selma Labib : « C'est nous qui produisons tout »",
+        "type": "interview",
+        "date": "2026-07-13"
+      }
+    ]
+  },
+  {
+    "id": "labib-retraites",
+    "candidat_id": "selma-labib",
+    "theme_id": "retraites",
+    "resume": "Refuser la retraite par capitalisation et augmenter les pensions de 400 euros par mois.",
+    "detail": "Elle juge risqué de placer les cotisations en bourse et cite les pertes subies par des salariés américains lors de la crise de 2008. Elle n'annonce pas d'âge de départ dans ce discours.",
+    "citation": "augmenter les salaires et les pensions de 400 euros par mois",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+        "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+        "type": "discours",
+        "date": "2026-09-12"
+      }
+    ]
+  },
+  {
+    "id": "labib-fiscalite",
+    "candidat_id": "selma-labib",
+    "theme_id": "fiscalite",
+    "resume": "Exproprier les grands groupes sans indemnité et refuser la baisse des cotisations sociales.",
+    "detail": "Elle s'oppose à une hausse du salaire net financée par la baisse des cotisations, et demande que le salaire brut augmente aussi.",
+    "citation": "l’expropriation des grands groupes capitalistes, sans indemnité ni rachat",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+        "titre": "Meeting de lancement de campagne de Selma Labib",
+        "type": "discours",
+        "date": "2026-11-28"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+        "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+        "type": "discours",
+        "date": "2026-09-12"
+      }
+    ]
+  },
+  {
+    "id": "labib-immigration",
+    "candidat_id": "selma-labib",
+    "theme_id": "immigration",
+    "resume": "Ouvrir les frontières et régulariser tous les sans-papiers.",
+    "detail": "Elle défend la liberté de circulation et d'installation, ainsi que l'abrogation de la mesure qui augmente les frais d'inscription des étudiants étrangers.",
+    "citation": "liberté de circulation et d’installation, régularisation de tous les sans-papiers",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+        "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+        "type": "discours",
+        "date": "2026-09-12"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/articles/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe",
+        "titre": "Dans le Lyon Bondy Blog, Selma Labib : « C'est nous qui produisons tout »",
+        "type": "interview",
+        "date": "2026-07-13"
+      }
+    ]
+  },
+  {
+    "id": "labib-defense",
+    "candidat_id": "selma-labib",
+    "theme_id": "defense",
+    "resume": "Refuser tout budget et tout engagement pour des guerres qu'elle qualifie d'impérialistes.",
+    "detail": "Elle s'oppose au service militaire, à la hausse des dépenses militaires et à ce qu'elle nomme le militarisme.",
+    "citation": "pas un euro pour les guerres impérialistes",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+        "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+        "type": "discours",
+        "date": "2026-09-12"
+      },
+      {
+        "url": "https://npa-revolutionnaires.org/articles/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe",
+        "titre": "Dans le Lyon Bondy Blog, Selma Labib : « C'est nous qui produisons tout »",
+        "type": "interview",
+        "date": "2026-07-13"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-europe",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "europe",
+    "resume": "Sortir de l'Union européenne et revenir au franc.",
+    "detail": "Le programme parle d'un « Frexit organisé », pour reprendre la maîtrise des lois, des frontières et de la Banque de France.",
+    "citation": "Retour au Franc et reprise en main de la Banque de France.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-defense",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "defense",
+    "resume": "Quitter l'OTAN et retirer les troupes françaises des territoires en guerre.",
+    "detail": "Le programme prévoit aussi de ne plus verser d'aides à un pays en guerre pour le soutenir contre un autre.",
+    "citation": "Retrouver notre indépendance militaire et diplomatique",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-institutions",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "institutions",
+    "resume": "Inscrire le référendum d'initiative citoyenne dans la Constitution et réunir une assemblée constituante.",
+    "detail": "Ce référendum pourrait porter sur tous les sujets. Le Conseil des ministres serait filmé. Le salaire des élus serait aligné sur le salaire moyen des Français.",
+    "citation": "Inscription du RIC en toutes matières dans la Constitution.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-fiscalite",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "fiscalite",
+    "resume": "Baisser fortement les impôts, les taxes sur les carburants et les charges des petites entreprises.",
+    "detail": "Le programme prévoit aussi de nationaliser les entreprises à vocation sociale. Il ne chiffre ni les baisses, ni leur financement.",
+    "citation": "Baisse radicale des impôts et surtout des taxes sur les carburants.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-pouvoir-d-achat",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Rendre les transports publics gratuits et réduire les taxes sur les carburants.",
+    "detail": "Le programme ne précise pas le financement de la gratuité.",
+    "citation": "Mise en place de la gratuité des transports publics.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-sante",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "sante",
+    "resume": "Supprimer les obligations médicales et interdire toute discrimination liée au statut médical.",
+    "detail": "L'interdiction serait inscrite dans la Constitution. Le programme ne traite pas de l'hôpital ni de l'accès aux médecins.",
+    "citation": "Fin du pass et des obligations médicales",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-securite",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "securite",
+    "resume": "Augmenter les effectifs contre la pédocriminalité et les trafics, et rendre la justice plus indépendante.",
+    "detail": "Des caméras filmeraient les salles d'audience, les bureaux de déposition et les policiers en intervention. Des huissiers pourraient consulter les images.",
+    "citation": "une augmentation des effectifs dédiés à la lutte contre la pédocriminalité et les trafics",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-education",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "education",
+    "resume": "Laisser l'éducation des enfants aux familles et limiter l'État à l'instruction.",
+    "detail": "Le programme présente cette idée comme une protection de la vie privée. Il ne détaille pas de mesure pour l'école.",
+    "citation": "Les enfants doivent être éduqués par leur famille.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "markovic-ecologie",
+    "candidat_id": "mira-markovic",
+    "theme_id": "ecologie",
+    "resume": "Sortir de l'élevage intensif et mettre fin à la chasse et à la corrida.",
+    "detail": "Ces mesures figurent dans le communiqué qui annonce sa candidature. Les animaux seraient aussi pris en compte dans les plans de secours en cas de catastrophe. Aucun calendrier n'est donné.",
+    "citation": "la fin des pratiques cruelles comme la chasse et la corrida",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+        "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
+        "type": "communique",
+        "date": "2026-10-02"
+      }
+    ]
+  },
+  {
+    "id": "markovic-institutions",
+    "candidat_id": "mira-markovic",
+    "theme_id": "institutions",
+    "resume": "Créer un ministère de la Condition animale, indépendant des autres ministères.",
+    "detail": "Le communiqué ne détaille ni ses missions, ni ses moyens. Il n'aborde pas les autres sujets institutionnels.",
+    "citation": "la création d’un ministère indépendant de la Condition animale",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+        "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
+        "type": "communique",
+        "date": "2026-10-02"
+      }
+    ]
+  },
+  {
+    "id": "collovati-securite",
+    "candidat_id": "christian-collovati",
+    "theme_id": "securite",
+    "resume": "Instaurer un état d'urgence de six mois avec un couvre-feu de 22 h à 6 h.",
+    "detail": "Chaque délit aurait une peine fixe, la même pour tous. Le régime des prisons serait durci, sans parloir ni remise de peine. Le candidat propose un référendum sur le rétablissement de la peine de mort.",
+    "citation": "une période d'état d'urgence de 6 mois",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Durée de l'état d'urgence",
+        "valeur": 6,
+        "unite": "mois",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-immigration",
+    "candidat_id": "christian-collovati",
+    "theme_id": "immigration",
+    "resume": "Viser une immigration proche de zéro, avec la fin du regroupement familial et du droit d'asile.",
+    "detail": "Les étrangers en situation irrégulière devraient quitter le pays. Tous les passages aux frontières seraient contrôlés. La double nationalité prendrait fin. Le candidat écrit aussi que les demandes d'asile se feraient dans les ambassades.",
+    "citation": "Fin du regroupement familial",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-retraites",
+    "candidat_id": "christian-collovati",
+    "theme_id": "retraites",
+    "resume": "Supprimer l'âge de départ et demander 172 trimestres de cotisation, soit 43 ans.",
+    "detail": "Un départ plus tôt entraînerait une décote. Chaque salarié devrait aussi se constituer une épargne par capitalisation, en complément de la répartition. Il faudrait vivre en France pour toucher sa pension.",
+    "citation": "il sera nécessaire de cotiser 172 trimestres",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Âge légal de départ",
+        "valeur": "supprimé",
+        "unite": null,
+        "valeur_comparable": null
+      },
+      {
+        "libelle": "Durée de cotisation annoncée",
+        "valeur": 43,
+        "unite": "annuités",
+        "valeur_comparable": 43
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-pouvoir-d-achat",
+    "candidat_id": "christian-collovati",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Revenir à la semaine de 39 heures et baisser les cotisations sociales.",
+    "detail": "Le candidat attend une hausse du pouvoir d'achat de cette mesure et de la baisse des dépenses sociales. Il ne prévoit pas de taxe supplémentaire sur les carburants.",
+    "citation": "travailler plus pour gagner plus",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-fiscalite",
+    "candidat_id": "christian-collovati",
+    "theme_id": "fiscalite",
+    "resume": "Baisser les impôts, faire payer l'impôt à tout le monde et supprimer des agences publiques.",
+    "detail": "Chacun serait imposé selon ses revenus, y compris les allocations. Les droits de succession baisseraient. L'impôt sur la fortune ne serait pas rétabli.",
+    "citation": "Tout le monde sera imposé à la hauteur de ses rentrées d'argent",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-institutions",
+    "candidat_id": "christian-collovati",
+    "theme_id": "institutions",
+    "resume": "Réduire le Parlement à un député et un sénateur par département.",
+    "detail": "Les indemnités des élus baisseraient. Le gouvernement serait composé de personnes issues de la société civile. Les départs à la retraite de fonctionnaires ne seraient pas tous remplacés.",
+    "citation": "nouvelle définition des circonscriptions",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-europe",
+    "candidat_id": "christian-collovati",
+    "theme_id": "europe",
+    "resume": "Suspendre les traités et les décisions de l'Union européenne jusqu'à la fin de 2027.",
+    "detail": "Le candidat veut aussi sortir du marché européen de l'électricité et suspendre l'accord avec le Mercosur. Il n'annonce pas de sortie de l'Union.",
+    "citation": "Mettre en suspens tous les traités et les décisions de l'UE",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-logement",
+    "candidat_id": "christian-collovati",
+    "theme_id": "logement",
+    "resume": "Baisser les loyers de 30 %, rénover plutôt que construire et supprimer la loi SRU.",
+    "detail": "La loi SRU impose une part minimale de logements sociaux à de nombreuses communes. Les communes pourraient récupérer plus vite les maisons abandonnées. Le candidat n'explique pas comment les loyers baisseraient.",
+    "citation": "Baisser les loyers de 30%",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Baisse des loyers visée",
+        "valeur": 30,
+        "unite": "%",
+        "valeur_comparable": 30
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-education",
+    "candidat_id": "christian-collovati",
+    "theme_id": "education",
+    "resume": "Interdire le téléphone de l'école au lycée, faire une dictée par jour en primaire et écrire des cours identiques pour toute la France.",
+    "detail": "Un mauvais comportement entraînerait dix jours d'exclusion. L'essai de l'uniforme prendrait fin. Parcoursup serait amélioré.",
+    "citation": "interdiction du téléphone portable depuis l'entrée dans ces lieux",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-sante",
+    "candidat_id": "christian-collovati",
+    "theme_id": "sante",
+    "resume": "Faire choisir aux médecins diplômés un poste parmi les places disponibles, notamment dans les déserts médicaux.",
+    "detail": "Ceux qui refuseraient devraient rembourser leurs études. Le budget du candidat prévoit aussi de supprimer les agences régionales de santé.",
+    "citation": "contraints de rembourser la totalité de la scolarité",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-defense",
+    "candidat_id": "christian-collovati",
+    "theme_id": "defense",
+    "resume": "Conforter la dissuasion nucléaire et lancer un programme de drones.",
+    "detail": "Les drones seraient équipés d'intelligence artificielle. Le candidat veut aussi mieux protéger les sites sensibles et suivre de près les dépenses.",
+    "citation": "Conforter la dissuasion nucléaire en suivant au plus près les dépenses",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "collovati-ecologie",
+    "candidat_id": "christian-collovati",
+    "theme_id": "ecologie",
+    "resume": "Maintenir les centrales nucléaires, développer la géothermie et interdire les insecticides néonicotinoïdes.",
+    "detail": "Le candidat veut réduire la dépendance au gaz, planter plus d'arbres en ville et réutiliser les eaux usées. Son budget supprime les subventions aux éoliennes.",
+    "citation": "Fin de l'utilisation des insecticides néonicotinoïdes",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+        "titre": "Élection présidentielle 2027 - Christian Collovati",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "cheve-institutions",
+    "candidat_id": "joel-cheve",
+    "theme_id": "institutions",
+    "resume": "Créer une « Remontée citoyenne » : un service unique où chacun adresse ses demandes à l'État et reçoit une réponse motivée.",
+    "detail": "Le dispositif serait préparé en 2027 et testé en 2028 sur environ 10 % de la population, avant une éventuelle révision de la Constitution en 2030. Son coût est estimé entre 250 et 440 millions d'euros par an. Le candidat refuse de donner un avis personnel sur les autres sujets : les citoyens les trancheraient par cet outil.",
+    "citation": "la Remontée Citoyenne institue un droit permanent de saisine",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Part de la population concernée par le test",
+        "valeur": 10,
+        "unite": "%",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://joelcheve.fr/programme/",
+        "titre": "Programme de Joël Chevé - Présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://joelcheve.fr/avis/",
+        "titre": "Positions de Joël Chevé - Présidentielle 2027",
+        "type": "site-de-campagne",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "rohou-ecologie",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "ecologie",
+    "resume": "Sortir peu à peu des pesticides d'ici 2040, en accompagnant les agriculteurs, et réduire la consommation d'énergie.",
+    "detail": "Les produits les plus dangereux seraient interdits tout de suite. Le projet de son mouvement veut aussi rénover les bâtiments, restaurer les milieux naturels, garder le nucléaire sous conditions de sûreté et créer un Défenseur de l'environnement.",
+    "citation": "Favorable à une sortie progressive des pesticides",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Horizon de sortie des pesticides",
+        "valeur": 2040,
+        "unite": null,
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/",
+        "titre": "Pesticides : accompagner les agriculteurs plutôt que contraindre",
+        "type": "communique",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "rohou-fiscalite",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer de nombreuses niches fiscales et arrêter peu à peu les aides publiques aux entreprises.",
+    "detail": "Les aides sans contrepartie, ou qui servent à verser des dividendes, seraient visées en premier. Il veut aussi simplifier les organismes publics et limiter le recours aux cabinets de conseil.",
+    "citation": "Arrêter progressivement les aides d’État aux entreprises",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/",
+        "titre": "Réponses aux questions du collectif La Colère des Sans Trains",
+        "type": "communique",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "rohou-institutions",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "institutions",
+    "resume": "Élire les assemblées de façon plus proportionnelle et permettre des référendums d'initiative citoyenne.",
+    "detail": "Le projet de son mouvement, qui le présente comme son candidat, prévoit aussi d'associer davantage les habitants aux décisions locales et de protéger le droit de contester en justice les atteintes à l'environnement.",
+    "citation": "Une représentation davantage proportionnelle",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "rohou-retraites",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "retraites",
+    "resume": "Garder la retraite par répartition et tenir compte de la durée de cotisation et des situations individuelles.",
+    "detail": "Le projet de son mouvement, qui le présente comme son candidat, ne fixe ni âge de départ, ni durée de cotisation.",
+    "citation": "Préserver notre système de retraite par répartition",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "rohou-logement",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "logement",
+    "resume": "Construire d'abord dans les zones déjà urbanisées et rénover les logements existants.",
+    "detail": "Le projet de son mouvement, qui le présente comme son candidat, veut limiter l'artificialisation des sols, renforcer les centres-bourgs et construire des bâtiments plus sobres en énergie.",
+    "citation": "La construction doit être prioritairement orientée vers les secteurs déjà urbanisés.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "rohou-europe",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "europe",
+    "resume": "Construire une Europe plus politique, capable d'assurer sa sécurité et de réduire ses dépendances.",
+    "detail": "Le projet de son mouvement, qui le présente comme son candidat, veut aussi renforcer l'ONU et le droit international. Il ne précise pas les compétences à transférer à l'Union.",
+    "citation": "Renforcer l’autonomie stratégique européenne",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "lassalle-pouvoir-d-achat",
+    "candidat_id": "jean-lassalle",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Verser un salaire égal au SMIC à la personne qui s'occupe du foyer ou de l'éducation des enfants.",
+    "detail": "Il l'a dit à un média agricole le 8 octobre 2026, avant que sa candidature soit confirmée. Il pensait notamment aux conjoints d'agriculteurs. Il ne précise pas le financement.",
+    "citation": "J’attribuerai un salaire légal d’un Smic",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.pleinchamp.com/actualite/jean-lassalle-agriculteurs-reprenez-vos-reves.-parce-que-les-reves-ca-permet-de-sortir-du-cauchemar",
+        "titre": "Jean Lassalle : ses propositions pour l’agriculture et 2027",
+        "type": "interview",
+        "date": "2026-10-08"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "billetdoux-ecologie",
+    "candidat_id": "augustin-billetdoux",
+    "theme_id": "ecologie",
+    "resume": "Orienter les entreprises privées vers les urgences sociales et environnementales.",
+    "detail": "Il appelle cette idée « un capitalisme de service public ». Les entreprises agiraient à leur échelle. Franceinfo la résume d'après sa candidature ; son site ne publie pas de programme écrit.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "durif-institutions",
+    "candidat_id": "sylvain-durif",
+    "theme_id": "institutions",
+    "resume": "Instaurer une monarchie absolue de droit divin.",
+    "detail": "C'est la seule mesure rapportée par une source fiable. Franceinfo ne précise pas comment ce régime serait mis en place.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "branco-europe",
+    "candidat_id": "juan-branco",
+    "theme_id": "europe",
+    "resume": "Soumettre à référendum la sortie de l'Union européenne, de l'euro et de l'espace Schengen.",
+    "detail": "Le programme prévoit une période de transition si la sortie est votée. En attendant, la France bloquerait les traités de libre-échange et défendrait davantage ses intérêts à Bruxelles.",
+    "citation": "La sortie de l’Union européenne et de l’euro, soumise à référendum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-defense",
+    "candidat_id": "juan-branco",
+    "theme_id": "defense",
+    "resume": "Soumettre à référendum la sortie de l'OTAN et un service obligatoire, militaire ou civil.",
+    "detail": "Le programme veut arrêter les livraisons d'armes à l'Ukraine, contrôler les industries d'armement et pouvoir produire un million de drones par an en 2032.",
+    "citation": "Référendum sur la sortie de l’OTAN",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Production annuelle de drones visée en 2032",
+        "valeur": 1000000,
+        "unite": "drones",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-institutions",
+    "candidat_id": "juan-branco",
+    "theme_id": "institutions",
+    "resume": "Créer un référendum d'initiative citoyenne sur tous les sujets et rendre les élus révocables.",
+    "detail": "Une assemblée constituante, élue aux deux tiers et tirée au sort pour un tiers, écrirait une nouvelle Constitution en douze mois. Le mandat présidentiel passerait à sept ans. Le poste de Premier ministre et les régions seraient supprimés.",
+    "citation": "Création d’un RIC en toutes matières.",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Durée du mandat présidentiel proposée",
+        "valeur": 7,
+        "unite": "ans",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-fiscalite",
+    "candidat_id": "juan-branco",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer plus de 300 taxes, cotisations et impôts, et rétablir l'impôt sur la fortune.",
+    "detail": "Les prélèvements baisseraient pour tous, sauf pour les 10 % les plus aisés. 90 % des foyers ne paieraient plus de droits de succession, mais les très gros héritages seraient davantage taxés. La TVA augmenterait sur les produits de luxe.",
+    "citation": "Suppression de plus de 300 taxes, cotisations et impôts",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-pouvoir-d-achat",
+    "candidat_id": "juan-branco",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Fixer un SMIC minimal de 1 500 euros net et fusionner les aides sociales dans un revenu minimal universel.",
+    "detail": "Le SMIC pourrait varier selon les territoires au-dessus de ce seuil. La prime d'activité et les chèques énergie seraient supprimés. Les minima sociaux seraient versés automatiquement.",
+    "citation": "rehaussement du seuil minimal national à 1500 euros net",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "SMIC visé, en net",
+        "valeur": 1500,
+        "unite": "euros nets",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-retraites",
+    "candidat_id": "juan-branco",
+    "theme_id": "retraites",
+    "resume": "Aligner les régimes de retraite et tenir compte de l'espérance de vie de chaque métier.",
+    "detail": "Les petites pensions seraient relevées et le patrimoine serait pris en compte. L'abattement fiscal de 10 % des retraités serait supprimé. Le programme n'indique pas d'âge de départ dans ce chapitre.",
+    "citation": "fixation des taux selon l’espérance de vie par catégorie sociale et professionnelle",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-immigration",
+    "candidat_id": "juan-branco",
+    "theme_id": "immigration",
+    "resume": "Fixer des critères d'intégration pour régulariser et poser des conditions au regroupement familial.",
+    "detail": "Les demandes d'asile seraient traitées dans les consulats, avec deux niveaux de protection. Les personnes régularisées auraient des obligations de service envers la nation. Le programme veut attirer des étrangers très qualifiés.",
+    "citation": "Conditionnalisation du regroupement familial",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-securite",
+    "candidat_id": "juan-branco",
+    "theme_id": "securite",
+    "resume": "Confier la police nationale aux communes et remplacer les brigades anticriminalité par une police de proximité.",
+    "detail": "La police judiciaire et le maintien de l'ordre resteraient nationaux. Un récépissé serait remis à chaque contrôle d'identité. Le nombre de douaniers serait doublé.",
+    "citation": "au profit d’une police de proximité",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-ecologie",
+    "candidat_id": "juan-branco",
+    "theme_id": "ecologie",
+    "resume": "Construire 14 réacteurs nucléaires, sortir du marché européen de l'électricité et nationaliser sa distribution.",
+    "detail": "Les aides au solaire iraient aux sites déjà construits, comme les parkings. Le programme veut investir dans le train, supprimer les zones à faibles émissions et relancer la recherche de pétrole et de gaz en Guyane.",
+    "citation": "Construction de 14 EPR 2",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Nouveaux réacteurs prévus",
+        "valeur": 14,
+        "unite": "réacteurs",
+        "valeur_comparable": null
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-logement",
+    "candidat_id": "juan-branco",
+    "theme_id": "logement",
+    "resume": "Créer une garantie universelle des loyers, taxer les propriétaires de nombreux logements et supprimer les aides au logement.",
+    "detail": "L'État gérerait les logements sociaux, réservés aux plus modestes avec un bail de cinq ans renouvelable une fois. Les logements vides depuis plus d'un an devraient être déclarés.",
+    "citation": "Création d’une garantie universelle des loyers.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-education",
+    "candidat_id": "juan-branco",
+    "theme_id": "education",
+    "resume": "Augmenter les enseignants, réduire le nombre d'élèves et intégrer les écoles privées au service public.",
+    "detail": "Il faudrait réussir le brevet pour entrer au lycée. Parcoursup serait supprimé. Les études universitaires seraient gratuites pour les résidents français et les budgets des universités augmenteraient de 30 %.",
+    "citation": "Revalorisation salariale des enseignants et baisse du nombre d’élèves.",
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Hausse du budget des universités",
+        "valeur": 30,
+        "unite": "%",
+        "valeur_comparable": 30
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "branco-sante",
+    "candidat_id": "juan-branco",
+    "theme_id": "sante",
+    "resume": "Remplacer les mutuelles par une Sécurité sociale unique et obliger des médecins à exercer dans les déserts médicaux.",
+    "detail": "Les agences régionales de santé seraient supprimées. Un référendum porterait sur la fin des dépassements d'honoraires. Les maisons de retraite passeraient peu à peu sous le contrôle de l'État.",
+    "citation": "Plan d’urgence d’éradication des déserts médicaux.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://ruches.org/le-projet",
+        "titre": "La Voie - Programme de Juan Branco pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-07-16"
+      }
+    ]
   }
 ]

@@ -1041,7 +1041,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://becht2027.fr/"
+      }
+    ],
     "derniere_verification": "2026-10-09",
     "photo": {
       "fichier": "olivier-becht.webp",
@@ -1414,7 +1419,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de Nous France",
+        "url": "https://www.nousfrance.fr/"
+      }
+    ],
     "derniere_verification": "2026-10-10",
     "photo": {
       "fichier": "xavier-bertrand.webp",
@@ -3644,7 +3654,12 @@
     "parcours": [],
     "soutiens": [],
     "precisions": [],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://anasse2027.fr/"
+      }
+    ],
     "derniere_verification": "2026-10-09",
     "photo": {
       "fichier": "anasse-kazib.webp",
@@ -3771,7 +3786,12 @@
     "parcours": [],
     "soutiens": [],
     "precisions": [],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://dieudolalanne2027.com/"
+      }
+    ],
     "derniere_verification": "2026-10-09",
     "photo": {
       "fichier": "francis-lalanne.webp",
@@ -4643,6 +4663,10 @@
       {
         "libelle": "Site du Parti animaliste",
         "url": "https://parti-animaliste.fr/"
+      },
+      {
+        "libelle": "Page de campagne",
+        "url": "https://parti-animaliste.fr/mira-markovic-2027"
       }
     ],
     "derniere_verification": "2026-10-11",
@@ -4681,7 +4705,12 @@
     "parcours": [],
     "soutiens": [],
     "precisions": [],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://benoitmathieu2027.fr/"
+      }
+    ],
     "derniere_verification": "2026-10-09",
     "photo": null,
     "biographie": {
@@ -5119,7 +5148,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://trajectoire2027.fr/"
+      }
+    ],
     "derniere_verification": "2026-10-09",
     "photo": null,
     "biographie": {
@@ -7896,7 +7930,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site du mouvement Les Ruches",
+        "url": "https://ruches.org/"
+      }
+    ],
     "derniere_verification": "2026-10-26",
     "photo": null,
     "biographie": {
@@ -8009,7 +8048,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site du mouvement À nous maintenant",
+        "url": "https://www.anousmaintenant.fr/"
+      }
+    ],
     "derniere_verification": "2026-10-26",
     "photo": null,
     "biographie": {
@@ -8253,7 +8297,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://billetdoux2027.fr/"
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "photo": null,
     "biographie": {
@@ -8325,7 +8374,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://joelcheve.fr/"
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "photo": null,
     "biographie": {
@@ -8379,7 +8433,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://www.xn--lepeuplefranais2027-hyb.fr/"
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "photo": null,
     "biographie": {
@@ -8442,7 +8501,12 @@
         }
       }
     ],
-    "liens_officiels": [],
+    "liens_officiels": [
+      {
+        "libelle": "Page de campagne du Mouvement écologiste indépendant",
+        "url": "https://les-ecologistes-mei.org/erwan-rohou/"
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "photo": null,
     "biographie": {

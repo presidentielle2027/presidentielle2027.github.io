@@ -114,6 +114,17 @@
           "type": "programme-officiel",
           "date": "2026-12-18"
         }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "favorable",
+        "extrait": "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d’annuité.",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -231,6 +242,28 @@
           "titre": "Équinoxe - Notre réforme des retraites",
           "type": "programme-officiel",
           "date": "2026-12-18"
+        }
+      },
+      {
+        "candidat_id": "olivier-becht",
+        "avis": "favorable",
+        "extrait": "Chacun pourra compléter sa pension par une épargne de capitalisation, que parents et grands-parents pourront abonder en franchise d’impôt.",
+        "source": {
+          "url": "https://becht2027.fr/chapitre/partie-5/",
+          "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "favorable",
+        "extrait": "C'est ce que l'on appelle la capitalisation en complément de la répartition.",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
         }
       }
     ]
@@ -355,6 +388,39 @@
         "source": {
           "url": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
           "titre": "Immigration à points : critères et quotas | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "favorable",
+        "extrait": "Régularisation de tous les sans-papiers, liberté de circulation et d’installation.",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "favorable",
+        "extrait": "liberté de circulation et d’installation, régularisation de tous les sans-papiers",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+          "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+          "type": "discours",
+          "date": "2026-09-12"
+        }
+      },
+      {
+        "candidat_id": "jean-francois-legendre",
+        "avis": "oppose",
+        "extrait": "Les migrants clandestins, donc illégaux, qui ne bénéficieront pas d'aides et qui sont voués à être renvoyés dans leur pays d'origine.",
+        "source": {
+          "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+          "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
@@ -569,6 +635,28 @@
           "type": "programme-officiel",
           "date": "2026-11-18"
         }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "favorable",
+        "extrait": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession.",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie - Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-07-16"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "oppose",
+        "extrait": "Pas de retour de l'ISF.",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -709,6 +797,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "favorable",
+        "extrait": "Rehaussement des seuils de taxation de l’héritage au-delà de 40 millions d’euros (confiscatoire à partir de 100 millions)",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie - Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-07-16"
+        }
       }
     ]
   },
@@ -782,6 +881,28 @@
           "titre": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
           "type": "article-de-presse",
           "date": "2026-10-30"
+        }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "favorable",
+        "extrait": "SMIC à 2000 € net, revalorisation de toutes les allocations, augmentation des salaires de 500 €, indexation sur l’inflation.",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "favorable",
+        "extrait": "Il faut augmenter les salaires et les pensions de 400 euros par mois pour tous et toutes. Il ne faut pas un seul revenu sous les 2000 euros net.",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+          "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+          "type": "discours",
+          "date": "2026-09-12"
         }
       }
     ]
@@ -900,6 +1021,17 @@
           "titre": "Économie et finances - Debout La France",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "favorable",
+        "extrait": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA.",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie - Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-07-16"
         }
       }
     ]
@@ -1115,6 +1247,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "francis-lalanne",
+        "avis": "oppose",
+        "extrait": "Sortie de l'Union Européenne pour retrouver la maîtrise de nos lois et de nos frontières.",
+        "source": {
+          "url": "https://dieudolalanne2027.com/programme/",
+          "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+          "type": "programme-officiel",
+          "date": "2026-07-26"
+        }
       }
     ]
   },
@@ -1208,6 +1351,28 @@
         "source": {
           "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
           "titre": "Affaires étrangères - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "francis-lalanne",
+        "avis": "favorable",
+        "extrait": "Sortie de l'OTAN : Retrouver notre indépendance militaire et diplomatique, refuser de participer aux guerres impérialistes.",
+        "source": {
+          "url": "https://dieudolalanne2027.com/programme/",
+          "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+          "type": "programme-officiel",
+          "date": "2026-07-26"
+        }
+      },
+      {
+        "candidat_id": "jean-francois-legendre",
+        "avis": "oppose",
+        "extrait": "Nos alliances et partenariats sont nombreux (Union Européenne, Organisation du traité de l'Atlantique nord, Organisation des Nations unies, Organisation Mondiale du Commerce…) : ils doivent perdurer et être renforcés.",
+        "source": {
+          "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+          "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
@@ -1392,6 +1557,50 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "oppose",
+        "extrait": "Pas un euro pour la guerre, démantèlement de la machine de guerre française",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "oppose",
+        "extrait": "pas un homme, pas une femme, pas un euro pour les guerres impérialistes",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+          "titre": "Intervention de Selma Labib à la Fête de l'Humanité 2026",
+          "type": "discours",
+          "date": "2026-09-12"
+        }
+      },
+      {
+        "candidat_id": "gilles-platret",
+        "avis": "favorable",
+        "extrait": "accélération du réarmement militaire français face aux menaces extérieures",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+          "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+          "type": "article-de-presse",
+          "date": "2026-10-10"
+        }
+      },
+      {
+        "candidat_id": "jean-francois-legendre",
+        "avis": "oppose",
+        "extrait": "Les efforts qui seront demandés et les économies réalisées devront financer autre chose que des bombes et des chars.",
+        "source": {
+          "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+          "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -1496,6 +1705,39 @@
         "source": {
           "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
           "titre": "Deuxième fondation de l’avenir — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "olivier-becht",
+        "avis": "oppose",
+        "extrait": "Parcoursup sera supprimé et remplacé par une épreuve complémentaire au baccalauréat, propre à chaque spécialité",
+        "source": {
+          "url": "https://becht2027.fr/chapitre/partie-4/",
+          "titre": "Un nouveau modèle économique - Olivier Becht Président 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "oppose",
+        "extrait": "Fin des MIG (ex-SNU) et de Parcoursup.",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie - Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-07-16"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "nuance",
+        "extrait": "L'outil Parcoursup sera à améliorer.",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
@@ -1710,6 +1952,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "favorable",
+        "extrait": "Expropriation des logements vides, plafonnement et gel des loyers.",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -1869,6 +2122,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "favorable",
+        "extrait": "Supprimer la loi SRU qui impose à toutes les communes des contraintes budgétaires et sécuritaires",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -1984,6 +2248,17 @@
           "type": "article-de-presse",
           "date": "2026-11-12"
         }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "favorable",
+        "extrait": "La réduction des effectifs de la fonction publique ne sera pas liée à l'IA mais au non-remplacement des départs en retraite",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -2033,6 +2308,17 @@
         "source": {
           "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
           "titre": "L'Avenir en commun - Chapitre 2 : Élever le niveau d’éducation et de savoirs",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "oppose",
+        "extrait": "La mise en place d'uniforme n'a pas convaincu donc fin de cette mesure qui est coûteuse d'autant plus",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }

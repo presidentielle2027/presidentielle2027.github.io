@@ -119,6 +119,41 @@ disant la même chose) et leur `derniere_verification` mise à jour.
   s'y oppose dans les sources lues, elles ne départagent pas) ; proportionnelle
   et installation des médecins (moins de quatre positions vérifiables).
 
+### Dix-sept fiches complétées (29 décembre 2026)
+Dix-sept candidats déclarés n'avaient aucune position. Leurs sites officiels, leurs
+discours et la presse ont été lus. **94 positions sont ajoutées.** Ces notes
+remplacent celles, plus bas, qui disent que ces candidats n'ont pas de site ou de
+programme. Ce qui reste ouvert :
+
+- **Pages sans date** : les sites de Kazib, Mathieu, Mlekuz, Legendre, Becht,
+  Collovati et Chevé n'indiquent pas de date. La date retenue est celle de la
+  lecture. Le site de Collovati change souvent : à relire régulièrement.
+- **Juan Branco** : son site est `ruches.org`. Plusieurs points de son programme
+  sont soumis à référendum : ils ne sont pas codés dans le questionnaire
+  (OTAN, Union européenne). L'arrêt des livraisons d'armes à l'Ukraine ne l'est pas non
+  plus, car la question porte sur toute l'aide.
+- **Christian Collovati** : il écrit « Réduire l'AME », puis la supprime dans son
+  budget. Il annonce la fin du droit d'asile, puis des demandes en ambassade. L'AME
+  et le droit du sol ne sont pas codés dans le questionnaire.
+- **Erwan Rohou** : quatre positions viennent du projet 2027 de son parti, qui le
+  présente comme son candidat. La fiche le dit. L'écologie et la fiscalité
+  viennent aussi de textes qu'il a signés.
+- **Xavier Bertrand** : trois prises de parole de novembre et décembre 2026. Son
+  programme n'est pas publié. À reprendre après sa déclaration, annoncée pour janvier.
+- **Gilles Platret** : tout vient de son communiqué du 9 octobre, repris par la presse.
+  Son « soutien au pouvoir d'achat » n'est pas détaillé : écarté.
+- **Jean Lassalle** : une seule position récente. `resistons-france.fr` présente
+  encore le programme de 2022 : non repris.
+- **Augustin Billetdoux** et **Sylvain Durif** : une seule position chacun, d'après
+  franceinfo. Le site de Billetdoux ne publie pas de programme écrit. `elvita2027.com`
+  est en maintenance et `durif2027.com` renvoie vers un site parodique : écartés.
+  Un programme de Durif est hébergé par `2027presidentielle.fr`, un site tiers :
+  non repris.
+- **Mira Markovic** : seul son communiqué d'investiture est utilisé. Le programme
+  général du Parti animaliste date d'élections passées.
+- **Joël Chevé, Benoît Mathieu et Manolo Mlekuz** ne proposent qu'une réforme des
+  institutions, et le disent eux-mêmes. Les autres thèmes restent vides.
+
 ### Candidatures retrouvées, et ce qui reste ouvert (26 octobre 2026)
 Le panorama de Public Sénat du 14 octobre et celui de franceinfo du 22 octobre
 nommaient six candidatures que le site ignorait. **Les six sont enregistrées.**
