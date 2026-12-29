@@ -187,7 +187,7 @@ function constater(
 
 /* ------------------------------------------------------------------ réseau */
 
-const AGENT = 'presidentielle-2027-veille (+https://github.com/Romain03/presidentielle-2027)';
+const AGENT = 'presidentielle-2027-veille (+https://github.com/presidentielle2027/presidentielle2027.github.io)';
 
 type Reponse = { statut: number; html: string; adresse: string } | { statut: number; erreur: string };
 

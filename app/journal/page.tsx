@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Ce qui a changé dans les données du site, à quelle date, et le lien vers la modification.',
 };
 
-const DEPOT = 'https://github.com/Romain03/presidentielle-2027';
+const DEPOT = 'https://github.com/presidentielle2027/presidentielle2027.github.io';
 
 const LIBELLES_FICHIER: Record<string, string> = {
   'candidats.json': 'Candidats',

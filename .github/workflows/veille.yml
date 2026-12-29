@@ -83,7 +83,7 @@ jobs:
               echo
               echo 'À vérifier : la tâche « presidentielle-veille » dans l’application Claude, puis le relais sur https://claude.ai/code/routines. Ce ticket se ferme seul une fois le retard rattrapé.'
             } > retard.md
-            gh issue create --title "$titre" --body-file retard.md --assignee "$GITHUB_REPOSITORY_OWNER"
+            gh issue create --title "$titre" --body-file retard.md --assignee Romain03
           elif [ "$RETARD" = '0' ] && [ -n "$numero" ]; then
             gh issue close "$numero" --comment 'Retard rattrapé.'
           fi

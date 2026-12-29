@@ -77,12 +77,14 @@ construit le site et le publie à chaque `push` sur `main`. Le workflow exécute
 les tests d'abord, donc une donnée malformée ou une proposition sans source
 bloque le déploiement.
 
-Un dépôt de projet est servi depuis un sous-chemin
-(`https://<compte>.github.io/<dépôt>/`). Le workflow passe donc
-`NEXT_PUBLIC_BASE_PATH=/<nom-du-dépôt>` à la construction ; en local la
-variable est absente et le site reste à la racine. Il crée aussi un fichier
-`.nojekyll`, sans lequel GitHub Pages ignorerait le dossier `_next` et ne
-servirait rien.
+Le dépôt `presidentielle2027.github.io` donne son nom à l'adresse
+<https://presidentielle2027.github.io> : le site est servi à la racine. Le
+workflow crée aussi un fichier `.nojekyll`, sans lequel GitHub Pages ignorerait
+le dossier `_next` et ne servirait rien.
+
+L'ancienne adresse (`romain03.github.io/presidentielle-2027`) redirige page par
+page vers celle-ci. Le dépôt `Romain03/presidentielle-2027` ne sert plus qu'à
+cela : le supprimer casserait les liens déjà partagés.
 
 Pour un autre hébergeur servant à la racine (Vercel, Netlify, Cloudflare
 Pages), il n'y a aucune variable à définir : il suffit de publier `out/`.

@@ -49,7 +49,7 @@ export default function PiedDePage() {
               {groupe.titre === 'Comprendre le site' && (
                 <li>
                   <a
-                    href="https://github.com/Romain03/presidentielle-2027"
+                    href="https://github.com/presidentielle2027/presidentielle2027.github.io"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="lien inline-block py-1.5"

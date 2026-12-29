@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'Qui publie ce site, comment signaler une erreur, et ce que le site ne fait pas.',
 };
 
-const DEPOT = 'https://github.com/Romain03/presidentielle-2027';
+const DEPOT = 'https://github.com/presidentielle2027/presidentielle2027.github.io';
 
 export default function PageAPropos() {
   return (
@@ -39,7 +39,7 @@ export default function PageAPropos() {
             rel="noopener noreferrer"
             className="lien"
           >
-            github.com/Romain03/presidentielle-2027
+            github.com/presidentielle2027/presidentielle2027.github.io
             <span aria-hidden="true"> ↗</span>
             <span className="sr-only"> (nouvelle fenêtre)</span>
           </a>

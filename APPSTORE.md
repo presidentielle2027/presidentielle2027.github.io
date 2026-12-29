@@ -141,7 +141,7 @@ que l'utilisateur choisit d'ouvrir. Dans le questionnaire de confidentialité
 d'App Store Connect, répondre « Aucune donnée collectée ». C'est un point fort,
 à mentionner dans la description.
 
-**URL d'assistance** : <https://github.com/Romain03/presidentielle-2027>
+**URL d'assistance** : <https://github.com/presidentielle2027/presidentielle2027.github.io>
 
 ---
 
