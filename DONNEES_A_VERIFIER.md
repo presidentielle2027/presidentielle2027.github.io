@@ -119,6 +119,27 @@ disant la même chose) et leur `derniere_verification` mise à jour.
   s'y oppose dans les sources lues, elles ne départagent pas) ; proportionnelle
   et installation des médecins (moins de quatre positions vérifiables).
 
+### Quatre fiches complétées (30 décembre 2026)
+Asselineau, Arthaud, Bertrand et Philippot ont été repris à partir de leurs
+pages officielles, lues en entier. Ce qui reste ouvert :
+- **Florian Philippot** : toutes ses positions viennent du projet des
+  Patriotes, dont il est le président et le candidat. À remplacer par son
+  programme personnel s'il en publie un. Rien sur le logement.
+- **Nathalie Arthaud** : la brève du 21 juillet sur la réquisition des
+  logements vacants et l'article sur Parcoursup ne sont pas signés d'elle ;
+  ils ne lui sont pas attribués. Rien sur la sécurité.
+- **François Asselineau** : son programme 2027 est annoncé « en cours
+  d'élaboration ». Les pages d'upr.fr résument ses entretiens ; les vidéos
+  n'ont pas été écoutées. Le texte du 29 juin 2026 contre l'aide à mourir
+  n'est pas signé : il n'est pas repris dans le questionnaire. Rien sur le
+  logement, seulement un constat.
+- **Xavier Bertrand** : candidature pas encore officielle. Son projet est
+  annoncé comme écrit (L'Opinion, 10 décembre) mais n'est pas publié. Durée du
+  mandat à préciser : il parle d'un mandat unique de cinq ans pour lui, et d'un
+  septennat unique soumis à référendum. Les quotas migratoires et les peines
+  planchers, évoqués en octobre 2025, n'ont pas été retrouvés dans ses textes
+  de 2026 et ne sont pas publiés.
+
 ### Dix-sept fiches complétées (29 décembre 2026)
 Dix-sept candidats déclarés n'avaient aucune position. Leurs sites officiels, leurs
 discours et la presse ont été lus. **94 positions sont ajoutées.** Ces notes

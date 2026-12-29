@@ -125,6 +125,28 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "xavier-bertrand",
+        "avis": "oppose",
+        "extrait": "Si on vit plus longtemps, il faut accepter de travailler plus longtemps, de repousser l’âge légal",
+        "source": {
+          "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+          "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+          "type": "article-de-presse",
+          "date": "2026-08-19"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "favorable",
+        "extrait": "La candidate anticapitaliste défend la retraite à 60 ans avec 40 annuités",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-10-02/presidentielle-2027-depart-60-ans-hausse-des-petites-pensions-penibilite-quelles",
+          "titre": "Présidentielle 2027 : départ à 60 ans, hausse des petites pensions, pénibilité... Quelles sont les propositions des candidats de gauche sur les retraites ?",
+          "type": "article-de-presse",
+          "date": "2026-10-02"
+        }
       }
     ]
   },
@@ -264,6 +286,17 @@
           "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "xavier-bertrand",
+        "avis": "favorable",
+        "extrait": "Outre l’ajout d’un étage de capitalisation obligatoire, il souhaite confier la gestion du régime de base aux partenaires sociaux.",
+        "source": {
+          "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+          "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+          "type": "article-de-presse",
+          "date": "2026-08-19"
         }
       }
     ]
@@ -423,6 +456,28 @@
           "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "favorable",
+        "extrait": "Régularisation de tous les sans-papiers, liberté de circulation et d’installation pour chaque être humain de cette planète !",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+          "type": "programme-officiel",
+          "date": "2026-06-26"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "oppose",
+        "extrait": "Renvoyer les clandestins chez eux et appliquer les OQTF (Obligation de Quitter le Territoire).",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
         }
       }
     ]
@@ -904,6 +959,17 @@
           "type": "discours",
           "date": "2026-09-12"
         }
+      },
+      {
+        "candidat_id": "francois-asselineau",
+        "avis": "favorable",
+        "extrait": "une revalorisation du salaire minimum, accompagnée d'une baisse ciblée des cotisations sociales pour les petites et moyennes entreprises.",
+        "source": {
+          "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+          "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
+          "type": "site-de-parti",
+          "date": "2026-09-11"
+        }
       }
     ]
   },
@@ -1150,6 +1216,17 @@
           "titre": "Marine Le Pen présente le «contre-budget» du RN pour 2027, une attaque contre les renouvelables et les agences environnementales — Vert",
           "type": "article-de-presse",
           "date": "2026-10-07"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "oppose",
+        "extrait": "En finir avec les éoliennes sur terre et en mer.",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
         }
       }
     ]
@@ -1505,6 +1582,17 @@
           "type": "programme-officiel",
           "date": "2026-09-24"
         }
+      },
+      {
+        "candidat_id": "francois-asselineau",
+        "avis": "favorable",
+        "extrait": "arrêt immédiat de tout versement d'aides financières et militaires à l'Ukraine dès sa prise de fonction.",
+        "source": {
+          "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+          "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+          "type": "site-de-parti",
+          "date": "2026-09-30"
+        }
       }
     ]
   },
@@ -1600,6 +1688,28 @@
           "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "xavier-bertrand",
+        "avis": "favorable",
+        "extrait": "Nous devons investir davantage dans notre défense, accélérer nos capacités de production et garantir à nos armées les équipements dont elles ont besoin.",
+        "source": {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-euronaval-puissance-maritime/",
+          "titre": "Euronaval 2026 : la France doit rester une grande puissance maritime",
+          "type": "site-de-campagne",
+          "date": "2026-11-05"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "Confiscation des bénéfices de ces profiteurs de guerre : les milliards pour les hôpitaux, les écoles, pas pour la guerre !",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+          "type": "programme-officiel",
+          "date": "2026-06-26"
         }
       }
     ]
@@ -1866,6 +1976,17 @@
           "titre": "Sécurité — Le programme — Avec Édouard 2027",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "Les actes graves doivent être jugés comme tels : qui tue comme un adulte doit être jugé comme un adulte.",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
         }
       }
     ]
@@ -2258,6 +2379,39 @@
           "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "xavier-bertrand",
+        "avis": "favorable",
+        "extrait": "Xavier Bertrand veut réduire de 20 milliards d’euros par an les dépenses publiques pendant cinq ans, et baisser le nombre de fonctionnaires.",
+        "source": {
+          "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+          "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+          "type": "article-de-presse",
+          "date": "2026-08-19"
+        }
+      },
+      {
+        "candidat_id": "francois-asselineau",
+        "avis": "oppose",
+        "extrait": "il écarte les suppressions massives de postes de fonctionnaires, qu'il juge contre-productives pour les recettes publiques",
+        "source": {
+          "url": "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
+          "titre": "François Asselineau invité de Nicolas Stoquer sur GP-TV",
+          "type": "site-de-parti",
+          "date": "2026-10-01"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "Si nous demandions au personnel des hôpitaux, des Ehpad, de l’éducation, des transports publics, d’établir une liste d’embauches dont ils auraient besoin, on arriverait à des centaines de milliers d’emplois à créer tout de suite !",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+          "type": "programme-officiel",
+          "date": "2026-06-26"
         }
       }
     ]

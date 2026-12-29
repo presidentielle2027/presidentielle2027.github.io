@@ -4525,9 +4525,9 @@
     "id": "philippot-defense",
     "candidat_id": "florian-philippot",
     "theme_id": "defense",
-    "resume": "Quitter l'OTAN et cesser l'aide à l'Ukraine.",
-    "detail": "Le projet présente l'appartenance à l'OTAN comme un risque pour la France et défend une diplomatie indépendante.",
-    "citation": "Cesser d'entretenir la guerre en",
+    "resume": "Quitter l'OTAN, cesser l'aide à l'Ukraine et garder une dissuasion nucléaire strictement nationale.",
+    "detail": "Le projet refuse une armée européenne et tout partage de la dissuasion avec l'Union européenne. Il demande une initiative diplomatique pour la paix en Ukraine et au Moyen-Orient.",
+    "citation": "Quitter l’OTAN est l’une des conditions de notre indépendance sur la scène internationale.",
     "nature": "programme_officiel",
     "indicateurs": [],
     "derniere_verification": "2026-12-29",
@@ -4565,14 +4565,26 @@
     "id": "asselineau-europe",
     "candidat_id": "francois-asselineau",
     "theme_id": "europe",
-    "resume": "Quitter l'Union européenne, l'euro et l'OTAN.",
-    "detail": "Le candidat défend cette « triple libération » comme préalable à ses autres mesures. Son programme pour 2027 n'a pas été trouvé ; seule la page d'accueil actuelle de son parti est utilisée ici.",
-    "citation": "Libérons-nous de l'UE, de l'€, de l'OTAN",
-    "nature": "programme_officiel",
+    "resume": "Quitter l'Union européenne et l'euro, en activant l'article 50 dès la première semaine du mandat.",
+    "detail": "La sortie serait négociée sous deux ans, sans référendum préalable : le candidat estime que son élection vaudrait mandat. Un nouveau franc remplacerait l'euro à égalité de valeur. Son programme complet pour 2027 n'est pas encore publié.",
+    "citation": "dès la première semaine de son mandat",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+        "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+        "type": "site-de-parti",
+        "date": "2026-09-30"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
+        "titre": "François Asselineau invité de Nicolas Stoquer sur GP-TV",
+        "type": "site-de-parti",
+        "date": "2026-10-01"
+      },
       {
         "url": "https://upr.fr/",
         "titre": "Union Populaire Républicaine",
@@ -4671,14 +4683,33 @@
     "id": "arthaud-pouvoir-d-achat",
     "candidat_id": "nathalie-arthaud",
     "theme_id": "pouvoir-d-achat",
-    "resume": "Porter le SMIC à 2 200 euros net par mois.",
-    "detail": "La candidate a défendu cette mesure lors de son premier meeting de campagne, en septembre 2026.",
-    "citation": null,
+    "resume": "Porter le SMIC à 2 200 euros net par mois et indexer salaires, retraites et pensions sur les prix.",
+    "detail": "La candidate demande aussi de répartir le travail entre tous sans perte de salaire. Elle présente ces mesures comme des objectifs de lutte, à obtenir par la mobilisation, et non comme des promesses électorales.",
+    "citation": "Nous défendrons le SMIC à 2 200 € nets.",
     "nature": "declaration_publique",
-    "indicateurs": [],
+    "indicateurs": [
+      {
+        "libelle": "SMIC mensuel net",
+        "valeur": 2200,
+        "unite": "euros",
+        "valeur_comparable": 2200
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+        "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+        "type": "site-de-parti",
+        "date": "2026-09-26"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+        "titre": "Nathalie Arthaud, le camp des travailleurs (dépliant de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-11-03"
+      },
       {
         "url": "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo",
         "titre": "\"Plus Léon Trotski que Léon XIV\": premier meeting de campagne pour Arthaud et LO | La Gazette France",
@@ -6105,11 +6136,18 @@
     "id": "bertrand-fiscalite",
     "candidat_id": "xavier-bertrand",
     "theme_id": "fiscalite",
-    "resume": "Réduire la dépense publique, mais miser autant sur la croissance que sur les économies.",
-    "detail": "Il veut lever les freins à l'investissement et à l'embauche : normes, complexité administrative, lenteur des décisions. Il critique la surenchère sur le montant des économies et n'en annonce pas.",
+    "resume": "Réduire la dépense publique de 20 milliards d'euros par an pendant cinq ans, sans créer de nouveaux impôts.",
+    "detail": "Les économies porteraient notamment sur les retraites et l'assurance chômage, mais pas sur la santé, avec moins de fonctionnaires. Il veut miser autant sur la croissance que sur les économies, en allégeant normes et démarches des entreprises.",
     "citation": "Le redressement de la France ne peut pas se résumer à un exercice comptable.",
     "nature": "declaration_publique",
-    "indicateurs": [],
+    "indicateurs": [
+      {
+        "libelle": "Baisse annuelle des dépenses publiques",
+        "valeur": 20,
+        "unite": "milliards d'euros",
+        "valeur_comparable": 20
+      }
+    ],
     "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
@@ -6118,6 +6156,12 @@
         "titre": "Finances publiques : « Nous ne redresserons pas la France sans croissance forte »",
         "type": "site-de-campagne",
         "date": "2026-12-01"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-19"
       }
     ]
   },
@@ -6125,8 +6169,8 @@
     "id": "bertrand-institutions",
     "candidat_id": "xavier-bertrand",
     "theme_id": "institutions",
-    "resume": "Recentrer l'État sur moins de missions et laisser plus de liberté aux territoires pour appliquer les règles.",
-    "detail": "L'État garderait les missions régaliennes et les grandes orientations. Il propose de donner aux préfets davantage de liberté pour adapter les règles aux réalités locales.",
+    "resume": "Laisser plus de liberté aux territoires pour appliquer les règles et limiter le président à un seul mandat.",
+    "detail": "L'État se concentrerait sur ses missions essentielles. Un référendum proposerait un septennat unique. Un conseiller territorial remplacerait les conseillers départementaux et régionaux, soit environ 40 % d'élus en moins.",
     "citation": "Un État qui s’occupe de moins de choses, mais qui s’en occupe mieux.",
     "nature": "declaration_publique",
     "indicateurs": [],
@@ -6138,6 +6182,18 @@
         "titre": "La République des territoires : faire enfin confiance aux maires et aux régions",
         "type": "site-de-campagne",
         "date": "2026-11-27"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
+        "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
+        "type": "site-de-campagne",
+        "date": "2026-11-13"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/08/je-nai-pas-le-profil-dune-prise-de-guerre-je-trace-ma-route-le-pari-de-xavier-bertrand-pour-simposer-comme-candidat-de-la-droite-et-du-centre-le-figaro/",
+        "titre": "« Je n’ai pas le profil d’une prise de guerre, je trace ma route » (Le Figaro, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-04"
       }
     ]
   },
@@ -7444,6 +7500,865 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ]
+  },
+  {
+    "id": "philippot-education",
+    "candidat_id": "florian-philippot",
+    "theme_id": "education",
+    "resume": "Consacrer la moitié du temps scolaire en primaire au français et mettre fin au collège unique.",
+    "detail": "Des parcours différents seraient proposés dès 14 ans, y compris l'apprentissage. Le projet prévoit aussi de mieux payer les enseignants, de lever les restrictions sur l'instruction en famille et de garder l'école sans intelligence artificielle.",
+    "citation": "Revaloriser la voie professionnelle et en finir avec le collège unique.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-fiscalite",
+    "candidat_id": "florian-philippot",
+    "theme_id": "fiscalite",
+    "resume": "Redresser les comptes sans augmenter les impôts, par 60 milliards d'euros d'économies par an.",
+    "detail": "Les économies viseraient la contribution à l'Union européenne, les doublons des collectivités, l'immigration et les aides à l'énergie. Le projet annonce aussi un allègement pour les indépendants et les petites entreprises et une moindre taxation des petits héritages.",
+    "citation": null,
+    "nature": "programme_officiel",
+    "indicateurs": [
+      {
+        "libelle": "Économies annuelles visées",
+        "valeur": 60,
+        "unite": "milliards d'euros",
+        "valeur_comparable": 60
+      }
+    ],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-immigration",
+    "candidat_id": "florian-philippot",
+    "theme_id": "immigration",
+    "resume": "Rétablir les frontières nationales, quitter la Cour européenne des droits de l'homme et mettre fin à l'immigration de travail.",
+    "detail": "Le projet prévoit de quitter l'espace Schengen, d'appliquer les obligations de quitter le territoire et de refuser le pacte migratoire européen. La nationalité dépendrait de la maîtrise du français et de l'adhésion aux valeurs du pays.",
+    "citation": "Retrouver des frontières nationales en quittant l’espace Schengen et l’UE.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-institutions",
+    "candidat_id": "florian-philippot",
+    "theme_id": "institutions",
+    "resume": "Créer un référendum d'initiative citoyenne sur tout sujet et réserver au référendum toute révision de la Constitution.",
+    "detail": "La révision par le Congrès serait supprimée. Les élus et responsables publics condamnés définitivement pour corruption seraient inéligibles à vie.",
+    "citation": "Ne permettre la révision de la Constitution que par référendum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-pouvoir-d-achat",
+    "candidat_id": "florian-philippot",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Baisser les tarifs de l'électricité en quittant le marché européen et en rétablissant le monopole public d'EDF.",
+    "detail": "Le projet prévoit aussi de renationaliser les autoroutes, de rétablir des prix planchers pour les agriculteurs et de mieux encadrer les prix des produits de première nécessité outre-mer.",
+    "citation": "Quitter le marché européen de l’électricité.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-retraites",
+    "candidat_id": "florian-philippot",
+    "theme_id": "retraites",
+    "resume": "Baisser l'âge de départ à la retraite si les Français le souhaitent, une fois la France sortie de l'Union européenne.",
+    "detail": "Le projet ne fixe ni âge ni durée de cotisation.",
+    "citation": "Baisser l’âge de départ à la retraite.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-sante",
+    "candidat_id": "florian-philippot",
+    "theme_id": "sante",
+    "resume": "Supprimer les agences régionales de santé et créer des centres de santé locaux pour désengorger l'hôpital.",
+    "detail": "Les effectifs hospitaliers iraient en priorité aux postes soignants. Le projet prévoit aussi de supprimer le Conseil de l'Ordre, de garantir la liberté vaccinale et de quitter l'Organisation mondiale de la santé.",
+    "citation": "Il faut supprimer les ARS (Agences régionales de santé).",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-securite",
+    "candidat_id": "florian-philippot",
+    "theme_id": "securite",
+    "resume": "Rétablir les peines planchers, une police de proximité et construire des dizaines de milliers de places de prison.",
+    "detail": "L'excuse de minorité ne s'appliquerait plus que sur décision motivée du juge. Les aides pourraient être suspendues pour les parents de mineurs récidivistes, et les prisonniers étrangers seraient expulsés.",
+    "citation": "Recréer une police de proximité visible et permanente.",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-defense",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "defense",
+    "resume": "Refuser la hausse des dépenses militaires et confisquer les bénéfices des industries d'armement.",
+    "detail": "La brochure critique les 36 milliards d'euros ajoutés au budget de l'armée et veut exproprier sans indemnité les actionnaires de l'armement. Selon elle, seul un renversement du capitalisme peut arrêter les guerres.",
+    "citation": "les milliards pour les hôpitaux, les écoles, pas pour la guerre !",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-06-26"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-ecologie",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "ecologie",
+    "resume": "Planifier l'économie à l'échelle internationale et supprimer la propriété privée des grands moyens de production.",
+    "detail": "Pour la candidate, c'est la condition pour réorganiser l'énergie et les transports face au réchauffement. Elle s'oppose aux méga-bassines et veut contraindre les multinationales les plus polluantes à financer leur transition.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/editoriaux/politique-ecologique-consequente-cest-renverser-capitalisme-195906.html",
+        "titre": "La politique écologique conséquente, c’est de renverser le capitalisme",
+        "type": "site-de-parti",
+        "date": "2026-07-20"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-education",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "education",
+    "resume": "Consacrer à l'éducation des milliards réquisitionnés sur les profits et les fortunes du grand patronat.",
+    "detail": "La candidate dénonce les classes surchargées, les bâtiments vétustes, le manque d'enseignants et la sélection sociale. Elle soutient le mouvement lycéen de l'automne 2026. Elle ne donne pas de montant.",
+    "citation": "L’argent doit aller à l’éducation, pas aux marchands de canon !",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html",
+        "titre": "Vive la mobilisation lycéenne, et faisons naître celle des travailleurs !",
+        "type": "site-de-parti",
+        "date": "2026-10-04"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-europe",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "europe",
+    "resume": "Rejeter « l'Europe-forteresse » et le protectionnisme, au nom de l'union des travailleurs de tous les pays.",
+    "detail": "La brochure ne demande pas de sortir de l'Union européenne. Elle oppose au repli national la liberté de circulation et la solidarité entre travailleurs.",
+    "citation": "À bas l’Europe-forteresse !",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-06-26"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-fiscalite",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "fiscalite",
+    "resume": "Confisquer les bénéfices des profiteurs de guerre et rendre publics les comptes des grandes entreprises.",
+    "detail": "Le secret commercial et bancaire serait supprimé. La candidate s'oppose aux baisses de cotisations sociales, qu'elle juge payées par les salariés, et critique les aides publiques aux entreprises.",
+    "citation": "Il faut supprimer le secret commercial et bancaire !",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+        "titre": "Nathalie Arthaud, le camp des travailleurs (dépliant de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-11-03"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-06-26"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html",
+        "titre": "Pouvoir d’achat : il faut augmenter tous les salaires !",
+        "type": "site-de-parti",
+        "date": "2026-11-09"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-immigration",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "immigration",
+    "resume": "Régulariser tous les sans-papiers et permettre à chacun de circuler et de s'installer librement.",
+    "detail": "La brochure demande la fin des expulsions. La candidate estime que le patronat, et non les immigrés, est responsable du chômage et des bas salaires.",
+    "citation": null,
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-06-26"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/editoriaux/menace-vient-immigres-ceuta-propres-dirigeants-196142.html",
+        "titre": "La menace ne vient pas des immigrés de Ceuta, mais de nos propres dirigeants !",
+        "type": "site-de-parti",
+        "date": "2026-08-03"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-institutions",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "institutions",
+    "resume": "Donner le pouvoir aux travailleurs par les luttes, et non par l'élection.",
+    "detail": "La candidate estime que le vrai pouvoir appartient aux grands propriétaires d'entreprises. Elle présente sa candidature comme un moyen de préparer un programme de lutte, pas comme un programme à appliquer une fois élue.",
+    "citation": "Un programme révolutionnaire à imposer par les luttes, pas un programme électoral",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-06-26"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+        "titre": "Nathalie Arthaud, le camp des travailleurs (dépliant de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-11-03"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-logement",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "logement",
+    "resume": "Construire des logements avec les profits confisqués aux compagnies pétrolières et aux marchands d'armes.",
+    "detail": "La candidate cite aussi la rénovation thermique parmi les problèmes restés sans solution. Elle ne fixe ni nombre de logements ni montant.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+        "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+        "type": "site-de-parti",
+        "date": "2026-09-26"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-sante",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "sante",
+    "resume": "Embaucher dans les hôpitaux avec les profits confisqués aux grands groupes.",
+    "detail": "La candidate s'oppose à la baisse du remboursement des médicaments. La brochure propose que le personnel des hôpitaux et des Ehpad établisse lui-même la liste des embauches nécessaires.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+        "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+        "type": "site-de-parti",
+        "date": "2026-09-26"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html",
+        "titre": "Vive la mobilisation lycéenne, et faisons naître celle des travailleurs !",
+        "type": "site-de-parti",
+        "date": "2026-10-04"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+        "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+        "type": "programme-officiel",
+        "date": "2026-06-26"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-defense",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "defense",
+    "resume": "Quitter l'OTAN en un an et arrêter immédiatement toute aide financière et militaire à l'Ukraine.",
+    "detail": "Le candidat veut une dissuasion nucléaire strictement nationale et la reprise du dialogue avec la Russie.",
+    "citation": "notification immédiate au Département d'État américain",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+        "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+        "type": "site-de-parti",
+        "date": "2026-09-30"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
+        "titre": "François Asselineau invité de Nicolas Stoquer sur GP-TV",
+        "type": "site-de-parti",
+        "date": "2026-10-01"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-ecologie",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "ecologie",
+    "resume": "Sortir l'agriculture des règles et des accords commerciaux européens pour protéger les fermes familiales.",
+    "detail": "Dans une lettre à la Coordination rurale, le candidat rend la politique agricole commune responsable de la disparition des exploitations, avec des effets sur les terroirs, la faune et la flore. Aucune mesure sur l'énergie ou le climat n'a été trouvée dans ses textes de 2026.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/post-img/uploads/2026/01/Lettre_ouverte_d_Asselineau_aux_syndicats_agricoles.pdf",
+        "titre": "Lettre ouverte : propositions pour résoudre la crise agricole",
+        "type": "site-de-parti",
+        "date": "2026-01-05"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-education",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "education",
+    "resume": "Ne pas réduire les effectifs des écoles.",
+    "detail": "Le candidat attribue le recul des élèves français aux écrans, au recul de la lecture et de l'écriture, à la faible rémunération des enseignants et à une baisse de l'exigence. Il ne chiffre pas de mesure.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+        "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie",
+        "type": "site-de-parti",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026",
+        "titre": "François Asselineau invité de Richard de Sèze sur Radio Courtoisie",
+        "type": "site-de-parti",
+        "date": "2026-09-28"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-fiscalite",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "fiscalite",
+    "resume": "Racheter la dette détenue à l'étranger grâce à un grand emprunt réservé aux Français.",
+    "detail": "Le candidat veut contrôler les mouvements de capitaux contre l'évasion fiscale. Il est favorable au retour d'une taxe d'habitation pour les communes et refuse les suppressions massives de fonctionnaires.",
+    "citation": "lancement d'un grand emprunt national réservé aux Français",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+        "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+        "type": "site-de-parti",
+        "date": "2026-09-30"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026",
+        "titre": "François Asselineau invité de Clémence Houdiakova sur Tocsin",
+        "type": "site-de-parti",
+        "date": "2026-12-07"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
+        "titre": "François Asselineau invité de Nicolas Stoquer sur GP-TV",
+        "type": "site-de-parti",
+        "date": "2026-10-01"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-immigration",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "immigration",
+    "resume": "Rétablir les contrôles aux frontières nationales en quittant l'Union européenne et l'espace Schengen.",
+    "detail": "Le candidat estime qu'aucune maîtrise réelle des frontières n'est possible sans cette sortie. Il ne donne pas d'objectif chiffré.",
+    "citation": "aucune reprise en main réelle des frontières n'est possible",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+        "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+        "type": "site-de-parti",
+        "date": "2026-09-30"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-daxelle-le-gal-sur-tocsin-11-08-2026",
+        "titre": "François Asselineau invité d’Axelle Le Gal sur Tocsin",
+        "type": "site-de-parti",
+        "date": "2026-08-11"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-institutions",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "institutions",
+    "resume": "Créer un référendum d'initiative citoyenne et supprimer les régions.",
+    "detail": "Le candidat veut réduire le nombre de députés et de sénateurs, diviser par deux le nombre de conseillers départementaux et le budget de l'Élysée. Il propose d'inscrire dans la Constitution une « République laïque de tradition chrétienne ».",
+    "citation": "instauration du Référendum d'Initiative Citoyenne (RIC).",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+        "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+        "type": "site-de-parti",
+        "date": "2026-09-30"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+        "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie",
+        "type": "site-de-parti",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-pouvoir-d-achat",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Augmenter le salaire minimum, avec une baisse ciblée des cotisations des petites et moyennes entreprises.",
+    "detail": "La mesure figure parmi celles des cent premiers jours. Le montant n'est pas précisé.",
+    "citation": "une revalorisation du salaire minimum",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+        "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
+        "type": "site-de-parti",
+        "date": "2026-09-11"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-retraites",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "retraites",
+    "resume": "Inscrire dans la Constitution la retraite par répartition.",
+    "detail": "Aucun âge de départ ni durée de cotisation n'a été trouvé dans ses textes de 2026.",
+    "citation": "l’inscription constitutionnelle de la retraite par répartition",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+        "titre": "François Asselineau invité de Lucas del Castillo sur Radio VL",
+        "type": "site-de-parti",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-sante",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "sante",
+    "resume": "Ne pas réduire les effectifs des hôpitaux.",
+    "detail": "Le candidat attribue le manque de moyens de l'hôpital aux dépenses versées à l'étranger et aux charges de la dette. Il ne chiffre pas de mesure.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+        "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie",
+        "type": "site-de-parti",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+        "titre": "François Asselineau invité de F. Lissak et J. Delamorte sur TV Finance",
+        "type": "site-de-parti",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-securite",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "securite",
+    "resume": "Ne pas réduire les effectifs de la police et de la gendarmerie.",
+    "detail": "Face aux violences urbaines, le candidat veut traiter la perte de repères, la pauvreté et les difficultés de l'école. Il souligne la surcharge des prisons, sans annoncer de mesure chiffrée.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+        "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie",
+        "type": "site-de-parti",
+        "date": "2026-12-09"
+      },
+      {
+        "url": "https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026",
+        "titre": "François Asselineau face à Coûteaux et Lours sur Radio Courtoisie",
+        "type": "site-de-parti",
+        "date": "2026-10-23"
+      },
+      {
+        "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+        "titre": "François Asselineau invité de F. Lissak et J. Delamorte sur TV Finance",
+        "type": "site-de-parti",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-retraites",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "retraites",
+    "resume": "Reculer l'âge légal, avec un départ plus tôt possible contre une pension réduite, et ajouter une part de capitalisation obligatoire.",
+    "detail": "Il n'a pas fixé l'âge. Les partenaires sociaux géreraient le régime de base. Les femmes pourraient partir sans pénalité plus tôt qu'à 67 ans, et les pensions continueraient de suivre les prix.",
+    "citation": "Si vous estimez avoir assez, vous pourrez partir avant",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-19"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-defense",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "defense",
+    "resume": "Investir davantage dans la défense et accélérer la production d'équipements militaires.",
+    "detail": "Il veut donner de la visibilité aux industriels et soutenir les petites et moyennes entreprises du secteur. Il ne donne pas de montant.",
+    "citation": "Nous devons investir davantage dans notre défense",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-euronaval-puissance-maritime/",
+        "titre": "Euronaval 2026 : la France doit rester une grande puissance maritime",
+        "type": "site-de-campagne",
+        "date": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-ecologie",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "ecologie",
+    "resume": "Ne pas taxer les voitures électriques et adapter la protection civile aux grands incendies.",
+    "detail": "Contre les feux, il mise sur la prévention, la télésurveillance, les drones et des sanctions très dures contre les incendiaires. Aucune mesure sur la production d'énergie n'a été trouvée dans ses textes de 2026.",
+    "citation": "Avec moi, il n’y aura pas de taxation des voitures électriques",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+        "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-19"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/08/je-my-prepare-pas-encore-officiellement-candidat-xavier-bertrand-pose-les-bases-de-son-projet-pour-la-presidentielle-avec-la-culture-en-toile-de-fond-var-matin/",
+        "titre": "« Je m’y prépare » : Xavier Bertrand pose les bases de son projet (Var-Matin, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-03"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-education",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "education",
+    "resume": "Faire découvrir une œuvre ou un spectacle à chaque élève, de l'école au lycée.",
+    "detail": "Il veut placer la culture au cœur du socle éducatif et lui consacrer 1 % du budget de l'État en 2032. Aucune mesure sur les programmes ou les enseignants n'a été trouvée dans ses textes de 2026.",
+    "citation": "il faut que la culture soit au cœur du socle éducatif français",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/08/je-my-prepare-pas-encore-officiellement-candidat-xavier-bertrand-pose-les-bases-de-son-projet-pour-la-presidentielle-avec-la-culture-en-toile-de-fond-var-matin/",
+        "titre": "« Je m’y prépare » : Xavier Bertrand pose les bases de son projet (Var-Matin, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-03"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-europe",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "europe",
+    "resume": "Refuser en l'état l'accord commercial entre l'Union européenne et les pays du Mercosur.",
+    "detail": "Dans une tribune cosignée en janvier 2026, il demandait à la France de saisir la Cour de justice de l'Union européenne, au nom de l'élevage français et des normes sanitaires et environnementales.",
+    "citation": "si on veut tuer notre élevage, on applique le Mercosur",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/01/saisir-la-cjue-le-dernier-recours-contre-le-mercosur-par-julien-dive-et-xavier-bertrand-la-tribune/",
+        "titre": "« Saisir la CJUE : le dernier recours contre le Mercosur », par Julien Dive et Xavier Bertrand (La Tribune)",
+        "type": "site-de-campagne",
+        "date": "2026-01-08"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-immigration",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "immigration",
+    "resume": "Faire du contrôle de l'immigration une mission centrale de l'État et dénoncer les accords du Touquet avec le Royaume-Uni.",
+    "detail": "Ces accords organisent les contrôles à la frontière franco-britannique. Il reproche au Royaume-Uni d'attirer les migrants par l'emploi.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/05/lcp-la-manche-est-en-train-de-devenir-un-cimetiere-marin-a-ciel-ouvert-denonce-xavier-bertrand/",
+        "titre": "« La Manche est en train de devenir un cimetière marin à ciel ouvert », dénonce Xavier Bertrand",
+        "type": "site-de-campagne",
+        "date": "2026-05-08"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
+        "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
+        "type": "site-de-campagne",
+        "date": "2026-11-13"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/07/rencontres-economiques-daix-il-faut-une-republique-des-territoires-et-un-mandat-unique-pour-xavier-bertrand-la-provence/",
+        "titre": "Rencontres économiques d’Aix : « Il faut une République des territoires et un mandat unique » (La Provence, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-07-05"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-logement",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "logement",
+    "resume": "Confier le logement aux collectivités pour construire plus vite.",
+    "detail": "Il cite le logement parmi ses priorités et défend un accès prioritaire pour les familles monoparentales et les femmes victimes de violences. Il ne fixe pas d'objectif chiffré.",
+    "citation": "nous ne mettrions pas sept ans à sortir un projet",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/07/rencontres-economiques-daix-il-faut-une-republique-des-territoires-et-un-mandat-unique-pour-xavier-bertrand-la-provence/",
+        "titre": "Rencontres économiques d’Aix : « Il faut une République des territoires et un mandat unique » (La Provence, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-07-05"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-faites-aux-femmes-25-novembre/",
+        "titre": "Violences faites aux femmes : donner à chaque victime les moyens de partir",
+        "type": "site-de-campagne",
+        "date": "2026-11-25"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/08/je-nai-pas-le-profil-dune-prise-de-guerre-je-trace-ma-route-le-pari-de-xavier-bertrand-pour-simposer-comme-candidat-de-la-droite-et-du-centre-le-figaro/",
+        "titre": "« Je n’ai pas le profil d’une prise de guerre, je trace ma route » (Le Figaro, repris par Nous France)",
+        "type": "article-de-presse",
+        "date": "2026-08-04"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-pouvoir-d-achat",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Quand les carburants augmentent, reverser les recettes de l'État à ceux qui ont besoin de leur voiture pour travailler.",
+    "detail": "Il cite les artisans, les infirmiers et les salariés. La proposition date d'avril 2026 et n'est pas chiffrée.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/04/hausse-du-carburant-la-proposition-de-xavier-bertrand/",
+        "titre": "Hausse du carburant : la proposition de Xavier Bertrand",
+        "type": "site-de-campagne",
+        "date": "2026-04-15"
+      }
+    ]
+  },
+  {
+    "id": "bertrand-securite",
+    "candidat_id": "xavier-bertrand",
+    "theme_id": "securite",
+    "resume": "Donner à la police et à la justice les moyens de protéger les femmes victimes de violences.",
+    "detail": "Il veut aussi mettre fin à l'impunité liée à l'anonymat sur les réseaux sociaux et durcir les peines pour les agressions contre les maires.",
+    "citation": "Aucune femme ne devrait avoir à choisir entre sa sécurité et la précarité.",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-faites-aux-femmes-25-novembre/",
+        "titre": "Violences faites aux femmes : donner à chaque victime les moyens de partir",
+        "type": "site-de-campagne",
+        "date": "2026-11-25"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/10/xavier-bertrand-reseaux-sociaux-anonymat/",
+        "titre": "Réseaux sociaux : fin de l’anonymat et protection des mineurs",
+        "type": "site-de-campagne",
+        "date": "2026-10-23"
+      },
+      {
+        "url": "https://www.nousfrance.fr/2026/03/lettre-aux-maires-de-xavier-bertrand/",
+        "titre": "Lettre aux maires de Xavier Bertrand",
+        "type": "site-de-campagne",
+        "date": "2026-03-30"
       }
     ]
   }
