@@ -451,16 +451,20 @@
   "genre": "programme",
   "sujet": "ericzemmour.fr",
   "vu": "2026-12-29",
-  "etat": "a-traiter",
+  "etat": "ecarte",
   "detail": "Page réécrite : 5 passage(s) nouveau(x), 5 retiré(s). « 29 décembre 2026 · 5 932 j’aime » « 29 décembre 2026 · 1 020 j’aime » « 24 décembre 2026 · 13 709 j’aime » https://www.ericzemmour.fr/",
-  "articles": []
+  "articles": [],
+  "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
+  "traite_le": "2026-12-29"
  },
  "page-upr-fr-6bf26e0a86": {
   "genre": "programme",
   "sujet": "upr.fr",
   "vu": "2026-12-29",
-  "etat": "a-traiter",
+  "etat": "ecarte",
   "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « 48,5 % de l'objectif : 1,5 M€ » https://upr.fr/",
-  "articles": []
+  "articles": [],
+  "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
+  "traite_le": "2026-12-29"
  }
 }

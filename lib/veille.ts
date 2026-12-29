@@ -186,6 +186,17 @@ export function trancher(file: File, cle: string, etat: Etat, note: string, jour
 
 /* --------------------------------------------------------- texte d'une page */
 
+/**
+ * Compteurs qui bougent seuls : mentions « j'aime », jauge d'une cagnotte. Le
+ * passage entier doit être un compteur, pour qu'un chiffre de programme modifié
+ * (« SMIC à 1 700 € ») reste toujours signalé.
+ */
+const COMPTEUR =
+  /^(?:\d{1,2}(?:er)? \p{L}+ \d{4} · )?[\d ]+ j['’]aime$|^\d+(?:[.,]\d+)? ?% de l['’]objectif(?: : [\d ,.]+ ?[MK]?€)?$/iu;
+
+/** Nombre d'adhérents, avec la date du décompte : le reste de la phrase compte. */
+const ADHERENTS = /\d[\d ]* adhérents(?: au \d{1,2}(?:er)? \p{L}+ \d{4})?/giu;
+
 /** Passages lisibles d'une page : ce qui se compare d'un passage à l'autre. */
 export function passages(html: string): string[] {
   const texte = html
@@ -200,7 +211,8 @@ export function passages(html: string): string[] {
       texte
         .split('\n')
         .map((l) => l.replace(/\s+/g, ' ').trim())
-        .filter((l) => l.length >= 25),
+        .filter((l) => l.length >= 25 && !COMPTEUR.test(l))
+        .map((l) => l.replace(ADHERENTS, '… adhérents')),
     ),
   ];
 }

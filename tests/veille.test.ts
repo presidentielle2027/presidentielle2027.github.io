@@ -72,6 +72,25 @@ describe('pages', () => {
     expect(passages(page(1))).toEqual(['La retraite à 60 ans pour tous les salariés']);
   });
 
+  it('ignore un compteur qui bouge, jamais un chiffre de programme', () => {
+    const lire = (...lignes: string[]) => passages(lignes.map((l) => `<p>${l}</p>`).join(''));
+    expect(lire('29 décembre 2026 · 5 932 j’aime', '48,5 % de l&#039;objectif : 1,5 M€')).toEqual([]);
+    expect(lire('Rejoignez les 215 630 adhérents du mouvement')).toEqual(
+      lire('Rejoignez les 215 702 adhérents du mouvement'),
+    );
+    expect(lire('215 630 adhérents au 29 décembre 2026 · 10 € par an')).not.toEqual(
+      lire('215 630 adhérents au 30 décembre 2026 · 20 € par an'),
+    );
+    for (const mesure of [
+      'Porter le SMIC à 1 700 euros net par mois',
+      'Atteindre 50 % de l’objectif climatique dès 2030',
+      'Débattre des pétitions de plus de 500 000 signatures',
+    ]) {
+      expect(lire(mesure)).toHaveLength(1);
+      expect(lire(mesure)).not.toEqual(lire(mesure.replace(/\d+/, '9')));
+    }
+  });
+
   it('reconnaît une page d’erreur servie en 200', () => {
     expect(pageIntrouvable('<h1>Page introuvable</h1>')).toBe(true);
     expect(pageIntrouvable('<title>Notre programme</title><p>404 mesures</p>')).toBe(false);
