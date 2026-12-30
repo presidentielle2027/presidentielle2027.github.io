@@ -12,8 +12,18 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
 ### Veille du 30 décembre 2026 : ce qui reste ouvert
-- **Marine Le Pen, capitalisation** : l'article du Monde du 28 décembre n'a pas pu
-  être lu (page protégée). L'élément reste dans la file. Rien n'a changé dans sa fiche.
+- **Marine Le Pen, capitalisation et taxe « émeutes »** : l'article du Monde du 28
+  décembre reste protégé par un abonnement et n'a pas pu être lu ; la mesure qu'il
+  semble décrire (capitalisation obligatoire) est déjà documentée dans
+  `le-pen-retraites` (sources du 17 novembre 2026). Un second article ajouté à
+  l'élément, CNEWS du 30 décembre, a été lu en entier : sur X le 29 décembre au
+  soir, elle promet de « revenir sur » la taxe « émeutes » prévue par le budget
+  2026 (hausse des cotisations d'assurance habitation/auto/professionnelles) si
+  elle est élue en 2027. C'est une déclaration distincte de la retraite par
+  capitalisation, pas une seconde source pour la même mesure. Une recherche n'a
+  trouvé aucune seconde source indépendante pour cette déclaration précise sur la
+  taxe « émeutes ». Élément consigné dans son ensemble : rien n'a été ajouté à
+  `data/`.
 - **Jean-Luc Mélenchon, marine nationale et Cuba** : la page de BFMTV ne contient
   qu'une vidéo sans texte, celle du JDD refuse la lecture. C'est une réaction à une
   crise en cours, pas une mesure de programme établie. Un humain peut juger si elle
