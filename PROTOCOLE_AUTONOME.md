@@ -96,6 +96,10 @@ Elles influencent un résultat affiché au lecteur : la règle est plus stricte.
 - La phrase d'un autre candidat, d'un parti ou d'un comparateur ne prouve rien.
 - Si une proposition change dans `data/propositions.json`, vérifier que la
   position correspondante du questionnaire dit toujours la même chose.
+- D'autres questionnaires publient leurs positions avec leurs sources (Isoloir
+  2027, Swipe Your President, France-Vote). Ils servent à **repérer** un écart
+  ou une position manquante, jamais de source : ouvrir la page du candidat ou
+  l'article d'origine, et n'écrire que ce qui y est lu.
 
 ## 3. Le test de véracité
 

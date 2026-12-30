@@ -3632,7 +3632,7 @@
     "candidat_id": "nicolas-dupont-aignan",
     "theme_id": "education",
     "resume": "Augmenter de 30 % les heures de français et de mathématiques et créer un examen d'entrée au collège.",
-    "detail": "Le projet prévoit l'uniforme obligatoire, le retour des filières S, ES et L, et une hausse de 15 % en quatre ans des salaires nets des professeurs. Parcoursup serait réformé, sans être supprimé.",
+    "detail": "Le projet prévoit l'uniforme obligatoire, le retour des filières S, ES et L, et une hausse de 15 % en quatre ans des salaires nets des professeurs. Parcoursup serait supprimé, selon un communiqué d'octobre 2026 ; la page de son projet parle encore de le réformer.",
     "citation": "Augmenter de 30 % les heures consacrées au français et aux mathématiques",
     "nature": "programme_officiel",
     "indicateurs": [],
@@ -3644,6 +3644,12 @@
         "titre": "Éducation - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.dupontaignan.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/",
+        "titre": "20 mesures chocs pour rétablir l'ordre et défendre la justice sociale",
+        "type": "site-de-campagne",
+        "date": "2026-10-20"
       }
     ]
   },

@@ -119,6 +119,26 @@ disant la même chose) et leur `derniere_verification` mise à jour.
   s'y oppose dans les sources lues, elles ne départagent pas) ; proportionnelle
   et installation des médecins (moins de quatre positions vérifiables).
 
+### Questionnaire comparé à ceux des autres sites (30 décembre 2026)
+Nos 208 positions ont été confrontées à celles d'Isoloir 2027 et de Swipe Your
+President : 194 étaient comparables, 182 concordaient. Presque tous les écarts
+venaient d'une question posée autrement. Une position était dépassée
+(Dupont-Aignan sur Parcoursup) et trois extraits ont été remplacés par une phrase
+plus claire. Six questions ont été ajoutées. Toutes les phrases ont été lues dans leur
+source d'origine. Ce qui reste ouvert :
+- **Nicolas Dupont-Aignan, Parcoursup** : la page de son projet parle encore de le
+  réformer, son communiqué du 20 octobre de le supprimer. Le plus récent est retenu.
+- **David Lisnard, aide à mourir** : il juge la loi mauvaise mais hésite à
+  l'abroger. Codé en position intermédiaire. Même choix sur les carburants : il veut
+  baisser la fiscalité, pas en creusant la dette.
+- **Raphaël Glucksmann** : les livrets de Place publique cités par d'autres sites ne
+  sont plus en ligne. Régularisation : il vise les travailleurs « dont on a besoin ».
+- **Édouard Philippe, sortie de l'Union européenne** : aucune phrase explicite.
+- **Francis Lalanne, Ukraine** : son programme ne nomme pas ce pays. Non codé.
+- **Mégabassines** : six positions seulement. À compléter en priorité, avec le
+  cannabis, l'AME et la priorité au logement social (quatre chacune).
+- **Entretiens vidéo** (Asselineau surtout) : cités ailleurs, sans texte à relire.
+
 ### Quatre fiches complétées (30 décembre 2026)
 Asselineau, Arthaud, Bertrand et Philippot ont été repris à partir de leurs
 pages officielles, lues en entier. Ce qui reste ouvert :

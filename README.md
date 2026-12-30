@@ -5,8 +5,8 @@ Application web statique pour explorer l'élection présidentielle française de
 information affichée porte sa source et sa date ; l'absence d'information est
 affichée comme telle et jamais comblée.
 
-**État au 29 décembre 2026 :** 168 propositions sourcées sur les 12 thèmes, et un
-questionnaire de 24 questions. `npm run valider` affiche les chiffres à jour. Les
+**État au 30 décembre 2026 :** 168 propositions sourcées sur les 12 thèmes, et un
+questionnaire de 30 questions. `npm run valider` affiche les chiffres à jour. Les
 lacunes sont dans [`DONNEES_A_VERIFIER.md`](DONNEES_A_VERIFIER.md).
 
 ---

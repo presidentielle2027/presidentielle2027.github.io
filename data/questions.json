@@ -41,12 +41,12 @@
       {
         "candidat_id": "raphael-glucksmann",
         "avis": "favorable",
-        "extrait": "S’il a plusieurs fois fait le vœux de ramener l'âge légal à 62 ans",
+        "extrait": "On ne pourra pas faire 60 ans, ce sera 62 ans",
         "source": {
-          "url": "https://www.cnews.fr/france/2026-12-26/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-jean-luc",
-          "titre": "Présidentielle 2027 : quelles sont les 5 principales différences entre Jean-Luc Mélenchon et Raphaël Glusckmann ?",
+          "url": "https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat",
+          "titre": "Glucksmann face à Royal, divisions sur LFI, lycées : ce qu’il faut retenir du dernier débat",
           "type": "article-de-presse",
-          "date": "2026-12-26"
+          "date": "2026-10-04"
         }
       },
       {
@@ -146,6 +146,17 @@
           "titre": "Présidentielle 2027 : départ à 60 ans, hausse des petites pensions, pénibilité... Quelles sont les propositions des candidats de gauche sur les retraites ?",
           "type": "article-de-presse",
           "date": "2026-10-02"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "Opposé à la suspension de la réforme de 2023, il souhaite que celle-ci reprenne son calendrier si les Français lui font confiance.",
+        "source": {
+          "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
+          "titre": "À la REF, premier débat de la présidentielle 2027",
+          "type": "site-de-campagne",
+          "date": "2026-08-27"
         }
       }
     ]
@@ -297,6 +308,50 @@
           "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
           "type": "article-de-presse",
           "date": "2026-08-19"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "\"Il n’y aura pas de capitalisation\", a-t-il tranché.",
+        "source": {
+          "url": "https://www.ladepeche.fr/2026/11/13/presidentielle-2027-retraites-quels-candidats-veulent-une-dose-de-capitalisation-pour-vos-pensions-et-qui-sy-oppose-13649368.php",
+          "titre": "Retraites : quels candidats veulent une dose de capitalisation pour vos pensions, et qui s’y oppose ?",
+          "type": "article-de-presse",
+          "date": "2026-11-13"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "oppose",
+        "extrait": "Il y a au moins deux mesures dégueulasses sur lesquelles ils sont tous d’accord, de Glucksmann à Le Pen en passant par Attal, Retailleau, Philippe. Numéro un, la retraite par capitalisation.",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026/",
+          "titre": "Intervention de Selma Labib à la fête de l’Humanité 2026",
+          "type": "site-de-parti",
+          "date": "2026-09-12"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "nuance",
+        "extrait": "La capitalisation ne doit pas être obligatoire, surtout pas.",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-retraite-par-capitalisation-elle-doit-etre-un-complement-jamais-la-source-de-revenus-garantis-juge-fabien-roussel-sur-lci-2476365.html",
+          "titre": "Retraite par capitalisation : « Elle doit être un complément, jamais la source de revenus garantis »",
+          "type": "article-de-presse",
+          "date": "2026-11-17"
+        }
+      },
+      {
+        "candidat_id": "teddy-riner",
+        "avis": "nuance",
+        "extrait": "je n’exclus pas une part de capitalisation.",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/le-judoka-et-champion-olympique-teddy-riner-est-candidat-a-l-election-presidentielle-2027-2474763.html",
+          "titre": "Le judoka et champion olympique Teddy Riner est candidat à l’élection présidentielle 2027",
+          "type": "article-de-presse",
+          "date": "2026-11-09"
         }
       }
     ]
@@ -479,6 +534,201 @@
           "type": "programme-officiel",
           "date": "2026-09-24"
         }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "On aura besoin de régulariser les travailleurs dont on a besoin",
+        "source": {
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-comme-le-ps-raphael-glucksmann-favorable-a-la-regularisation-de-300-000-travailleurs-sans-papiers-29-10-2026-3QTNDHZTO5ADDHDT27OBYLZNOE.php",
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann favorable à la régularisation de 300 000 travailleurs sans papiers",
+          "type": "article-de-presse",
+          "date": "2026-10-29"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "supprimer toute possibilité d’être régularisé après être entré clandestinement sur le territoire.",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "titre": "L’ambition française : le programme",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "l’idée de régulariser des clandestins qui ont fraudé nos lois est une capitulation.",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
+          "titre": "Ma candidature ira jusqu’au bout",
+          "type": "site-de-parti",
+          "date": "2026-05-31"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Notre priorité doit être la régularisation des travailleurs sans papiers qui vivent et travaillent déjà en France.",
+        "source": {
+          "url": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
+          "titre": "Fabien Roussel : « Il faut relancer l’économie par les salaires »",
+          "type": "article-de-presse",
+          "date": "2026-06-27"
+        }
+      }
+    ]
+  },
+  {
+    "id": "immigration-legale",
+    "theme_id": "immigration",
+    "intitule": "Faut-il réduire l’immigration légale ?",
+    "contexte": "Elle regroupe les étrangers admis en France avec un titre de séjour : études, famille, travail ou protection.",
+    "positions": [
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "Je ne prône pas l’immigration zéro, mais une immigration fortement diminuée, maîtrisée et choisie.",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/le-modle-de-ltat-providence-est-mort-/",
+          "titre": "« Le modèle de l’État-providence est mort ! »",
+          "type": "site-de-campagne",
+          "date": "2026-08-12"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans.",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "titre": "Immigration — Le programme",
+          "type": "programme-officiel",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "Si nous voulons stopper l’immigration illégale et réduire l’immigration légale, il faudra le faire avec fermeté et méthode.",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/",
+          "titre": "Ma candidature ira jusqu’au bout",
+          "type": "site-de-parti",
+          "date": "2026-05-31"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "mettre un terme à la politique d’immigration massive en revenant à des flux extrêmement limités",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières",
+        "source": {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "titre": "Nos priorités pour les Français",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gilles-platret",
+        "avis": "favorable",
+        "extrait": "politique de réduction drastique de la délivrance des titres de séjour",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+          "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+          "type": "article-de-presse",
+          "date": "2026-10-10"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "Il faut que la France accueille moins pour accueillir mieux",
+        "source": {
+          "url": "https://www.lagazettefrance.fr/article/attal-veut-une-immigration-plus-faible-et-axee-sur-le-travail",
+          "titre": "Attal veut une immigration plus faible et axée sur le travail",
+          "type": "article-de-presse",
+          "date": "2026-05-26"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Nous proposons, par conséquent, la suppression du droit du sol, la suspension du regroupement familial",
+        "source": {
+          "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf",
+          "titre": "Immigration et assimilation (livret)",
+          "type": "programme-officiel",
+          "date": "2026-03-03"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Faciliter l’accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+          "titre": "Chapitre 3 : Les nouvelles coopérations de la diplomatie altermondialiste",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "oppose",
+        "extrait": "la liberté de circulation, la liberté d’installation et l’ouverture des frontières.",
+        "source": {
+          "url": "https://www.revolutionpermanente.fr/La-crise-a-Ceuta-et-Melilla-rappelle-qu-il-faut-mettre-fin-a-l-Europe-forteresse-Billet-d-Anasse",
+          "titre": "« La crise à Ceuta et Melilla rappelle qu’il faut mettre fin à l’Europe forteresse. » Billet d’Anasse Kazib",
+          "type": "site-de-parti",
+          "date": "2026-07-31"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "oppose",
+        "extrait": "Nous, on dit qu’il faut l’ouverture des frontières, la régularisation de tous les sans-papiers",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe/",
+          "titre": "Dans le Lyon Bondy Blog, Selma Labib : « C’est nous qui produisons tout »",
+          "type": "site-de-parti",
+          "date": "2026-06-26"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "liberté de circulation et d’installation pour chaque être humain de cette planète !",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+          "type": "programme-officiel",
+          "date": "2026-06-26"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "Nous avons besoin d’une certaine immigration pour faire avancer notre pays",
+        "source": {
+          "url": "https://www.bfmtv.com/politique/pas-une-formule-magique-dominique-de-villepin-repond-a-jordan-bardella-sur-sa-proposition-de-referendum-sur-l-immigration_AV-202608300216.html",
+          "titre": "Dominique de Villepin répond à Jordan Bardella sur sa proposition de référendum sur l’immigration",
+          "type": "article-de-presse",
+          "date": "2026-08-30"
+        }
       }
     ]
   },
@@ -582,6 +832,50 @@
           "titre": "Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ?",
           "type": "article-de-presse",
           "date": "2026-07-17"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "C’est la consécration d’un droit nouveau et d’une liberté nouvelle pour les Français.",
+        "source": {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-fin-de-vie-l-aboutissement-d-un-long-chemin-et-la-consecration-d-un-droit-nouveau",
+          "titre": "Fin de vie : l’aboutissement d’un long chemin et la consécration d’un droit nouveau",
+          "type": "site-de-campagne",
+          "date": "2026-07-15"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "nuance",
+        "extrait": "Mais abroger un droit déjà créé est humainement et politiquement difficile. La seule voie légitime pourrait être un référendum.",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+          "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative",
+          "type": "site-de-campagne",
+          "date": "2026-12-18"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Ce n’est pas une loi de fraternité, c’est plutôt une loi d’abandon",
+        "source": {
+          "url": "https://www.bfmtv.com/politique/les-republicains/c-est-plutot-une-loi-d-abandon-bruno-retailleau-deplore-l-adoption-definitive-du-texte-sur-le-droit-a-l-aide-a-mourir_AV-202607150750.html",
+          "titre": "« C’est plutôt une loi d’abandon » : Bruno Retailleau déplore l’adoption définitive du texte sur le droit à l’aide à mourir",
+          "type": "article-de-presse",
+          "date": "2026-07-15"
+        }
+      },
+      {
+        "candidat_id": "xavier-bertrand",
+        "avis": "oppose",
+        "extrait": "Interrogé sur le texte relatif à l’aide à mourir, Xavier Bertrand exprime son opposition et défend la loi Leonetti",
+        "source": {
+          "url": "https://lhemicycle.com/2026/12/15/a-lehpad-quand-les-residents-interrogent-les-politiques/",
+          "titre": "« À l’Ehpad ! » : quand les résidents interrogent les politiques",
+          "type": "article-de-presse",
+          "date": "2026-12-15"
         }
       }
     ]
@@ -823,12 +1117,12 @@
       {
         "candidat_id": "nicolas-dupont-aignan",
         "avis": "oppose",
-        "extrait": "Supprimer les droits de succession sur la résidence principale",
+        "extrait": "ne pas taxer le fruit du travail d’une vie une deuxième fois",
         "source": {
-          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
-          "titre": "Économie et finances - Debout La France",
+          "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf",
+          "titre": "Économie (livret)",
           "type": "programme-officiel",
-          "date": "2026-12-29"
+          "date": "2026-11-12"
         }
       },
       {
@@ -862,6 +1156,168 @@
           "titre": "La Voie - Programme de Juan Branco pour 2027",
           "type": "programme-officiel",
           "date": "2026-07-16"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Oui, nous taxerons les héritages les plus riches",
+        "source": {
+          "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+          "titre": "Fête de l’Humanité 2026 : discours de Fabien Roussel",
+          "type": "site-de-parti",
+          "date": "2026-09-15"
+        }
+      }
+    ]
+  },
+  {
+    "id": "taxes-carburants",
+    "theme_id": "fiscalite",
+    "intitule": "Faut-il baisser les taxes sur les carburants ?",
+    "contexte": "Elles pèsent une grande part du prix à la pompe. Elles financent l’État, les régions et les départements.",
+    "positions": [
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "La baisse de 50 centimes des taxes sur le carburant relancera la croissance.",
+        "source": {
+          "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/",
+          "titre": "Libérons la France ! Discours de rentrée de Nicolas Dupont-Aignan",
+          "type": "site-de-campagne",
+          "date": "2026-09-19"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "c’est la baisse de 20 à 5,5 % de la TVA et la suspension des hausses d’impôts d’Emmanuel Macron sur l’énergie : électricité, gaz, fioul et bien sûr carburant",
+        "source": {
+          "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont",
+          "titre": "Discours de Marine Le Pen à Hénin-Beaumont",
+          "type": "site-de-campagne",
+          "date": "2026-09-13"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "Baisse de 20% à 5,5% de la TVA sur les carburants",
+        "source": {
+          "url": "https://les-patriotes.fr/pour-ladoption-immediate-dun-plan-durgence-energetique-en-france-en-8-points/",
+          "titre": "Pour l’adoption immédiate d’un plan d’urgence énergétique en France en 8 points",
+          "type": "site-de-parti",
+          "date": "2026-03-20"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Je demande tout de suite au gouvernement de baisser la TVA de 20% à 5,5%.",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/prix-des-carburants-j-appelle-les-francais-a-se-mobiliser-comme-nous-avons-su-le-faire-en-2018-avec-les-gilets-jaunes-demande-fabien-roussel_8187953.html",
+          "titre": "Prix des carburants : « J’appelle les Français à se mobiliser », demande Fabien Roussel",
+          "type": "article-de-presse",
+          "date": "2026-09-11"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "40 centimes de baisse de taxes sur les carburants",
+        "source": {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "titre": "Nos priorités pour les Français",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "favorable",
+        "extrait": "suppression de la TVA et des taxes sur les carburants, remplacées par un impôt fortement progressif",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+          "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
+          "type": "site-de-parti",
+          "date": "2026-10-26"
+        }
+      },
+      {
+        "candidat_id": "francis-lalanne",
+        "avis": "favorable",
+        "extrait": "Baisse radicale des impôts et surtout des taxes sur les carburants.",
+        "source": {
+          "url": "https://dieudolalanne2027.com/programme/",
+          "titre": "Programme - Dieudonné et Francis Lalanne",
+          "type": "programme-officiel",
+          "date": "2026-07-26"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "Baisser les taxes, comme le proposent plusieurs candidats à la présidentielle, est une solution en trompe-l’œil.",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/portail/editoriaux/carburants-prix-budget-stop-racket-197249.html",
+          "titre": "Carburants, prix, budget : stop au racket !",
+          "type": "site-de-parti",
+          "date": "2026-09-21"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "Soutenir le pouvoir d’achat par des aides directes aux travailleurs concernés plutôt que par des baisses de taxes générales.",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+          "titre": "Des aides directes ciblées plutôt que des baisses de taxes",
+          "type": "programme-officiel",
+          "date": "2026-06-15"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Si on baisse les taxes alors que nous avons déjà 5 % de déficit, on creuse encore le trou.",
+        "source": {
+          "url": "https://www.ladepeche.fr/2026/05/06/presidentielle-2027-pour-preserver-notre-modele-social-il-faudra-probablement-travailler-plus-annonce-edouard-philippe-13356558.php",
+          "titre": "Édouard Philippe : « Pour préserver notre modèle social, il faudra probablement travailler plus »",
+          "type": "article-de-presse",
+          "date": "2026-05-06"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "nuance",
+        "extrait": "Baisser la fiscalité, c’est nécessaire, mais tous ceux qui vous disent tout de suite “baisser la TVA sur le carburant” vous mentent",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/il-faut-rtablir-les-conditions-de-la-rentabilit-de-la-pche-franaise/",
+          "titre": "« Il faut rétablir les conditions de la rentabilité de la pêche française »",
+          "type": "site-de-campagne",
+          "date": "2026-09-18"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "en baissant les taxes sur les carburants, elle s’est vue opposer \"des aides ciblées\" par Raphaël Glucksmann",
+        "source": {
+          "url": "https://lcp.fr/actualites/mobilisation-lyceenne-budget-situation-internationale-ce-qu-il-faut-retenir-du-deuxieme",
+          "titre": "Mobilisation lycéenne, budget, situation internationale : ce qu’il faut retenir du deuxième débat",
+          "type": "article-de-presse",
+          "date": "2026-10-01"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "nuance",
+        "extrait": "c’est le bon sens de faire une taxe flottante sur les produits pétroliers",
+        "source": {
+          "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+          "titre": "Natacha Polony : « Je lance un appel aux orphelins de la politique »",
+          "type": "article-de-presse",
+          "date": "2026-09-15"
         }
       }
     ]
@@ -969,6 +1425,168 @@
           "titre": "François Asselineau reçoit Georges Kuzmanovic de Fréquence populaire",
           "type": "site-de-parti",
           "date": "2026-09-11"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Augmenter le Smic alors que l’économie française a un énorme problème de compétitivité, alors que la croissance est en berne, ça me paraît une solution illusoire",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-de-l-intervention-d-edouard-philippe-dans-le-20h-de-tf1-2473247.html",
+          "titre": "Ce qu’il faut retenir de l’interview d’Édouard Philippe dans le 20H de TF1",
+          "type": "article-de-presse",
+          "date": "2026-11-01"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "La solution, ce n’est pas l’augmentation du SMIC",
+        "source": {
+          "url": "https://www.gentside.com/news/politique/art122090-la-solution-ce-nest-pas-laugmentation-du-smic-bruno-retailleau-propose-de-travailler-30.html",
+          "titre": "« La solution, ce n’est pas l’augmentation du SMIC », Bruno Retailleau propose de travailler 30 minutes de plus par jour",
+          "type": "article-de-presse",
+          "date": "2026-11-05"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "Donner un coup de pouce au Smic, c’est nécessaire compte tenu de l’inflation, mais ce n’est certainement pas la solution à tout",
+        "source": {
+          "url": "https://www.capital.fr/votre-carriere/un-smic-a-1-700-euros-net-illusoire-repond-dominique-de-villepin-qui-craint-la-trappe-a-bas-salaires-1531528",
+          "titre": "Un Smic à 1 700 euros nets ? « Illusoire », répond Dominique de Villepin",
+          "type": "article-de-presse",
+          "date": "2026-11-03"
+        }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "favorable",
+        "extrait": "rehaussement du seuil minimal national à 1500 euros net.",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie — Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "temps-travail",
+    "theme_id": "pouvoir-d-achat",
+    "intitule": "Faut-il supprimer la durée légale de 35 heures par semaine ?",
+    "contexte": "Au-delà de 35 heures, les heures travaillées sont des heures supplémentaires, payées plus cher.",
+    "positions": [
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "Nous sortirons du carcan rigide des 35 heures qui brident la création de richesses.",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+          "titre": "Immigration, fonctionnaires, retraite… En meeting, David Lisnard durcit le ton",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Édouard Philippe veut-il supprimer les 35 heures ? Oui, il veut qu’elles ne soient plus obligatoires.",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/travail",
+          "titre": "Travail et salaires — Le programme",
+          "type": "programme-officiel",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "Instaurer la Priorité Travail, c’est sortir des 35 heures par le haut, avec des heures supplémentaires pour tous ceux qui le souhaitent.",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+          "titre": "Priorité travail, 35 heures, salaires, retraites",
+          "type": "site-de-parti",
+          "date": "2026-05-02"
+        }
+      },
+      {
+        "candidat_id": "gilles-platret",
+        "avis": "favorable",
+        "extrait": "abolition de la loi des 35 heures et retour aux 39 heures hebdomadaires de travail",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+          "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+          "type": "article-de-presse",
+          "date": "2026-10-10"
+        }
+      },
+      {
+        "candidat_id": "teddy-riner",
+        "avis": "nuance",
+        "extrait": "En sortant du carcan figé des 35 heures, mais sans le remettre en question.",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/le-judoka-et-champion-olympique-teddy-riner-est-candidat-a-l-election-presidentielle-2027-2474763.html",
+          "titre": "Le judoka et champion olympique Teddy Riner est candidat à l’élection présidentielle 2027",
+          "type": "article-de-presse",
+          "date": "2026-11-09"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+          "titre": "Chapitre 1 : À chacun selon ses besoins",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "oppose",
+        "extrait": "Répartition du travail pour une semaine de 28 h sans baisse de salaire.",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d’Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "selma-labib",
+        "avis": "oppose",
+        "extrait": "il faut drastiquement diminuer le temps de travail sans perte de salaire",
+        "source": {
+          "url": "https://npa-revolutionnaires.org/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026/",
+          "titre": "Intervention de Selma Labib à la fête de l’Humanité 2026",
+          "type": "site-de-parti",
+          "date": "2026-09-12"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "Il faut baisser le temps et la charge de travail sans perte de salaire pour permettre à tous de vivre.",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
+          "type": "programme-officiel",
+          "date": "2026-06-26"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "oppose",
+        "extrait": "Fabien Roussel propose de passer à la semaine de 32 heures dans son programme.",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/direct-video-fabien-rousselinvite-de-lci-suivre-la-grande-confrontation-ce-mercredi-9-septembre-2026-2463278.html",
+          "titre": "Les temps forts de « La Grande Confrontation » avec Fabien Roussel",
+          "type": "article-de-presse",
+          "date": "2026-09-09"
         }
       }
     ]
@@ -1099,6 +1717,17 @@
           "type": "programme-officiel",
           "date": "2026-07-16"
         }
+      },
+      {
+        "candidat_id": "olivier-becht",
+        "avis": "favorable",
+        "extrait": "Engager une nouvelle génération de réacteurs nucléaires (SMR et quatrième génération)",
+        "source": {
+          "url": "https://becht2027.fr/wp-content/uploads/2026/09/Rapport-Amenagement-du-territoire-Olivier-Becht_VF.pdf",
+          "titre": "Rapport Aménagement du territoire",
+          "type": "programme-officiel",
+          "date": "2026-09-01"
+        }
       }
     ]
   },
@@ -1188,7 +1817,7 @@
       {
         "candidat_id": "bruno-retailleau",
         "avis": "oppose",
-        "extrait": "pour le photovoltaïque et l’éolien en France métropolitaine",
+        "extrait": "il ne faut plus lancer d’appels d’offres publics pour le photovoltaïque et l’éolien en France métropolitaine",
         "source": {
           "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
           "titre": "Baisser la facture d'électricité des Français",
@@ -1227,6 +1856,80 @@
           "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
           "type": "programme-officiel",
           "date": "2026-09-24"
+        }
+      }
+    ]
+  },
+  {
+    "id": "megabassines",
+    "theme_id": "ecologie",
+    "intitule": "Faut-il construire de nouvelles « mégabassines » pour l’agriculture ?",
+    "contexte": "Ces grands réservoirs stockent de l’eau l’hiver, souvent prise dans les nappes, pour arroser les cultures l’été.",
+    "positions": [
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Édouard Philippe est-il pour les réserves d’eau agricoles, les bassines ? Oui.",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+          "titre": "Adaptation climatique — Le programme",
+          "type": "programme-officiel",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "oui aux bassines, lorsqu’elles sont techniquement justifiées et localement décidées.",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+          "titre": "Agriculture : le programme pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "Je propose que les retenues d’eau soient déclarées projets d’intérêt public majeur",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/",
+          "titre": "Face au réchauffement climatique, adapter la France plutôt que punir",
+          "type": "site-de-parti",
+          "date": "2026-08-09"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "en instaurant un moratoire immédiat sur les méga-bassines",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1/",
+          "titre": "Chapitre 1 : Le goût du futur, aux nouvelles frontières de l’humanité",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "Ces retenues artificielles ne sont une solution que pour la minorité d’agriculteurs qui irriguent et peuvent s’y raccorder, et elles aggravent l’état général de sécheresse pour tous les autres",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/portail/editoriaux/politique-ecologique-consequente-cest-renverser-capitalisme-195906.html",
+          "titre": "La politique écologique conséquente, c’est de renverser le capitalisme",
+          "type": "site-de-parti",
+          "date": "2026-07-20"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "non pas faire de grandes bassines pour l’agriculture industrielle, mais réfléchir au stockage de l’eau de façon mesurée",
+        "source": {
+          "url": "https://www.7joursaclermont.fr/natacha-polony/",
+          "titre": "Natacha Polony : « La grandeur de la France vient du monde paysan »",
+          "type": "article-de-presse",
+          "date": "2026-10-08"
         }
       }
     ]
@@ -1334,6 +2037,135 @@
           "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
           "type": "programme-officiel",
           "date": "2026-07-26"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sortie-ue",
+    "theme_id": "europe",
+    "intitule": "La France doit-elle quitter l’Union européenne ?",
+    "contexte": "Un pays peut en sortir en suivant l’article 50 du traité. Le Royaume-Uni l’a fait en 2020.",
+    "positions": [
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Je serai le seul candidat qui propose de sortir de cette prison qu’est l’Union européenne",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html",
+          "titre": "« Je serai le seul candidat qui propose de sortir de l’Union européenne », dit Nicolas Dupont-Aignan",
+          "type": "article-de-presse",
+          "date": "2026-09-19"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "en quittant toutes les instances supranationales : UE, Euro, Schengen, CEDH, OTAN, OMS.",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "candidat_id": "francois-asselineau",
+        "avis": "favorable",
+        "extrait": "il s’engage à notifier l’activation de l’article 50 du Traité sur l’Union européenne",
+        "source": {
+          "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+          "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+          "type": "site-de-parti",
+          "date": "2026-09-30"
+        }
+      },
+      {
+        "candidat_id": "francis-lalanne",
+        "avis": "favorable",
+        "extrait": "Frexit organisé : Sortie de l’Union Européenne",
+        "source": {
+          "url": "https://dieudolalanne2027.com/programme/",
+          "titre": "Programme - Dieudonné et Francis Lalanne",
+          "type": "programme-officiel",
+          "date": "2026-07-26"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "le vieux cauchemar du Frexit ou un rêve nouveau, un rêve atteignable",
+        "source": {
+          "url": "https://doc.parti.re/2026/Discours_Europe.pdf",
+          "titre": "Discours de Gabriel Attal sur l’Europe, Reims",
+          "type": "site-de-parti",
+          "date": "2026-09-17"
+        }
+      },
+      {
+        "candidat_id": "olivier-becht",
+        "avis": "oppose",
+        "extrait": "Mais la liquider pour revenir aux nations seules, comme le proposent les extrêmes, serait un suicide",
+        "source": {
+          "url": "https://becht2027.fr/chapitre/partie-9/",
+          "titre": "Un nouveau modèle de rayonnement",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "C’est d’ailleurs pour cela que nous avons exprimé le souhait d’y rester.",
+        "source": {
+          "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+          "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+          "type": "article-de-presse",
+          "date": "2026-12-09"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "Nous n’avons pas vocation à sortir de l’Europe.",
+        "source": {
+          "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+          "titre": "Discours de David Lisnard à Bayeux",
+          "type": "site-de-campagne",
+          "date": "2026-06-17"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Avec nous, la France ne sortira ni de l’Union, ni de la zone euro",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+          "titre": "Chapitre 1 : Se libérer du libéralisme en Europe",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "ce serait un Frexit juridique dont nous ne voulons pas.",
+        "source": {
+          "url": "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du",
+          "titre": "Écarter le droit européen lorsqu’il excède ses compétences",
+          "type": "programme-officiel",
+          "date": "2026-09-22"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "oppose",
+        "extrait": "S’engager à ne pas sortir de l’Union européenne ni engager de démarches en ce sens pendant le quinquennat.",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/articles/appel-paix-civile-sociale.html",
+          "titre": "Appel à la paix civile et sociale",
+          "type": "site-de-campagne",
+          "date": "2026-10-21"
         }
       }
     ]
@@ -1452,6 +2284,39 @@
           "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "Nous voulons rester dans l’Alliance et augmenter le budget de nos armées.",
+        "source": {
+          "url": "https://comparattal.fr/rearmer-la-france-melenchon",
+          "titre": "Défense et OTAN : Attal face à Mélenchon",
+          "type": "site-de-parti",
+          "date": "2026-12-20"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Nous avons besoin de prendre toute notre place dans l’Otan et de contribuer à la création d’un pilier européen de l’Otan",
+        "source": {
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/la-decision-des-gouvernements-successifs-depuis-2017-d-augmenter-les-moyens-etait-bonne-edouard-philippe-ne-veut-pas-que-l-effort-de-defense-soit-relache-et-plaide-pour-un-pilier-europeen-de-l-otan_AD-202611050491.html",
+          "titre": "Édouard Philippe ne veut pas que l’effort de défense soit relâché et plaide pour un pilier européen de l’Otan",
+          "type": "article-de-presse",
+          "date": "2026-11-05"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Pas en sortant de l’OTAN comme le proposent certains – ce serait un cadeau inespéré fait à nos adversaires stratégiques",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+          "titre": "L’unité nationale, première de nos armes",
+          "type": "site-de-parti",
+          "date": "2026-07-14"
         }
       }
     ]
@@ -1593,6 +2458,17 @@
           "type": "site-de-parti",
           "date": "2026-09-30"
         }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "L’aide à l’Ukraine est indispensable à une condition, c’est qu’elle aille à des armes européennes",
+        "source": {
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-aide-a-l-ukraine-est-indispensable-a-une-condition-c-est-qu-elle-aille-a-des-armes-europeennes-pour-natacha-polony-candidate-a-l-election-presidentielle_VN-202610140848.html",
+          "titre": "« L’aide à l’Ukraine est indispensable à une condition » pour Natacha Polony",
+          "type": "article-de-presse",
+          "date": "2026-10-14"
+        }
       }
     ]
   },
@@ -1711,6 +2587,39 @@
           "type": "programme-officiel",
           "date": "2026-06-26"
         }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "une loi de programmation militaire comportant cette fois une trajectoire budgétaire sincère et sanctuarisée, pour atteindre 100 milliards d’euros à la fin du quinquennat.",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/",
+          "titre": "L’unité nationale, première de nos armes",
+          "type": "site-de-parti",
+          "date": "2026-07-14"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "\"La décision des gouvernements successifs depuis 2017 d’augmenter les moyens était bonne\": Édouard Philippe ne veut pas que l’effort de défense soit \"relâché\"",
+        "source": {
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/la-decision-des-gouvernements-successifs-depuis-2017-d-augmenter-les-moyens-etait-bonne-edouard-philippe-ne-veut-pas-que-l-effort-de-defense-soit-relache-et-plaide-pour-un-pilier-europeen-de-l-otan_AD-202611050491.html",
+          "titre": "Édouard Philippe ne veut pas que l’effort de défense soit relâché et plaide pour un pilier européen de l’Otan",
+          "type": "article-de-presse",
+          "date": "2026-11-05"
+        }
+      },
+      {
+        "candidat_id": "delphine-batho",
+        "avis": "favorable",
+        "extrait": "Cela nécessite par exemple d’augmenter le budget de nos forces armées",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/apporter-un-air-frais-et-des-idees-nouvelles-candidate-pour-2027-delphine-batho-defend-dans-un-livre-une-politique-de-la-beaute-2448174.html",
+          "titre": "Candidate pour 2027, Delphine Batho défend dans un livre une politique de la beauté",
+          "type": "article-de-presse",
+          "date": "2026-06-19"
+        }
       }
     ]
   },
@@ -1788,13 +2697,13 @@
       },
       {
         "candidat_id": "nicolas-dupont-aignan",
-        "avis": "favorable",
-        "extrait": "Réformer le système Parcoursup afin de le rendre équitable et transparent",
+        "avis": "oppose",
+        "extrait": "Suppression de Parcoursup",
         "source": {
-          "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
-          "titre": "Éducation - Debout La France",
-          "type": "programme-officiel",
-          "date": "2026-12-29"
+          "url": "https://www.dupontaignan.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/",
+          "titre": "20 mesures chocs pour rétablir l’ordre et défendre la justice sociale",
+          "type": "site-de-campagne",
+          "date": "2026-10-20"
         }
       },
       {
@@ -1850,6 +2759,39 @@
           "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "oppose",
+        "extrait": "La fin de la sélection à l’université et de Parcoursup dès 2027",
+        "source": {
+          "url": "https://www.revolutionpermanente.fr/La-conference-sociale-ne-distribuera-que-des-miettes-Anasse-Kazib-appelle-a-durcir-la-mobilisation",
+          "titre": "« La conférence sociale ne distribuera que des miettes ! » : Anasse Kazib appelle à durcir la mobilisation",
+          "type": "site-de-parti",
+          "date": "2026-11-06"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Faut-il réformer Parcoursup ? L’améliorer, oui ; revenir en arrière, non",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/questions-reponses/ecoles",
+          "titre": "L’école : vos questions, les réponses d’Édouard Philippe",
+          "type": "site-de-campagne",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "favorable",
+        "extrait": "Je ne suis pas pour supprimer, mais réformer",
+        "source": {
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-parcoursup-je-ne-suis-pas-pour-supprimer-mais-reformer-explique-natacha-polony_VN-202610210972.html",
+          "titre": "Parcoursup : « Je ne suis pas pour supprimer, mais réformer », explique Natacha Polony",
+          "type": "article-de-presse",
+          "date": "2026-10-21"
         }
       }
     ]
@@ -2083,6 +3025,17 @@
           "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "nuance",
+        "extrait": "Sans défendre une suppression brutale des protections existantes, il estime que ce dispositif ne permet pas de créer de nouveaux logements",
+        "source": {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+          "titre": "Gabriel Attal dans Sud Ouest : tous propriétaires",
+          "type": "site-de-campagne",
+          "date": "2026-11-11"
         }
       }
     ]
@@ -2413,6 +3366,124 @@
           "type": "programme-officiel",
           "date": "2026-06-26"
         }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "réduire les effectifs nets de 450 000 postes sur le quinquennat.",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+          "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative",
+          "type": "site-de-campagne",
+          "date": "2026-12-18"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+          "titre": "La République courageuse — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sixieme-republique",
+    "theme_id": "institutions",
+    "intitule": "Faut-il changer de Constitution pour passer à une VIe République ?",
+    "contexte": "La Ve République date de 1958. Une VIe République modifierait les pouvoirs du président et du Parlement.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Convoquer une Constituante pour passer à la 6e République",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+          "titre": "Chapitre 1 : Le pouvoir au peuple",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "anasse-kazib",
+        "avis": "favorable",
+        "extrait": "Fin de la Ve République, du Sénat et de la figure présidentielle.",
+        "source": {
+          "url": "https://anasse2027.fr/programme",
+          "titre": "Programme d’Anasse Kazib pour la présidentielle 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "favorable",
+        "extrait": "la convocation d’une assemblée constituante dotée d’un mandat de 12 mois",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie — Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Fabien Roussel a également rappelé sa proposition de nouvelle République.",
+        "source": {
+          "url": "https://www.tf1info.fr/politique/direct-video-fabien-rousselinvite-de-lci-suivre-la-grande-confrontation-ce-mercredi-9-septembre-2026-2463278.html",
+          "titre": "Les temps forts de « La Grande Confrontation » avec Fabien Roussel",
+          "type": "article-de-presse",
+          "date": "2026-09-09"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "La Ve République n’a pas besoin d’être remplacée, elle a besoin d’être restaurée",
+        "source": {
+          "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+          "titre": "Discours de Marine Le Pen à Orléans",
+          "type": "site-de-campagne",
+          "date": "2026-10-25"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Les institutions de la Ve République sont bonnes, c’est leur dévoiement qui a conduit à cette situation.",
+        "source": {
+          "url": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+          "titre": "En France, la seule cour suprême, c’est le peuple. Je lui donnerai le dernier mot",
+          "type": "site-de-parti",
+          "date": "2026-09-02"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "Je suis pour la Ve République : elle fonctionne très bien quand on la respecte.",
+        "source": {
+          "url": "https://www.rtl.fr/actu/politique/la-souverainete-du-peuple-n-a-pas-ete-entendue-depuis-des-decennies-sur-rtl-natacha-polony-estime-que-la-mobilisation-temoigne-d-une-democratie-qui-fonctionne-mal-7900691203",
+          "titre": "Sur RTL, Natacha Polony estime que « la souveraineté du peuple n’a pas été entendue »",
+          "type": "article-de-presse",
+          "date": "2026-11-01"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "nuance",
+        "extrait": "Ce n’est pas une question de numéro de République, cela m’intéresse beaucoup moins que la pratique du pouvoir",
+        "source": {
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "type": "article-de-presse",
+          "date": "2026-12-18"
+        }
       }
     ]
   },
@@ -2475,6 +3546,17 @@
           "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "nuance",
+        "extrait": "Le port de l’uniforme sera encouragé",
+        "source": {
+          "url": "https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion",
+          "titre": "Protéger les professeurs et faire respecter la laïcité, sans rien céder",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
         }
       }
     ]
