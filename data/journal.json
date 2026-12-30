@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-30",
+    "resume": "2 positions revérifiées (Philippe, Roussel) — retraites · 3 sources ajoutées (Lisnard, Philippe, Roussel) · 1 document de programme ajouté (Chevé)",
+    "fichiers": [
+      "documents.json",
+      "propositions.json"
+    ],
+    "commit": "2d37c59d00"
+  },
+  {
+    "date": "2026-12-30",
     "resume": "6 questions et 97 réponses ajoutées au questionnaire · 4 réponses mises à jour",
     "fichiers": [
       "propositions.json",
