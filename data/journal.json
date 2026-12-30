@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-30",
+    "resume": "6 questions et 94 réponses ajoutées au questionnaire · 4 réponses mises à jour",
+    "fichiers": [
+      "propositions.json",
+      "questions.json"
+    ],
+    "commit": "81b9556229"
+  },
+  {
+    "date": "2026-12-30",
     "resume": "36 positions ajoutées et 5 mises à jour (Asselineau, Arthaud, Bertrand, Philippot) · 14 réponses ajoutées au questionnaire",
     "fichiers": [
       "propositions.json",
