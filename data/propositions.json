@@ -33,9 +33,15 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-30",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+        "titre": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-20"
+      },
       {
         "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
         "titre": "Retraites : Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans",
@@ -549,8 +555,8 @@
     "id": "zemmour-retraites",
     "candidat_id": "eric-zemmour",
     "theme_id": "retraites",
-    "resume": "Départ à 64 voire 65 ans, et évolution progressive du financement des retraites vers davantage de capitalisation plutôt que la seule répartition.",
-    "detail": "Le candidat évoque un départ à 64 voire 65 ans. Il souhaite également faire évoluer progressivement le financement des retraites en donnant davantage de place à la capitalisation, plutôt qu'en s'appuyant uniquement sur la répartition. Il n'avait toutefois pas encore détaillé l'ensemble des modalités de son projet pour 2027 au 30 septembre 2026.",
+    "resume": "Porter l'âge de départ à 64 ans puis 65 ans, et encourager l'épargne retraite pour les personnes nées à partir de 1980.",
+    "detail": "Les personnes nées avant 1980 resteraient entièrement dans le système par répartition. Les suivantes seraient incitées à épargner davantage pour leur retraite, grâce à une baisse des cotisations. L'âge de départ passerait à 64 ans, puis à 65 ans, avant d'évoluer avec l'espérance de vie.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -561,9 +567,15 @@
         "valeur_comparable": 64.5
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-30",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+        "titre": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-20"
+      },
       {
         "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
         "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
@@ -789,14 +801,20 @@
     "id": "philippe-immigration",
     "candidat_id": "edouard-philippe",
     "theme_id": "immigration",
-    "resume": "Dénonciation de l'accord franco-algérien de 1968, restriction de l'immigration familiale, quotas migratoires, expulsion immédiate des délinquants étrangers et vote annuel au Parlement d'une liste de « pays sûrs ».",
-    "detail": "Le candidat affiche le contrôle des flux migratoires comme l'une de ses priorités. Il plaide pour dénoncer l'accord de 1968 conclu avec l'Algérie, qui crée un statut spécifique pour les ressortissants algériens en matière de circulation, de séjour et d'emploi. Il souhaite restreindre l'immigration familiale et mettre en place une politique de quotas migratoires. Concernant les délinquants étrangers, il promet d'être « intraitable », prônant leur expulsion immédiate et la fin des aides sociales. Il se dit prêt à utiliser les centres de retour prévus par le règlement européen et propose de faire voter chaque année au Parlement une liste de « pays sûrs ».",
-    "citation": "La France a le droit de choisir qui entre et réside sur son territoire",
+    "resume": "Diviser l'immigration légale par deux, suspendre le regroupement familial pendant cinq ans et choisir l'immigration de travail par des quotas.",
+    "detail": "Le candidat veut dénoncer l'accord de 1968 avec l'Algérie. Un étranger qui commet un délit serait expulsé immédiatement et perdrait ses aides sociales. Le Parlement voterait chaque année la liste des pays considérés comme sûrs pour l'asile. Des « centres de retour » à l'étranger, prévus par le règlement européen, serviraient aux expulsions. Les aides sociales versées aux étrangers seraient alignées sur la moyenne européenne.",
+    "citation": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-30",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "titre": "Immigration — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      },
       {
         "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
         "titre": "Pour une France plus sûre",
@@ -3424,6 +3442,12 @@
       {
         "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
         "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      },
+      {
+        "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+        "titre": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
         "type": "article-de-presse",
         "date": "2026-12-28"
       },

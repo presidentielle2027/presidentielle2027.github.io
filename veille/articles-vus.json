@@ -52,6 +52,7 @@
  "https://www.bfmtv.com/politique/elections/presidentielle/une-ligne-rouge-soutien-de-david-lisnard-guillaume-kasbarian-exclut-un-rapprochement-avec-sarah-knafo-en-raison-de-son-alliance-avec-l-afd-au-parlement-europeen_AV-202612290177.html": "2026-12-29",
  "https://www.bfmtv.com/politique/elections/presidentielle/video-campagne-presidentielle-teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-son-premier-meeting_VN-202612260222.html": "2026-12-29",
  "https://www.bfmtv.com/politique/elections/presidentielle/video-clip-ia-de-francois-hollande-je-trouve-que-c-est-bien-d-avoir-quelqu-un-de-connu-qui-fait-parler-de-notre-camp-estime-romain-eskenazi-depute-socialistes-et-apparentes_VN-202612270304.html": "2026-12-29",
+ "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois_VN-202612300213.html": "2026-12-30",
  "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html": "2026-12-29",
  "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe_VN-202612260220.html": "2026-12-29",
  "https://www.bfmtv.com/politique/elections/presidentielle/video-en-campagne-teddy-riner-candidat-a-l-election-presidentielle-est-arrive-en-guadeloupe-sa-terre-natale_VN-202612260218.html": "2026-12-29",
@@ -729,6 +730,7 @@
  "https://www.lejdd.fr/International/crise-americano-cubaine-melenchon-veut-deployer-la-marine-nationale-dans-les-caraibes-192474": "2026-12-30",
  "https://www.lejdd.fr/politique/agression-caracterisee-marine-le-pen-denonce-les-frappes-americaines-sur-cuba-192405": "2026-12-30",
  "https://www.lejdd.fr/politique/de-glucksmann-a-lfi-la-gauche-condamne-les-frappes-americaines-sur-cuba-192399": "2026-12-30",
+ "https://www.lejdd.fr/politique/francois-hollande-la-tentation-de-la-revanche-192477": "2026-12-30",
  "https://www.lejdd.fr/politique/gloria-fidel-quand-melenchon-rendait-un-hommage-vibrant-a-fidel-castro-192420": "2026-12-30",
  "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435": "2026-12-30",
  "https://www.lejdd.fr/politique/nos-impots-nont-pas-vocation-a-financer-la-propagande-lisnard-precise-son-projet-pour-laudiovisuel-public-192381": "2026-12-30",
@@ -826,6 +828,7 @@
  "https://www.nouvelobs.com/politique/20261228.OBS322472/david-lisnard-entend-dynamiter-le-systeme-educatif-en-le-privatisant-pour-le-rendre-plus-juste-et-assume-que-cela-swingue-un-peu.html": "2026-12-29",
  "https://www.nouvelobs.com/politique/20261229.OBS329184/segolene-royal-et-la-presidentielle-de-2007-une-campagne-un-second-tour-et-une-rupture-conjugale.html": "2026-12-29",
  "https://www.nouvelobs.com/politique/20261229.OBS331496/croix-gammee-abayas-et-tenue-manifestement-politique-lisnard-ulcere-la-gauche.html": "2026-12-29",
+ "https://www.nouvelobs.com/politique/20261230.OBS336121/quand-francois-hollande-a-fait-basculer-la-campagne-de-2012-mon-adversaire-c-est-la-finance.html": "2026-12-30",
  "https://www.publicsenat.fr/actualites/culture/gaetan-roussel-lart-du-desequilibre": "2026-10-25",
  "https://www.publicsenat.fr/actualites/economie/david-lisnard-ressort-le-vieux-debat-du-contrat-de-travail-unique-une-mesure-imprecise-et-un-diagnostic-du-marche-du-travail-peu-clai": "2026-12-16",
  "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu": "2026-10-12",
@@ -987,5 +990,6 @@
  "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale": "2026-12-29",
  "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9": "2026-12-29",
  "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps": "2026-12-29",
- "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php": "2026-12-30"
+ "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php": "2026-12-30",
+ "https://www.sudradio.fr/sud-radio/jean-louis-thieriot-le-rapprochement-lisnard-retailleau-est-necessaire-et-inevitable": "2026-12-30"
 }

@@ -11,6 +11,23 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Relecture du 30 décembre 2026 (matin) : positions de plus de 45 jours
+- **Bruno Retailleau, retraites** : le doute du 17 novembre est levé. LCP (20 décembre)
+  écrit que 65 ans est l'âge du taux plein et qu'un départ reste possible dès 63 ans.
+  Un détail reste contradictoire : LCP écrit que les **deux** âges suivraient ensuite
+  l'espérance de vie, alors que sa fiche, d'après des articles de septembre, dit que
+  les 63 ans ne bougeraient pas. Le détail n'a pas été modifié.
+- **Nathalie Arthaud, retraites** : non revérifiée. Le dépliant du 3 novembre et la
+  brochure d'été de Lutte ouvrière ont refusé le téléchargement. Un agrégateur
+  parle de 37,5 annuités, la fiche de 40 : à contrôler sur un document officiel.
+- **Édouard Philippe, ancienne page « Pour une France plus sûre »** : cette adresse
+  mène maintenant au sommaire du programme. Les fiches `philippe-securite` et
+  `philippe-defense` la citent encore ; elles sont à relire sur
+  `edouardphilippe.fr/programme/securite`, `/justice` et `/defense`.
+- **David Lisnard, septennat** : la vidéo de BFMTV du 30 décembre n'a pas pu être
+  ouverte. Élément laissé dans la file. La mesure est déjà sur sa fiche, avec un
+  article de LCP (28 décembre) ajouté comme source.
+
 ### Veille du 30 décembre 2026 : ce qui reste ouvert
 - **Marine Le Pen, capitalisation et taxe « émeutes »** : l'article du Monde du 28
   décembre reste protégé par un abonnement et n'a pas pu être lu ; la mesure qu'il
@@ -49,8 +66,8 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
   refuserait la priorité nationale pour les HLM, mais l'article de SeLoger qui le dit
   refuse la lecture. Bruno Retailleau veut « toucher » à l'AME, sans dire la supprimer
   dans le texte accessible.
-- **Zemmour et Retailleau, retraites** : aucune source plus récente. Date de
-  vérification inchangée. Philippe et Roussel sont confirmés par leurs sites.
+- **Zemmour et Retailleau, retraites** : résolu, voir la section du dessus.
+  Philippe et Roussel sont confirmés par leurs sites.
 
 ### Relais du 29 décembre 2026 (21h47 UTC) : sites bloqués dans cet environnement
 Dans cette exécution, l'environnement cloud a refusé (403, réglage réseau de la
