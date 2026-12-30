@@ -489,9 +489,15 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-30",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+        "titre": "Retraite à 60 ans - Site de campagne de Fabien Roussel",
+        "type": "programme-officiel",
+        "date": "2026-12-30"
+      },
       {
         "url": "https://www.cnews.fr/france/2026-10-02/presidentielle-2027-depart-60-ans-hausse-des-petites-pensions-penibilite-quelles",
         "titre": "Présidentielle 2027 : départ à 60 ans, hausse des petites pensions, pénibilité... Quelles sont les propositions des candidats de gauche sur les retraites ?",
@@ -639,9 +645,15 @@
         "valeur_comparable": 45
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-30",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "titre": "Retraites - Le programme - Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/retraites-edouard-philippe-sort-du-bois-et-propose-un-age-de-depart-a-65-ans",
         "titre": "Retraites : Édouard Philippe sort du bois et propose un âge de départ à 65 ans",
@@ -3406,9 +3418,15 @@
     "citation": "Je rétablirai le septennat, renouvelable une fois",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2026-12-30",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      },
       {
         "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
         "titre": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",

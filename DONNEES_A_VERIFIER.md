@@ -11,6 +11,37 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Veille du 30 décembre 2026 : ce qui reste ouvert
+- **Marine Le Pen, capitalisation** : l'article du Monde du 28 décembre n'a pas pu
+  être lu (page protégée). L'élément reste dans la file. Rien n'a changé dans sa fiche.
+- **Jean-Luc Mélenchon, marine nationale et Cuba** : la page de BFMTV ne contient
+  qu'une vidéo sans texte, celle du JDD refuse la lecture. C'est une réaction à une
+  crise en cours, pas une mesure de programme établie. Un humain peut juger si elle
+  doit compléter sa fiche « défense ».
+- **David Lisnard** : l'entretien du Grand Continent (28 décembre) a été lu en entier.
+  Il y ajoute des points absents de sa fiche : une charte de l'immigration dans la
+  Constitution, une dérogation européenne sur l'asile et l'immigration comme le
+  Danemark, des provinces soumises à référendum, l'interdiction du voile pour les
+  mineures dans l'espace public. Les résumés n'ont pas été réécrits. Deux articles du
+  JDD (accès refusé) et la suite payante de L'Express n'ont pas été lus.
+- **David Lisnard, audiovisuel public** : franceinfo (30 décembre) écrit qu'il
+  renonce à privatiser France 2. Aucun thème du site ne couvre ce sujet.
+- **David Lisnard, retraites** : franceinfo juge ses explications confuses et annonce
+  un projet détaillé en janvier. Fiche à relire à ce moment-là.
+- **David Lisnard, cannabis** : CNews (17 décembre) écrit qu'il n'a « pas de position
+  définitive ». Non codé dans le questionnaire.
+- **Joël Chevé** : le résumé de son projet (PDF du 21 décembre) est ajouté aux
+  documents. Il propose aussi de séparer le pouvoir exécutif en deux. Ce point n'est
+  pas dans sa fiche.
+- **Questionnaire (AME, cannabis, priorité HLM ; Kazib, Labib, Asselineau)** : dix
+  recherches et les pages déjà citées n'ont donné aucune phrase nette et récente.
+  Le programme d'Anasse Kazib est « en cours d'élaboration ». Fabien Roussel
+  refuserait la priorité nationale pour les HLM, mais l'article de SeLoger qui le dit
+  refuse la lecture. Bruno Retailleau veut « toucher » à l'AME, sans dire la supprimer
+  dans le texte accessible.
+- **Zemmour et Retailleau, retraites** : aucune source plus récente. Date de
+  vérification inchangée. Philippe et Roussel sont confirmés par leurs sites.
+
 ### Relais du 29 décembre 2026 (21h47 UTC) : sites bloqués dans cet environnement
 Dans cette exécution, l'environnement cloud a refusé (403, réglage réseau de la
 session) l'accès à `ericzemmour.fr`, `upr.fr`, `huffingtonpost.fr`,
@@ -40,7 +71,10 @@ précis cité :
   devenir une position « défense/international » pour ce candidat, qui n'en a
   aucune actuellement sur ce thème.
 
-Ces cinq éléments restent ouverts dans `veille/file-attente.json` : ni
+**Mise à jour du 30 décembre** : seul l'article du Monde reste à lire, voir la section
+du dessus.
+
+Ces cinq éléments restaient ouverts dans `veille/file-attente.json` : ni
 appliqués, ni écartés, ni consignés comme décidés, faute d'avoir pu lire
 l'article précis qu'ils citent.
 
@@ -55,7 +89,8 @@ disant la même chose) et leur `derniere_verification` mise à jour.
   un taux plein à 65 ans. Possible confusion de l'article entre « taux plein »
   et « âge légal », ou évolution réelle de la position : le doute n'est pas
   levé, rien n'a été changé dans `data/`.
-- **`roussel-retraites`** : aucune source de 2026 ou 2027 trouvée confirmant la
+- **`roussel-retraites`** (résolu le 30 décembre : son site de campagne confirme la
+  mesure) : aucune source de 2026 ou 2027 trouvée confirmant la
   position actuelle. Seuls des articles de 2019 et 2022 (piège des articles de
   2022, écarté) sont ressortis. `derniere_verification` n'a pas été mise à
   jour ; une vérification avec une source récente reste à faire.

@@ -671,5 +671,24 @@
     "origine_date": null,
     "themes": [],
     "derniere_verification": "2026-12-29"
+  },
+  {
+    "id": "cheve-resume-projet",
+    "candidat_id": "joel-cheve",
+    "titre": "Remontée citoyenne - version résumée",
+    "nature": "synthese",
+    "publie_par": "candidat",
+    "editeur": "La France Adulte",
+    "url": "https://joelcheve.fr/assets/docs/resume-projet-la-france-adulte.pdf",
+    "page_source": "https://joelcheve.fr/",
+    "pages": 9,
+    "poids_ko": 4736,
+    "date_document": "2026-12-21",
+    "origine_date": "metadonnees-pdf",
+    "themes": [
+      "institutions"
+    ],
+    "derniere_verification": "2026-12-30",
+    "format": "pdf"
   }
 ]
