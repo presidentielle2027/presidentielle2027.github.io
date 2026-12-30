@@ -466,5 +466,13 @@
   "articles": [],
   "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
   "traite_le": "2026-12-29"
+ },
+ "comparaison-semaine-2026-12-30": {
+  "genre": "questionnaire",
+  "sujet": "semaine",
+  "vu": "2026-12-30",
+  "etat": "a-traiter",
+  "detail": "Travail de la semaine : chercher des réponses pour les questions aide-medicale-etat (4), cannabis (4), priorite-hlm (5) et pour anasse-kazib (9 sur 10), selma-labib (7 sur 10), francois-asselineau (6 sur 10). Voir PROTOCOLE_AUTONOME.md, §2.",
+  "articles": []
  }
 }

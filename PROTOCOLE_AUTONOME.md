@@ -24,7 +24,8 @@ jamais l'inverse.
    enregistrer ne sert à rien.
 2. `npm ci` puis `npm run veille -- --ecrire`.
 3. `npm run veille:file` : la **file d'attente**. La traiter dans l'ordre
-   affiché : statuts, candidatures, programmes, mesures, sources cassées.
+   affiché : statuts, candidatures, programmes, mesures, questionnaire, sources
+   cassées.
    Appliquer à chacun le test de véracité du §3, et les seules modifications
    que le §2 autorise.
 4. **Trancher chaque élément lu**, sans exception :
@@ -34,7 +35,9 @@ jamais l'inverse.
 5. Relire les positions listées sous « Positions à relire ». Si la source la
    plus récente dit la même chose, mettre à jour `derniere_verification` ; si le
    candidat a changé d'avis, voir §2.
-6. Le lundi, chercher sur le web les annonces récentes des **cinq candidats
+6. Les éléments « comparaison » arrivent une fois par semaine : voir « Comparer
+   avec les autres sites », au §2.
+   Le lundi, chercher aussi sur le web les annonces récentes des **cinq candidats
    déclarés qui ont le moins de positions** : les fils d'actualité parlent peu
    d'eux, et le même effort leur est dû.
 7. `npm run valider` puis `npm test`. **Si un seul test échoue, ne rien
@@ -96,10 +99,27 @@ Elles influencent un résultat affiché au lecteur : la règle est plus stricte.
 - La phrase d'un autre candidat, d'un parti ou d'un comparateur ne prouve rien.
 - Si une proposition change dans `data/propositions.json`, vérifier que la
   position correspondante du questionnaire dit toujours la même chose.
-- D'autres questionnaires publient leurs positions avec leurs sources (Isoloir
-  2027, Swipe Your President, France-Vote). Ils servent à **repérer** un écart
-  ou une position manquante, jamais de source : ouvrir la page du candidat ou
-  l'article d'origine, et n'écrire que ce qui y est lu.
+
+### Comparer avec les autres sites
+
+`npm run benchmark` tourne chaque semaine chez GitHub. Il lit les données
+ouvertes d'Isoloir 2027 et de Swipe Your President, relit nos propres citations,
+et range ses pistes dans la file. **Ces sites disent où regarder, jamais quoi
+écrire** : ouvrir l'adresse d'origine donnée par la piste, et n'écrire que ce qui
+y est lu. Leurs résumés ne sont ni cités ni recopiés.
+
+| Piste | À faire |
+|---|---|
+| **Écart** sur une question | Relire les deux sources. La plus récente et la plus claire l'emporte. Question posée autrement : écarter, avec la raison. |
+| **Réponse manquante** | L'ajouter si la phrase est nette et de 2026 ou après. Un vote passé, une vidéo sans texte ou un texte de parti ne suffisent pas. |
+| **Phrase disparue** de sa page | Chercher la nouvelle position du candidat, et remplacer la citation. Rien trouvé : consigner, ne pas retirer. |
+| **Position citée ailleurs**, changement de position | Vérifier la fiche du candidat, la compléter selon le §2, puis sa réponse au questionnaire. |
+| **Programme** ou **candidature** | Mêmes règles que pour la presse, §3. |
+| **Nouvelle question** possible | Ne pas l'ajouter. Si au moins quatre candidats ont une position vérifiée, avec un pour et un contre, l'écrire dans `DONNEES_A_VERIFIER.md`, section « Questions proposées » : énoncé neutre, contexte, réponses et sources. Un humain valide. |
+| **Travail de la semaine** | Chercher des réponses pour les questions et les candidats cités, jusqu'à dix recherches. Trancher `applique`, ou `consigne` si rien de net n'est trouvé. |
+
+Une « comparaison incomplète » veut dire qu'un site a changé de forme : le
+consigner, un humain adaptera `scripts/benchmark.ts`.
 
 ## 3. Le test de véracité
 
@@ -222,7 +242,8 @@ façon de vérifier que le protocole a été suivi.
 **La veille**, dans `.github/workflows/veille.yml`, tourne chez GitHub à 6 h,
 12 h et 18 h UTC, même machine éteinte, sans modèle et sans coût. Elle lit une
 trentaine de fils de presse, les sources citées, les documents et les sites
-officiels, et remplit `veille/file-attente.json`. Elle n'écrit jamais dans
+officiels, et remplit `veille/file-attente.json`. Une fois par semaine, elle
+compare aussi le site aux autres questionnaires. Elle n'écrit jamais dans
 `data/`. Elle tient deux tickets : l'état de la file, et un ticket de
 **retard** qui s'ouvre quand un élément attend depuis trois jours ou qu'aucune
 donnée n'a changé depuis sept.

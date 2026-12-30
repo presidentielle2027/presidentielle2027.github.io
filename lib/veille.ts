@@ -7,7 +7,7 @@
  * suivant.
  */
 
-export const GENRES = ['statut', 'candidature', 'programme', 'mesure', 'source'] as const;
+export const GENRES = ['statut', 'candidature', 'programme', 'mesure', 'questionnaire', 'source'] as const;
 export type Genre = (typeof GENRES)[number];
 
 export const LIBELLES_GENRE: Record<Genre, string> = {
@@ -15,6 +15,7 @@ export const LIBELLES_GENRE: Record<Genre, string> = {
   candidature: 'Candidatures ou noms inconnus du site',
   programme: 'Programmes publiés ou réécrits',
   mesure: 'Mesures annoncées',
+  questionnaire: 'Questionnaire : réponses à compléter ou à relire',
   source: 'Sources cassées',
 };
 

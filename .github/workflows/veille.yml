@@ -31,6 +31,12 @@ jobs:
 
       - run: npm ci
 
+      # Compare avec les autres questionnaires. Ne fait rien si la dernière
+      # comparaison a moins de six jours, et n'empêche jamais la veille.
+      - name: Comparer avec les autres sites
+        continue-on-error: true
+        run: npm run benchmark --silent -- --ecrire
+
       # Écrit aussi a_agir, retard et urgents dans GITHUB_OUTPUT.
       - id: veille
         run: |

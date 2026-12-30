@@ -119,6 +119,10 @@ disant la même chose) et leur `derniere_verification` mise à jour.
   s'y oppose dans les sources lues, elles ne départagent pas) ; proportionnelle
   et installation des médecins (moins de quatre positions vérifiables).
 
+### Questions proposées
+La veille écrit ici les questions qu'elle suggère, avec les réponses vérifiées.
+Elles ne sont publiées qu'après accord. Aucune pour l'instant.
+
 ### Questionnaire comparé à ceux des autres sites (30 décembre 2026)
 Nos 208 positions ont été confrontées à celles d'Isoloir 2027 et de Swipe Your
 President : 194 étaient comparables, 182 concordaient. Presque tous les écarts
