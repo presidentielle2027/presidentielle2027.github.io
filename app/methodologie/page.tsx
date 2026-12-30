@@ -134,7 +134,7 @@ export default function PageMethodologie() {
           <li>À score égal, les candidats partagent le même rang et suivent l’ordre alphabétique.</li>
         </ul>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          <strong className="font-semibold">Vérification.</strong> Nous avons simulé 20 000 personnes répondant au hasard : chaque candidat obtient 50 % en moyenne. Une limite demeure : un candidat comparé sur peu de questions obtient plus souvent un score très haut ou très bas. Regardez toujours le nombre de questions comparées.
+          <strong className="font-semibold">Vérification.</strong> Nous avons simulé 20 000 personnes répondant au hasard : chaque candidat obtient 50 % en moyenne. Nous avons aussi simulé des électeurs d’accord avec un candidat sur 85 % des sujets : ce candidat arrive dans les trois premiers plus de neuf fois sur dix, mais pas toujours en tête. Lisez donc le haut du classement, pas seulement le premier nom. Une limite demeure : un candidat comparé sur peu de questions obtient plus souvent un score très haut ou très bas. Regardez toujours le nombre de questions comparées.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           <strong className="font-semibold">Vie privée.</strong> Le calcul se fait dans votre navigateur. Vos réponses ne sont ni envoyées, ni enregistrées, ni placées dans l’adresse de la page.

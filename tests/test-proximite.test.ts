@@ -169,3 +169,43 @@ describe('absence de biais', () => {
     }
   });
 });
+
+describe('précision', () => {
+  it('place un candidat dans les trois premiers pour un lecteur proche de lui', () => {
+    let graine = 7;
+    const hasard = () => {
+      graine = (graine * 1664525 + 1013904223) >>> 0;
+      return graine / 2 ** 32;
+    };
+    const posees = questionsPourCalcul();
+    const seuil = seuilDeClassement(posees.length);
+    const tranchees = (id: string) =>
+      posees.filter((q) => q.positions.some((p) => p.candidatId === id && p.avis !== 'nuance'));
+    const classables = idsEnLice().filter((id) => tranchees(id).length >= seuil);
+    expect(classables.length).toBeGreaterThan(6);
+
+    let premiers = 0;
+    let podiums = 0;
+    let total = 0;
+    for (const id of classables) {
+      for (let i = 0; i < 200; i++) {
+        // D'accord sur 85 % des sujets connus ; au hasard là où le candidat se tait.
+        const reponses = Object.fromEntries(
+          posees.map((q) => {
+            const avis = q.positions.find((p) => p.candidatId === id)?.avis;
+            const connu = avis === 'favorable' ? 1 : avis === 'oppose' ? -1 : null;
+            const sens = connu ?? (hasard() < 0.5 ? 1 : -1);
+            const garde = connu === null || hasard() >= 0.15;
+            return [q.id, (garde ? sens : -sens) * (hasard() < 0.5 ? 1 : 0.5)];
+          }),
+        );
+        const rang = calculerResultats(reponses).classes.find((c) => c.id === id)?.rang ?? 99;
+        if (rang === 1) premiers += 1;
+        if (rang <= 3) podiums += 1;
+        total += 1;
+      }
+    }
+    expect(podiums / total).toBeGreaterThan(0.9);
+    expect(premiers / total).toBeGreaterThan(0.65);
+  });
+});
