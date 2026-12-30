@@ -427,6 +427,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "oppose",
+        "extrait": "L’hospitalité, c’est l’identité profonde et universelle de notre nation, fondée sur le droit du sol",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+          "titre": "La République courageuse — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -3259,6 +3270,17 @@
           "type": "article-de-presse",
           "date": "2026-11-16"
         }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "oppose",
+        "extrait": "Les travailleurs immigrés pourront passer leur vie à construire et rénover les logements sociaux à s’en casser le dos, mais ils ne pourront pas y habiter !",
+        "source": {
+          "url": "https://www.lutte-ouvriere.org/portail/editoriaux/non-guerre-entre-travailleurs-197063.html",
+          "titre": "Non à la guerre entre travailleurs !",
+          "type": "site-de-parti",
+          "date": "2026-09-14"
+        }
       }
     ]
   },
@@ -3483,6 +3505,17 @@
           "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
           "type": "article-de-presse",
           "date": "2026-12-18"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "oppose",
+        "extrait": "Je propose de faire avec ce que nous avons, pas d’inventer des ordonnances imaginaires, des VIe République",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+          "titre": "Un peu de sérieux ! — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
         }
       }
     ]

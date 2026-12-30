@@ -136,7 +136,7 @@ source d'origine. Ce qui reste ouvert :
 - **Édouard Philippe, sortie de l'Union européenne** : aucune phrase explicite.
 - **Francis Lalanne, Ukraine** : son programme ne nomme pas ce pays. Non codé.
 - **Mégabassines** : six positions seulement. À compléter en priorité, avec le
-  cannabis, l'AME et la priorité au logement social (quatre chacune).
+  cannabis, l'AME et la priorité au logement social (quatre ou cinq chacune).
 - **Entretiens vidéo** (Asselineau surtout) : cités ailleurs, sans texte à relire.
 
 ### Quatre fiches complétées (30 décembre 2026)
