@@ -598,5 +598,41 @@
     "media": "BFMTV"
    }
   ]
+ },
+ "mesure-jean-luc-melenchon-2026-12-30": {
+  "genre": "mesure",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-30",
+  "etat": "a-traiter",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027 : Mélenchon veut un congé maternité et paternité obligatoire pour les deux parents de 20 semaines",
+    "url": "https://www.20minutes.fr/politique/4272696-20261230-presidentielle-2027-melenchon-veut-conge-maternite-paternite-obligatoire-deux-parents-20-semaines",
+    "date": "2026-12-30",
+    "media": "20 Minutes"
+   }
+  ]
+ },
+ "mesure-marine-le-pen-2026-12-30": {
+  "genre": "mesure",
+  "sujet": "marine-le-pen",
+  "vu": "2026-12-30",
+  "etat": "a-traiter",
+  "articles": [
+   {
+    "titre": "«Un scandale absolu» : Marine Le Pen promet de supprimer la taxe émeutes",
+    "url": "https://www.lejdd.fr/economie/un-scandale-absolu-marine-le-pen-promet-de-supprimer-la-taxe-emeutes-192537",
+    "date": "2026-12-30",
+    "media": "Le JDD"
+   }
+  ]
+ },
+ "page-docs-google-com-694f732cfb": {
+  "genre": "programme",
+  "sujet": "docs.google.com",
+  "vu": "2026-12-30",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « This browser version is no longer supported. Please upgrade to a supported browser. » https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+  "articles": []
  }
 }
