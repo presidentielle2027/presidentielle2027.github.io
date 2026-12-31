@@ -1,756 +1,756 @@
 {
-  "mesure-marine-le-pen-2026-12-08": {
-    "genre": "mesure",
-    "sujet": "marine-le-pen",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Budget 2027: après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités",
-        "url": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
-        "date": "2026-12-08",
-        "media": "LCP"
-      }
-    ],
-    "note": "Lu : débat budgétaire en cours, pas une mesure de programme",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-david-lisnard-2026-12-10": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
-        "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
-        "date": "2026-12-10",
-        "media": "LCP"
-      }
-    ],
-    "note": "Santé, logement et institutions mis à jour après lecture",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-edouard-philippe-2026-12-11": {
-    "genre": "mesure",
-    "sujet": "edouard-philippe",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
-        "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
-        "date": "2026-12-11",
-        "media": "LCP"
-      }
-    ],
-    "note": "philippe-institutions remplacée : votations annuelles",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-raphael-glucksmann-2026-12-11": {
-    "genre": "mesure",
-    "sujet": "raphael-glucksmann",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?",
-        "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
-        "date": "2026-12-11",
-        "media": "LCP"
-      }
-    ],
-    "note": "Lu : proportionnelle déjà relevée, modalités attendues en janvier",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-marine-le-pen-2026-12-13": {
-    "genre": "mesure",
-    "sujet": "marine-le-pen",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
-        "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
-        "date": "2026-12-13",
-        "media": "LCP"
-      }
-    ],
-    "note": "Compte rendu de meeting ; le second article est déjà cité",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-david-lisnard-2026-12-13": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
-        "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
-        "date": "2026-12-13",
-        "media": "LCP"
-      },
-      {
-        "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
-        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
-        "date": "2026-12-14",
-        "media": "LCP"
-      }
-    ],
-    "note": "Compte rendu de meeting ; le second article est déjà cité",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-jean-luc-melenchon-2026-12-13": {
-    "genre": "mesure",
-    "sujet": "jean-luc-melenchon",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
-        "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
-        "date": "2026-12-13",
-        "media": "LCP"
-      }
-    ],
-    "note": "Compte rendu de meeting ; le second article est déjà cité",
-    "traite_le": "2026-12-29"
-  },
-  "statut-jean-luc-melenchon-2026-12-13": {
-    "genre": "statut",
-    "sujet": "jean-luc-melenchon",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027 : les adhérents écologistes approuvent le ralliement à Jean-Luc Mélenchon",
-        "url": "https://www.lexpress.fr/politique/eelv/presidentielle-2027-les-adherents-ecologistes-approuvent-le-ralliement-a-jean-luc-melenchon-YMFPZVRVHJAN5MEBABSQUQA5OY/",
-        "date": "2026-12-13",
-        "media": "L’Express"
-      }
-    ],
-    "note": "Vote des Écologistes : Marine Tondelier est déjà marquée comme retirée depuis le 13 décembre",
-    "traite_le": "2026-12-29"
-  },
-  "statut-gabriel-attal-2026-12-14": {
-    "genre": "statut",
-    "sujet": "gabriel-attal",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
-        "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
-        "date": "2026-12-14",
-        "media": "LCP"
-      }
-    ],
-    "note": "Lu : il maintient sa candidature, statut inchangé",
-    "traite_le": "2026-12-29"
-  },
-  "programme-dominique-de-villepin-2026-12-17": {
-    "genre": "programme",
-    "sujet": "dominique-de-villepin",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "articles": [
-      {
-        "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
-        "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
-        "date": "2026-12-17",
-        "media": "LCP"
-      }
-    ],
-    "note": "villepin-education : avance de 400 euros par mois, article lu",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-david-lisnard-2026-12-21": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "articles": [
-      {
-        "titre": "Lisnard veut mettre la Sécu en concurrence : un système « anti-républicain » inapplicable en France, selon des experts",
-        "url": "https://www.nouvelobs.com/politique/20261221.OBS276918/lisnard-veut-mettre-la-secu-en-concurrence-un-systeme-anti-republicain-inapplicable-en-france-selon-des-experts.html",
-        "date": "2026-12-21",
-        "media": "Le Nouvel Obs"
-      }
-    ],
-    "note": "Santé, logement et institutions mis à jour après lecture",
-    "traite_le": "2026-12-29"
-  },
-  "statut-raphael-glucksmann-2026-12-22": {
-    "genre": "statut",
-    "sujet": "raphael-glucksmann",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
-        "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
-        "date": "2026-12-22",
-        "media": "LCP"
-      },
-      {
-        "titre": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
-        "url": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
-        "date": "2026-12-22",
-        "media": "Libération"
-      },
-      {
-        "titre": "Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
-        "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
-        "date": "2026-12-23",
-        "media": "RFI"
-      },
-      {
-        "titre": "Malaise LFI et surprise chez les Verts : les coulisses du ralliement d’Amine Kessaci à Raphaël Glucksmann",
-        "url": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222",
-        "date": "2026-12-23",
-        "media": "Le Figaro"
-      }
-    ],
-    "note": "Ralliement d’un soutien, aucun statut de candidat ne change",
-    "traite_le": "2026-12-29"
-  },
-  "statut-jean-luc-melenchon-2026-12-23": {
-    "genre": "statut",
-    "sujet": "jean-luc-melenchon",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
-        "url": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-chez-les-%C3%A9cologistes-le-ralliement-%C3%A0-jean-luc-m%C3%A9lenchon-laisse-des-traces",
-        "date": "2026-12-23",
-        "media": "RFI"
-      }
-    ],
-    "note": "Vote des Écologistes : Marine Tondelier est déjà marquée comme retirée depuis le 13 décembre",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-david-lisnard-2026-12-24": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
-        "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
-        "date": "2026-12-24",
-        "media": "20 Minutes"
-      },
-      {
-        "titre": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
-        "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
-        "date": "2026-12-24",
-        "media": "Le Monde"
-      }
-    ],
-    "note": "Santé, logement et institutions mis à jour après lecture",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-edouard-philippe-2026-12-26": {
-    "genre": "mesure",
-    "sujet": "edouard-philippe",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
-        "url": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
-        "date": "2026-12-26",
-        "media": "L’Express"
-      }
-    ],
-    "note": "Portrait, article payant",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-teddy-riner-2026-12-26": {
-    "genre": "mesure",
-    "sujet": "teddy-riner",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Présidentielle française : Teddy Riner veut relancer sa campagne à 6 000 kilomètres de Paris",
-        "url": "https://fr.euronews.com/2026/12/26/presidentielle-francaise-teddy-riner-veut-relancer-sa-campagne-a-6-000-kilometres-de-paris",
-        "date": "2026-12-26",
-        "media": "Euronews"
-      }
-    ],
-    "note": "Lu : aucune mesure chiffrée ni engagement précis à ce stade",
-    "traite_le": "2026-12-29"
-  },
-  "programme-jean-luc-melenchon-2026-12-27": {
-    "genre": "programme",
-    "sujet": "jean-luc-melenchon",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "« L’avenir en commun », le programme de Mélenchon a lancé des débats politiques en famille, et c’était le but",
-        "url": "https://www.huffingtonpost.fr/politique/video/l-avenir-en-commun-le-programme-de-melenchon-a-lance-des-debats-politiques-en-famille-et-c-etait-le-but_379337.html",
-        "date": "2026-12-27",
-        "media": "Le HuffPost"
-      }
-    ],
-    "note": "Vidéo sur la réception du livre, sans mesure nouvelle",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-raphael-glucksmann-2026-12-27": {
-    "genre": "mesure",
-    "sujet": "raphael-glucksmann",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Raphaël Glucksmann veut capitaliser sur la menace russe en Europe, après ce nouvel incident en Pologne",
-        "url": "https://www.huffingtonpost.fr/politique/article/raphael-glucksmann-veut-capitaliser-sur-la-menace-russe-en-europe-apres-ce-nouvel-incident-en-pologne_379073.html",
-        "date": "2026-12-27",
-        "media": "Le HuffPost"
-      }
-    ],
-    "note": "Article lu : réaction à un drone en Pologne et analyse de campagne. Aucune mesure nouvelle.",
-    "traite_le": "2026-12-30"
-  },
-  "mesure-david-lisnard-2026-12-28": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français…",
-        "url": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais",
-        "date": "2026-12-28",
-        "media": "20 Minutes"
-      },
-      {
-        "titre": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
-        "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/",
-        "date": "2026-12-28",
-        "media": "Libération"
-      },
-      {
-        "titre": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
-        "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
-        "date": "2026-12-28",
-        "media": "BFMTV"
-      }
-    ],
-    "note": "Santé, logement et institutions mis à jour après lecture",
-    "traite_le": "2026-12-29"
-  },
-  "mesure-marine-le-pen-2026-12-28": {
-    "genre": "mesure",
-    "sujet": "marine-le-pen",
-    "vu": "2026-12-29",
-    "etat": "consigne",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
-        "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
-        "date": "2026-12-28",
-        "media": "Le Monde"
-      },
-      {
-        "titre": "Taxe «émeutes» : Marine Le Pen propose d’y mettre un terme en cas de victoire en 2027",
-        "url": "https://www.cnews.fr/france/2026-12-30/taxe-emeutes-marine-le-pen-propose-dy-mettre-un-terme-en-cas-de-victoire-en-2027",
-        "date": "2026-12-30",
-        "media": "CNEWS"
-      }
-    ],
-    "note": "Le Monde (capitalisation) illisible, abonnement ; mesure déjà dans le-pen-retraites. CNEWS (taxe émeutes, 30/12) lu en entier : déclaration distincte, source unique, aucune seconde source indépendante trouvée. Consigné dans DONNEES_A_VERIFIER.md.",
-    "traite_le": "2026-12-30"
-  },
-  "mesure-jean-luc-melenchon-2026-12-28": {
-    "genre": "mesure",
-    "sujet": "jean-luc-melenchon",
-    "vu": "2026-12-29",
-    "etat": "consigne",
-    "articles": [
-      {
-        "titre": "Frappes américaines à Cuba: Jean-Luc Mélenchon propose de déployer \"la marine nationale française\"",
-        "url": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-jean-luc-melenchon-propose-de-deployer-la-marine-nationale-francaise_VN-202612280492.html",
-        "date": "2026-12-28",
-        "media": "BFMTV"
-      },
-      {
-        "titre": "Crise américano-cubaine : Mélenchon veut déployer la Marine nationale dans les Caraïbes",
-        "url": "https://www.lejdd.fr/International/crise-americano-cubaine-melenchon-veut-deployer-la-marine-nationale-dans-les-caraibes-192474",
-        "date": "2026-12-29",
-        "media": "Le JDD"
-      }
-    ],
-    "note": "BFMTV : vidéo sans texte. JDD : accès refusé. Réaction à la crise de Cuba, pas une mesure de programme établie.",
-    "traite_le": "2026-12-30"
-  },
-  "mesure-teddy-riner-2026-12-29": {
-    "genre": "mesure",
-    "sujet": "teddy-riner",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Présidentielle en France: en Martinique, Teddy Riner veut propulser sa campagne malgré un accueil mitigé",
-        "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
-        "date": "2026-12-29",
-        "media": "RFI"
-      }
-    ],
-    "note": "Lu : aucune mesure chiffrée ni engagement précis à ce stade",
-    "traite_le": "2026-12-29"
-  },
-  "programme-lafrancehumaniste-fr-programme-economie-html": {
-    "genre": "programme",
-    "sujet": "lafrancehumaniste.fr",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/economie.html",
-    "articles": [],
-    "note": "Pages lues : résumé des chapitres déjà cités dans les positions",
-    "traite_le": "2026-12-29"
-  },
-  "programme-lafrancehumaniste-fr-programme-institutions-html": {
-    "genre": "programme",
-    "sujet": "lafrancehumaniste.fr",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/institutions.html",
-    "articles": [],
-    "note": "Pages lues : résumé des chapitres déjà cités dans les positions",
-    "traite_le": "2026-12-29"
-  },
-  "programme-lafrancehumaniste-fr-programme-justice-sociale-html": {
-    "genre": "programme",
-    "sujet": "lafrancehumaniste.fr",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/justice-sociale.html",
-    "articles": [],
-    "note": "Pages lues : résumé des chapitres déjà cités dans les positions",
-    "traite_le": "2026-12-29"
-  },
-  "programme-lafrancehumaniste-fr-programme-mesures-html": {
-    "genre": "programme",
-    "sujet": "lafrancehumaniste.fr",
-    "vu": "2026-12-29",
-    "etat": "applique",
-    "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/mesures.html",
-    "articles": [],
-    "note": "Ajouté aux documents",
-    "traite_le": "2026-12-29"
-  },
-  "programme-delphinebatho-fr-priorites-la-beaute-pour-vivre-mieux": {
-    "genre": "programme",
-    "sujet": "delphinebatho.fr",
-    "vu": "2026-12-29",
-    "etat": "consigne",
-    "detail": "Page de programme apparue : https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux",
-    "articles": [],
-    "note": "Page lue sur la culture et la publicité : aucun thème du site ne correspond",
-    "traite_le": "2026-12-29"
-  },
-  "programme-ericzemmour-fr-priorites": {
-    "genre": "programme",
-    "sujet": "ericzemmour.fr",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "detail": "Page de programme apparue : https://www.ericzemmour.fr/priorites",
-    "articles": [],
-    "note": "Page lue : mêmes mesures que celles déjà relevées",
-    "traite_le": "2026-12-29"
-  },
-  "page-ericzemmour-fr-a9127e8c1f": {
-    "genre": "programme",
-    "sujet": "ericzemmour.fr",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 5 passage(s) nouveau(x), 5 retiré(s). « 29 décembre 2026 · 5 932 j’aime » « 29 décembre 2026 · 1 020 j’aime » « 24 décembre 2026 · 13 709 j’aime » https://www.ericzemmour.fr/",
-    "articles": [],
-    "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
-    "traite_le": "2026-12-29"
-  },
-  "page-upr-fr-6bf26e0a86": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-29",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « 48,5 % de l'objectif : 1,5 M€ » https://upr.fr/",
-    "articles": [],
-    "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
-    "traite_le": "2026-12-29"
-  },
-  "comparaison-semaine-2026-12-30": {
-    "genre": "questionnaire",
-    "sujet": "semaine",
-    "vu": "2026-12-30",
-    "etat": "consigne",
-    "detail": "Travail de la semaine : chercher des réponses pour les questions aide-medicale-etat (4), cannabis (4), priorite-hlm (5) et pour anasse-kazib (9 sur 10), selma-labib (7 sur 10), francois-asselineau (6 sur 10). Voir PROTOCOLE_AUTONOME.md, §2.",
-    "articles": [],
-    "note": "Dix recherches et 250 pages déjà citées relues par mots-clés : aucune phrase nette et récente. Pistes notées dans DONNEES_A_VERIFIER.md.",
-    "traite_le": "2026-12-30"
-  },
-  "mesure-david-lisnard-2026-12-28-2": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-30",
-    "etat": "consigne",
-    "articles": [
-      {
-        "titre": "Septennat, ordonnances, voile… David Lisnard étoffe son programme pour 2027",
-        "url": "https://www.lejdd.fr/politique/septennat-ordonnances-voile-david-lisnard-etoffe-son-programme-pour-2027-192402",
-        "date": "2026-12-28",
-        "media": "Le JDD"
-      },
-      {
-        "titre": "«Nos impôts n’ont pas vocation à financer la propagande» : Lisnard précise son projet pour l’audiovisuel public",
-        "url": "https://www.lejdd.fr/politique/nos-impots-nont-pas-vocation-a-financer-la-propagande-lisnard-precise-son-projet-pour-laudiovisuel-public-192381",
-        "date": "2026-12-28",
-        "media": "Le JDD"
-      },
-      {
-        "titre": "\"Ici, l'immigration est considérée comme une opportunité\" : cette politique migratoire canadienne qui inspire David Lisnard",
-        "url": "https://www.lexpress.fr/societe/ici-limmigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-RD5XFZHAOBFUJNWEJNME2AQ5DM/",
-        "date": "2026-12-30",
-        "media": "L’Express"
-      }
-    ],
-    "note": "Entretien d'origine (Le Grand Continent) lu et ajouté en source de lisnard-institutions. Deux articles du JDD (403) et la suite payante de L'Express non lus.",
-    "traite_le": "2026-12-30"
-  },
-  "candidature-inconnu-2026-12-28": {
-    "genre": "candidature",
-    "sujet": "inconnu",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Non, l’obtention des 500 parrainages par un candidat à la présidentielle ne lui permet pas de recevoir un million d’euros",
-        "url": "https://lessurligneurs.eu/non-lobtention-des-500-parrainages-par-un-candidat-a-la-presidentielle-ne-lui-permet-pas-de-recevoir-un-million-deuros/",
-        "date": "2026-12-28",
-        "media": "Les Surligneurs"
-      }
-    ],
-    "note": "Article lu : vérification sur le financement de campagne et les 500 parrainages. Aucune candidature annoncée.",
-    "traite_le": "2026-12-30"
-  },
-  "mesure-francois-hollande-2026-12-30": {
-    "genre": "mesure",
-    "sujet": "francois-hollande",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "Derniers vœux de Macron aux Français : comme pour Mitterrand et Hollande avant lui, une « bonne année » sans promesse",
-        "url": "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php",
-        "date": "2026-12-30",
-        "media": "Sud Ouest"
-      }
-    ],
-    "note": "Article lu : rappel des voeux présidentiels passés. Aucune mesure de François Hollande pour 2027.",
-    "traite_le": "2026-12-30"
-  },
-  "page-upr-fr-1015784196": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 3 passage(s) nouveau(x), 4 retiré(s). « Direct n°141 – François Asselineau répond à vos questions » « Dans ce numéro 141, François Asselineau a répondu aux questions suivantes : Introduction et actualité Dernier direct de 2026 (retour au merc » « Dans ce numéro 141, François Asselineau a répondu aux questions suivantes : Introduction et actualité Dernier direct de 2026 (retour au merc » https://upr.fr/",
-    "articles": [],
-    "note": "Page lue : seules les actualités changent (direct n°141). Aucune mesure nouvelle.",
-    "traite_le": "2026-12-30"
-  },
-  "page-attalpresident-fr-0cbb9fe70a": {
-    "genre": "programme",
-    "sujet": "attalpresident.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Loi de programmation santé sur cinq ans | Gabriel Attal 2027 » https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans",
-    "articles": [],
-    "note": "Page lue : seul le titre change. La mesure et la phrase citée sont toujours là.",
-    "traite_le": "2026-12-30"
-  },
-  "programme-joelcheve-fr-assets-docs-resume-projet-la-france-adulte-pdf": {
-    "genre": "programme",
-    "sujet": "joelcheve.fr",
-    "vu": "2026-12-30",
-    "etat": "applique",
-    "detail": "Page de programme apparue : https://joelcheve.fr/assets/docs/resume-projet-la-france-adulte.pdf",
-    "articles": [],
-    "note": "PDF lu en entier, 9 pages, daté du 21 décembre 2026 : ajouté à documents.json. Séparation de l'exécutif en deux consignée.",
-    "traite_le": "2026-12-30"
-  },
-  "mesure-david-lisnard-2026-12-30": {
-    "genre": "mesure",
-    "sujet": "david-lisnard",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "articles": [
-      {
-        "titre": "David Lisnard, candidat à la présidentielle 2027, propose de rétablir le septennat \"renouvelable une fois\"",
-        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois_VN-202612300213.html",
-        "date": "2026-12-30",
-        "media": "BFMTV"
-      }
-    ],
-    "note": "Texte de la page BFMTV lu : septennat renouvelable une fois, déjà sur la fiche lisnard-institutions avec quatre sources.",
-    "traite_le": "2026-12-31"
-  },
-  "mesure-jean-luc-melenchon-2026-12-30": {
-    "genre": "mesure",
-    "sujet": "jean-luc-melenchon",
-    "vu": "2026-12-30",
-    "etat": "consigne",
-    "articles": [
-      {
-        "titre": "Présidentielle 2027 : Mélenchon veut un congé maternité et paternité obligatoire pour les deux parents de 20 semaines",
-        "url": "https://www.20minutes.fr/politique/4272696-20261230-presidentielle-2027-melenchon-veut-conge-maternite-paternite-obligatoire-deux-parents-20-semaines",
-        "date": "2026-12-30",
-        "media": "20 Minutes"
-      }
-    ],
-    "note": "Article de 20 Minutes lu, mesure confirmée sur lavenirencommun.org. Aucun thème ne couvre la famille : consigné dans DONNEES_A_VERIFIER.",
-    "traite_le": "2026-12-31"
-  },
-  "mesure-marine-le-pen-2026-12-30": {
-    "genre": "mesure",
-    "sujet": "marine-le-pen",
-    "vu": "2026-12-30",
-    "etat": "consigne",
-    "articles": [
-      {
-        "titre": "«Un scandale absolu» : Marine Le Pen promet de supprimer la taxe émeutes",
-        "url": "https://www.lejdd.fr/economie/un-scandale-absolu-marine-le-pen-promet-de-supprimer-la-taxe-emeutes-192537",
-        "date": "2026-12-30",
-        "media": "Le JDD"
-      }
-    ],
-    "note": "JDD : accès refusé. CNEWS lu en entier à la place. Pas de place sans réécrire une fiche existante : consigné dans DONNEES_A_VERIFIER.",
-    "traite_le": "2026-12-31"
-  },
-  "page-docs-google-com-694f732cfb": {
-    "genre": "programme",
-    "sujet": "docs.google.com",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « This browser version is no longer supported. Please upgrade to a supported browser. » https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
-    "articles": [],
-    "note": "Le passage nouveau est un message technique de Google sur le navigateur. Le document s'ouvre toujours.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-8e678e1bf1": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-76658bd16b": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-6f421253c7": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 4 passage(s) nouveau(x), 6 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant pénitentiaire » « François Asselineau s'est entretenu sur UPRTV avec Sébastien Brochard, surveillant pénitentiaire depuis 2010, aujourd'hui affecté à la maiso » « Introduction et actualité Dernier direct de 2026 (retour au mercredi dès le 6 janvier 2027), annonce des vœux le 31 décembre à 20h, appel ur » https://upr.fr/",
-    "articles": [],
-    "note": "Page d'accueil relue : nouvelles vidéos et annonces d'agenda, aucune mesure de programme nouvelle.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-640652ba6a": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-346ffabe64": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-a310c36a02": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-3a0f7830da": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-daxelle-le-gal-sur-tocsin-11-08-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-ed368426d4": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-d7b32725df": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-2c487576da": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  },
-  "page-upr-fr-1fd94517fd": {
-    "genre": "programme",
-    "sujet": "upr.fr",
-    "vu": "2026-12-30",
-    "etat": "ecarte",
-    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026",
-    "articles": [],
-    "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
-    "traite_le": "2026-12-31"
-  }
+ "mesure-marine-le-pen-2026-12-08": {
+  "genre": "mesure",
+  "sujet": "marine-le-pen",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Budget 2027: après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités",
+    "url": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
+    "date": "2026-12-08",
+    "media": "LCP"
+   }
+  ],
+  "note": "Lu : débat budgétaire en cours, pas une mesure de programme",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-david-lisnard-2026-12-10": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
+    "date": "2026-12-10",
+    "media": "LCP"
+   }
+  ],
+  "note": "Santé, logement et institutions mis à jour après lecture",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-edouard-philippe-2026-12-11": {
+  "genre": "mesure",
+  "sujet": "edouard-philippe",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+    "date": "2026-12-11",
+    "media": "LCP"
+   }
+  ],
+  "note": "philippe-institutions remplacée : votations annuelles",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-raphael-glucksmann-2026-12-11": {
+  "genre": "mesure",
+  "sujet": "raphael-glucksmann",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?",
+    "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
+    "date": "2026-12-11",
+    "media": "LCP"
+   }
+  ],
+  "note": "Lu : proportionnelle déjà relevée, modalités attendues en janvier",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-marine-le-pen-2026-12-13": {
+  "genre": "mesure",
+  "sujet": "marine-le-pen",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+    "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+    "date": "2026-12-13",
+    "media": "LCP"
+   }
+  ],
+  "note": "Compte rendu de meeting ; le second article est déjà cité",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-david-lisnard-2026-12-13": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+    "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+    "date": "2026-12-13",
+    "media": "LCP"
+   },
+   {
+    "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+    "date": "2026-12-14",
+    "media": "LCP"
+   }
+  ],
+  "note": "Compte rendu de meeting ; le second article est déjà cité",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-jean-luc-melenchon-2026-12-13": {
+  "genre": "mesure",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+    "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+    "date": "2026-12-13",
+    "media": "LCP"
+   }
+  ],
+  "note": "Compte rendu de meeting ; le second article est déjà cité",
+  "traite_le": "2026-12-29"
+ },
+ "statut-jean-luc-melenchon-2026-12-13": {
+  "genre": "statut",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027 : les adhérents écologistes approuvent le ralliement à Jean-Luc Mélenchon",
+    "url": "https://www.lexpress.fr/politique/eelv/presidentielle-2027-les-adherents-ecologistes-approuvent-le-ralliement-a-jean-luc-melenchon-YMFPZVRVHJAN5MEBABSQUQA5OY/",
+    "date": "2026-12-13",
+    "media": "L’Express"
+   }
+  ],
+  "note": "Vote des Écologistes : Marine Tondelier est déjà marquée comme retirée depuis le 13 décembre",
+  "traite_le": "2026-12-29"
+ },
+ "statut-gabriel-attal-2026-12-14": {
+  "genre": "statut",
+  "sujet": "gabriel-attal",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+    "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+    "date": "2026-12-14",
+    "media": "LCP"
+   }
+  ],
+  "note": "Lu : il maintient sa candidature, statut inchangé",
+  "traite_le": "2026-12-29"
+ },
+ "programme-dominique-de-villepin-2026-12-17": {
+  "genre": "programme",
+  "sujet": "dominique-de-villepin",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "articles": [
+   {
+    "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+    "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+    "date": "2026-12-17",
+    "media": "LCP"
+   }
+  ],
+  "note": "villepin-education : avance de 400 euros par mois, article lu",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-david-lisnard-2026-12-21": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "articles": [
+   {
+    "titre": "Lisnard veut mettre la Sécu en concurrence : un système « anti-républicain » inapplicable en France, selon des experts",
+    "url": "https://www.nouvelobs.com/politique/20261221.OBS276918/lisnard-veut-mettre-la-secu-en-concurrence-un-systeme-anti-republicain-inapplicable-en-france-selon-des-experts.html",
+    "date": "2026-12-21",
+    "media": "Le Nouvel Obs"
+   }
+  ],
+  "note": "Santé, logement et institutions mis à jour après lecture",
+  "traite_le": "2026-12-29"
+ },
+ "statut-raphael-glucksmann-2026-12-22": {
+  "genre": "statut",
+  "sujet": "raphael-glucksmann",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+    "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+    "date": "2026-12-22",
+    "media": "LCP"
+   },
+   {
+    "titre": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+    "url": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
+    "date": "2026-12-22",
+    "media": "Libération"
+   },
+   {
+    "titre": "Amine Kessaci rallie Raphaël Glucksmann: «Une leçon de courage et de détermination», se réjouit Guillaume Garot, député PS",
+    "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261223-amine-kessaci-rallie-rapha%C3%ABl-glucksmann-une-le%C3%A7on-de-courage-et-de-d%C3%A9termination-se-r%C3%A9jouit-guillaume-garot-d%C3%A9put%C3%A9-ps",
+    "date": "2026-12-23",
+    "media": "RFI"
+   },
+   {
+    "titre": "Malaise LFI et surprise chez les Verts : les coulisses du ralliement d’Amine Kessaci à Raphaël Glucksmann",
+    "url": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222",
+    "date": "2026-12-23",
+    "media": "Le Figaro"
+   }
+  ],
+  "note": "Ralliement d’un soutien, aucun statut de candidat ne change",
+  "traite_le": "2026-12-29"
+ },
+ "statut-jean-luc-melenchon-2026-12-23": {
+  "genre": "statut",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Présidentielle en France: chez les Écologistes, le ralliement à Jean-Luc Mélenchon laisse des traces",
+    "url": "https://www.rfi.fr/fr/france/20261223-pr%C3%A9sidentielle-en-france-chez-les-%C3%A9cologistes-le-ralliement-%C3%A0-jean-luc-m%C3%A9lenchon-laisse-des-traces",
+    "date": "2026-12-23",
+    "media": "RFI"
+   }
+  ],
+  "note": "Vote des Écologistes : Marine Tondelier est déjà marquée comme retirée depuis le 13 décembre",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-david-lisnard-2026-12-24": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
+    "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+    "date": "2026-12-24",
+    "media": "20 Minutes"
+   },
+   {
+    "titre": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+    "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+    "date": "2026-12-24",
+    "media": "Le Monde"
+   }
+  ],
+  "note": "Santé, logement et institutions mis à jour après lecture",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-edouard-philippe-2026-12-26": {
+  "genre": "mesure",
+  "sujet": "edouard-philippe",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
+    "url": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
+    "date": "2026-12-26",
+    "media": "L’Express"
+   }
+  ],
+  "note": "Portrait, article payant",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-teddy-riner-2026-12-26": {
+  "genre": "mesure",
+  "sujet": "teddy-riner",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Présidentielle française : Teddy Riner veut relancer sa campagne à 6 000 kilomètres de Paris",
+    "url": "https://fr.euronews.com/2026/12/26/presidentielle-francaise-teddy-riner-veut-relancer-sa-campagne-a-6-000-kilometres-de-paris",
+    "date": "2026-12-26",
+    "media": "Euronews"
+   }
+  ],
+  "note": "Lu : aucune mesure chiffrée ni engagement précis à ce stade",
+  "traite_le": "2026-12-29"
+ },
+ "programme-jean-luc-melenchon-2026-12-27": {
+  "genre": "programme",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "« L’avenir en commun », le programme de Mélenchon a lancé des débats politiques en famille, et c’était le but",
+    "url": "https://www.huffingtonpost.fr/politique/video/l-avenir-en-commun-le-programme-de-melenchon-a-lance-des-debats-politiques-en-famille-et-c-etait-le-but_379337.html",
+    "date": "2026-12-27",
+    "media": "Le HuffPost"
+   }
+  ],
+  "note": "Vidéo sur la réception du livre, sans mesure nouvelle",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-raphael-glucksmann-2026-12-27": {
+  "genre": "mesure",
+  "sujet": "raphael-glucksmann",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Raphaël Glucksmann veut capitaliser sur la menace russe en Europe, après ce nouvel incident en Pologne",
+    "url": "https://www.huffingtonpost.fr/politique/article/raphael-glucksmann-veut-capitaliser-sur-la-menace-russe-en-europe-apres-ce-nouvel-incident-en-pologne_379073.html",
+    "date": "2026-12-27",
+    "media": "Le HuffPost"
+   }
+  ],
+  "note": "Article lu : réaction à un drone en Pologne et analyse de campagne. Aucune mesure nouvelle.",
+  "traite_le": "2026-12-30"
+ },
+ "mesure-david-lisnard-2026-12-28": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français…",
+    "url": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais",
+    "date": "2026-12-28",
+    "media": "20 Minutes"
+   },
+   {
+    "titre": "Présidentielle 2027 : David Lisnard propose le retour du septennat, renouvelable une fois",
+    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/",
+    "date": "2026-12-28",
+    "media": "Libération"
+   },
+   {
+    "titre": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+    "date": "2026-12-28",
+    "media": "BFMTV"
+   }
+  ],
+  "note": "Santé, logement et institutions mis à jour après lecture",
+  "traite_le": "2026-12-29"
+ },
+ "mesure-marine-le-pen-2026-12-28": {
+  "genre": "mesure",
+  "sujet": "marine-le-pen",
+  "vu": "2026-12-29",
+  "etat": "consigne",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+    "date": "2026-12-28",
+    "media": "Le Monde"
+   },
+   {
+    "titre": "Taxe «émeutes» : Marine Le Pen propose d’y mettre un terme en cas de victoire en 2027",
+    "url": "https://www.cnews.fr/france/2026-12-30/taxe-emeutes-marine-le-pen-propose-dy-mettre-un-terme-en-cas-de-victoire-en-2027",
+    "date": "2026-12-30",
+    "media": "CNEWS"
+   }
+  ],
+  "note": "Le Monde (capitalisation) illisible, abonnement ; mesure déjà dans le-pen-retraites. CNEWS (taxe émeutes, 30/12) lu en entier : déclaration distincte, source unique, aucune seconde source indépendante trouvée. Consigné dans DONNEES_A_VERIFIER.md.",
+  "traite_le": "2026-12-30"
+ },
+ "mesure-jean-luc-melenchon-2026-12-28": {
+  "genre": "mesure",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-29",
+  "etat": "consigne",
+  "articles": [
+   {
+    "titre": "Frappes américaines à Cuba: Jean-Luc Mélenchon propose de déployer \"la marine nationale française\"",
+    "url": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-jean-luc-melenchon-propose-de-deployer-la-marine-nationale-francaise_VN-202612280492.html",
+    "date": "2026-12-28",
+    "media": "BFMTV"
+   },
+   {
+    "titre": "Crise américano-cubaine : Mélenchon veut déployer la Marine nationale dans les Caraïbes",
+    "url": "https://www.lejdd.fr/International/crise-americano-cubaine-melenchon-veut-deployer-la-marine-nationale-dans-les-caraibes-192474",
+    "date": "2026-12-29",
+    "media": "Le JDD"
+   }
+  ],
+  "note": "BFMTV : vidéo sans texte. JDD : accès refusé. Réaction à la crise de Cuba, pas une mesure de programme établie.",
+  "traite_le": "2026-12-30"
+ },
+ "mesure-teddy-riner-2026-12-29": {
+  "genre": "mesure",
+  "sujet": "teddy-riner",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Présidentielle en France: en Martinique, Teddy Riner veut propulser sa campagne malgré un accueil mitigé",
+    "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
+    "date": "2026-12-29",
+    "media": "RFI"
+   }
+  ],
+  "note": "Lu : aucune mesure chiffrée ni engagement précis à ce stade",
+  "traite_le": "2026-12-29"
+ },
+ "programme-lafrancehumaniste-fr-programme-economie-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/economie.html",
+  "articles": [],
+  "note": "Pages lues : résumé des chapitres déjà cités dans les positions",
+  "traite_le": "2026-12-29"
+ },
+ "programme-lafrancehumaniste-fr-programme-institutions-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/institutions.html",
+  "articles": [],
+  "note": "Pages lues : résumé des chapitres déjà cités dans les positions",
+  "traite_le": "2026-12-29"
+ },
+ "programme-lafrancehumaniste-fr-programme-justice-sociale-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/justice-sociale.html",
+  "articles": [],
+  "note": "Pages lues : résumé des chapitres déjà cités dans les positions",
+  "traite_le": "2026-12-29"
+ },
+ "programme-lafrancehumaniste-fr-programme-mesures-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-29",
+  "etat": "applique",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/mesures.html",
+  "articles": [],
+  "note": "Ajouté aux documents",
+  "traite_le": "2026-12-29"
+ },
+ "programme-delphinebatho-fr-priorites-la-beaute-pour-vivre-mieux": {
+  "genre": "programme",
+  "sujet": "delphinebatho.fr",
+  "vu": "2026-12-29",
+  "etat": "consigne",
+  "detail": "Page de programme apparue : https://www.delphinebatho.fr/priorites/la-beaute-pour-vivre-mieux",
+  "articles": [],
+  "note": "Page lue sur la culture et la publicité : aucun thème du site ne correspond",
+  "traite_le": "2026-12-29"
+ },
+ "programme-ericzemmour-fr-priorites": {
+  "genre": "programme",
+  "sujet": "ericzemmour.fr",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "detail": "Page de programme apparue : https://www.ericzemmour.fr/priorites",
+  "articles": [],
+  "note": "Page lue : mêmes mesures que celles déjà relevées",
+  "traite_le": "2026-12-29"
+ },
+ "page-ericzemmour-fr-a9127e8c1f": {
+  "genre": "programme",
+  "sujet": "ericzemmour.fr",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 5 passage(s) nouveau(x), 5 retiré(s). « 29 décembre 2026 · 5 932 j’aime » « 29 décembre 2026 · 1 020 j’aime » « 24 décembre 2026 · 13 709 j’aime » https://www.ericzemmour.fr/",
+  "articles": [],
+  "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
+  "traite_le": "2026-12-29"
+ },
+ "page-upr-fr-6bf26e0a86": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-29",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « 48,5 % de l'objectif : 1,5 M€ » https://upr.fr/",
+  "articles": [],
+  "note": "Compteur (mentions j’aime ou cagnotte), désormais ignoré par la veille.",
+  "traite_le": "2026-12-29"
+ },
+ "comparaison-semaine-2026-12-30": {
+  "genre": "questionnaire",
+  "sujet": "semaine",
+  "vu": "2026-12-30",
+  "etat": "consigne",
+  "detail": "Travail de la semaine : chercher des réponses pour les questions aide-medicale-etat (4), cannabis (4), priorite-hlm (5) et pour anasse-kazib (9 sur 10), selma-labib (7 sur 10), francois-asselineau (6 sur 10). Voir PROTOCOLE_AUTONOME.md, §2.",
+  "articles": [],
+  "note": "Dix recherches et 250 pages déjà citées relues par mots-clés : aucune phrase nette et récente. Pistes notées dans DONNEES_A_VERIFIER.md.",
+  "traite_le": "2026-12-30"
+ },
+ "mesure-david-lisnard-2026-12-28-2": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-30",
+  "etat": "consigne",
+  "articles": [
+   {
+    "titre": "Septennat, ordonnances, voile… David Lisnard étoffe son programme pour 2027",
+    "url": "https://www.lejdd.fr/politique/septennat-ordonnances-voile-david-lisnard-etoffe-son-programme-pour-2027-192402",
+    "date": "2026-12-28",
+    "media": "Le JDD"
+   },
+   {
+    "titre": "«Nos impôts n’ont pas vocation à financer la propagande» : Lisnard précise son projet pour l’audiovisuel public",
+    "url": "https://www.lejdd.fr/politique/nos-impots-nont-pas-vocation-a-financer-la-propagande-lisnard-precise-son-projet-pour-laudiovisuel-public-192381",
+    "date": "2026-12-28",
+    "media": "Le JDD"
+   },
+   {
+    "titre": "\"Ici, l'immigration est considérée comme une opportunité\" : cette politique migratoire canadienne qui inspire David Lisnard",
+    "url": "https://www.lexpress.fr/societe/ici-limmigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-RD5XFZHAOBFUJNWEJNME2AQ5DM/",
+    "date": "2026-12-30",
+    "media": "L’Express"
+   }
+  ],
+  "note": "Entretien d'origine (Le Grand Continent) lu et ajouté en source de lisnard-institutions. Deux articles du JDD (403) et la suite payante de L'Express non lus.",
+  "traite_le": "2026-12-30"
+ },
+ "candidature-inconnu-2026-12-28": {
+  "genre": "candidature",
+  "sujet": "inconnu",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Non, l’obtention des 500 parrainages par un candidat à la présidentielle ne lui permet pas de recevoir un million d’euros",
+    "url": "https://lessurligneurs.eu/non-lobtention-des-500-parrainages-par-un-candidat-a-la-presidentielle-ne-lui-permet-pas-de-recevoir-un-million-deuros/",
+    "date": "2026-12-28",
+    "media": "Les Surligneurs"
+   }
+  ],
+  "note": "Article lu : vérification sur le financement de campagne et les 500 parrainages. Aucune candidature annoncée.",
+  "traite_le": "2026-12-30"
+ },
+ "mesure-francois-hollande-2026-12-30": {
+  "genre": "mesure",
+  "sujet": "francois-hollande",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "Derniers vœux de Macron aux Français : comme pour Mitterrand et Hollande avant lui, une « bonne année » sans promesse",
+    "url": "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php",
+    "date": "2026-12-30",
+    "media": "Sud Ouest"
+   }
+  ],
+  "note": "Article lu : rappel des voeux présidentiels passés. Aucune mesure de François Hollande pour 2027.",
+  "traite_le": "2026-12-30"
+ },
+ "page-upr-fr-1015784196": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 3 passage(s) nouveau(x), 4 retiré(s). « Direct n°141 – François Asselineau répond à vos questions » « Dans ce numéro 141, François Asselineau a répondu aux questions suivantes : Introduction et actualité Dernier direct de 2026 (retour au merc » « Dans ce numéro 141, François Asselineau a répondu aux questions suivantes : Introduction et actualité Dernier direct de 2026 (retour au merc » https://upr.fr/",
+  "articles": [],
+  "note": "Page lue : seules les actualités changent (direct n°141). Aucune mesure nouvelle.",
+  "traite_le": "2026-12-30"
+ },
+ "page-attalpresident-fr-0cbb9fe70a": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Loi de programmation santé sur cinq ans | Gabriel Attal 2027 » https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans",
+  "articles": [],
+  "note": "Page lue : seul le titre change. La mesure et la phrase citée sont toujours là.",
+  "traite_le": "2026-12-30"
+ },
+ "programme-joelcheve-fr-assets-docs-resume-projet-la-france-adulte-pdf": {
+  "genre": "programme",
+  "sujet": "joelcheve.fr",
+  "vu": "2026-12-30",
+  "etat": "applique",
+  "detail": "Page de programme apparue : https://joelcheve.fr/assets/docs/resume-projet-la-france-adulte.pdf",
+  "articles": [],
+  "note": "PDF lu en entier, 9 pages, daté du 21 décembre 2026 : ajouté à documents.json. Séparation de l'exécutif en deux consignée.",
+  "traite_le": "2026-12-30"
+ },
+ "mesure-david-lisnard-2026-12-30": {
+  "genre": "mesure",
+  "sujet": "david-lisnard",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "articles": [
+   {
+    "titre": "David Lisnard, candidat à la présidentielle 2027, propose de rétablir le septennat \"renouvelable une fois\"",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-candidat-a-la-presidentielle-2027-propose-de-retablir-le-septennat-renouvelable-une-fois_VN-202612300213.html",
+    "date": "2026-12-30",
+    "media": "BFMTV"
+   }
+  ],
+  "note": "Texte de la page BFMTV lu : septennat renouvelable une fois, déjà sur la fiche lisnard-institutions avec quatre sources.",
+  "traite_le": "2026-12-31"
+ },
+ "mesure-jean-luc-melenchon-2026-12-30": {
+  "genre": "mesure",
+  "sujet": "jean-luc-melenchon",
+  "vu": "2026-12-30",
+  "etat": "consigne",
+  "articles": [
+   {
+    "titre": "Présidentielle 2027 : Mélenchon veut un congé maternité et paternité obligatoire pour les deux parents de 20 semaines",
+    "url": "https://www.20minutes.fr/politique/4272696-20261230-presidentielle-2027-melenchon-veut-conge-maternite-paternite-obligatoire-deux-parents-20-semaines",
+    "date": "2026-12-30",
+    "media": "20 Minutes"
+   }
+  ],
+  "note": "Article de 20 Minutes lu, mesure confirmée sur lavenirencommun.org. Aucun thème ne couvre la famille : consigné dans DONNEES_A_VERIFIER.",
+  "traite_le": "2026-12-31"
+ },
+ "mesure-marine-le-pen-2026-12-30": {
+  "genre": "mesure",
+  "sujet": "marine-le-pen",
+  "vu": "2026-12-30",
+  "etat": "consigne",
+  "articles": [
+   {
+    "titre": "«Un scandale absolu» : Marine Le Pen promet de supprimer la taxe émeutes",
+    "url": "https://www.lejdd.fr/economie/un-scandale-absolu-marine-le-pen-promet-de-supprimer-la-taxe-emeutes-192537",
+    "date": "2026-12-30",
+    "media": "Le JDD"
+   }
+  ],
+  "note": "JDD : accès refusé. CNEWS lu en entier à la place. Pas de place sans réécrire une fiche existante : consigné dans DONNEES_A_VERIFIER.",
+  "traite_le": "2026-12-31"
+ },
+ "page-docs-google-com-694f732cfb": {
+  "genre": "programme",
+  "sujet": "docs.google.com",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « This browser version is no longer supported. Please upgrade to a supported browser. » https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+  "articles": [],
+  "note": "Le passage nouveau est un message technique de Google sur le navigateur. Le document s'ouvre toujours.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-8e678e1bf1": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-76658bd16b": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-6f421253c7": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 4 passage(s) nouveau(x), 6 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant pénitentiaire » « François Asselineau s'est entretenu sur UPRTV avec Sébastien Brochard, surveillant pénitentiaire depuis 2010, aujourd'hui affecté à la maiso » « Introduction et actualité Dernier direct de 2026 (retour au mercredi dès le 6 janvier 2027), annonce des vœux le 31 décembre à 20h, appel ur » https://upr.fr/",
+  "articles": [],
+  "note": "Page d'accueil relue : nouvelles vidéos et annonces d'agenda, aucune mesure de programme nouvelle.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-640652ba6a": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-346ffabe64": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-a310c36a02": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-3a0f7830da": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-daxelle-le-gal-sur-tocsin-11-08-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-ed368426d4": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-d7b32725df": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-2c487576da": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ },
+ "page-upr-fr-1fd94517fd": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2026-12-30",
+  "etat": "ecarte",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prisons : François Asselineau à l'écoute d'un surveillant… » https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026",
+  "articles": [],
+  "note": "Seul le bandeau des dernières actualités a changé (nouvelle vidéo sur les prisons). La source citée n'est pas en cause.",
+  "traite_le": "2026-12-31"
+ }
 }
