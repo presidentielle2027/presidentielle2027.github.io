@@ -840,5 +840,675 @@
   "etat": "a-traiter",
   "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « Présidentielle 2027 : parrainez François Asselineau en li… » « Entretien avec Sébastien Brochard, surveillant pénitentia… » https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026",
   "articles": []
+ },
+ "statut-francois-hollande-2026-12-31": {
+  "genre": "statut",
+  "sujet": "francois-hollande",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "articles": [
+   {
+    "titre": "«La place qui sera la mienne» : François Hollande a-t-il encore annoncé sa candidature à la présidentielle sans le dire ?",
+    "url": "https://www.cnews.fr/france/2026-12-31/la-place-qui-sera-la-mienne-francois-hollande-t-il-encore-annonce-sa-candidature",
+    "date": "2026-12-31",
+    "media": "CNEWS"
+   }
+  ]
+ },
+ "page-lafrancehumaniste-fr-39c286ed5e": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 9 passage(s) nouveau(x), 0 retiré(s). « Travail, salaires et retraites » « Écologie, énergie et agriculture » « Territoires, transports et Outre-mer » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-0de86a5604": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 4 passage(s) nouveau(x), 0 retiré(s). « Comment Dominique de Villepin veut-il améliorer l’accès aux soins ? » « Par un maillage renforcé de structures de soins, comme les maisons de santé pluriprofessionnelles, un recours accru à la téléconsultation et » « Dominique de Villepin veut-il plafonner le reste à charge en santé ? » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-e7d26fa62f": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 8 passage(s) nouveau(x), 0 retiré(s). « Économie et finances publiques » « Écologie, énergie et agriculture » « Quelles sont les trois dettes de la France selon Dominique de Villepin ? » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-6a793aac72": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 7 passage(s) nouveau(x), 0 retiré(s). « Travail, salaires et retraites » « Que propose Dominique de Villepin pour les salariés dans l’entreprise ? » « Leur réserver 30 % des sièges dans les conseils d’administration des entreprises de plus de 1 000 salariés (proposition 155), proposer l’adh » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-7f82395ea8": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 10 passage(s) nouveau(x), 0 retiré(s). « Territoires, transports et Outre-mer » « Institutions et démocratie » « Qu’est-ce que le référendum citoyen proposé par Dominique de Villepin ? » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-e5b0071744": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 5 passage(s) nouveau(x), 0 retiré(s). « Justice, sécurité et défense » « Comment Dominique de Villepin veut-il lutter contre le narcotrafic ? » « Avec des dispositifs policiers et judiciaires spéciaux dans les territoires touchés, dont environ 75 brigades spécialisées de terrain (propo » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-4e6e7a2d45": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 9 passage(s) nouveau(x), 0 retiré(s). « Institutions et démocratie » « Justice, sécurité et défense » « Immigration et intégration » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-6947ffc523": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 5 passage(s) nouveau(x), 0 retiré(s). « Justice, sécurité et défense » « Que propose Dominique de Villepin pour l’Europe ? » « Un Pacte de souveraineté européen et un conseil de sécurité européen, avec les États membres volontaires et en principe l’Allemagne, l’Espag » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+  "articles": []
+ },
+ "page-lafrancehumaniste-fr-3e72bb8da4": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 5 passage(s) nouveau(x), 0 retiré(s). « École, jeunesse et savoirs » « Que propose Dominique de Villepin pour l’école ? » « Sanctuariser le budget de l’éducation, pour augmenter la dépense par élève de l’ordre de 20 % à l’horizon de dix ans (proposition 188), reva » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+  "articles": []
+ },
+ "page-villepin-reussir-a-nouveau-1a9bb75af1": {
+  "genre": "programme",
+  "sujet": "villepin-reussir-a-nouveau",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 21 passage(s) nouveau(x), 9 retiré(s). « Une page par sujet, quel que soit le chapitre : l’essentiel en quelques lignes, les mesures clés et le texte des propositions. » « Économie et finances publiques 29 propositions » « Solidarités, familles et âges de la vie 26 propositions » https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+  "articles": []
+ },
+ "page-villepin-vingt-propositions-a3e897cf95": {
+  "genre": "programme",
+  "sujet": "villepin-vingt-propositions",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 6 passage(s) nouveau(x), 0 retiré(s). « Que ferait Dominique de Villepin le premier jour de son mandat ? » « Le jour de la passation de pouvoirs, il nommerait un gouvernement provisoire resserré de 12 ministères, publierait le calendrier de négociat » « Que ferait Dominique de Villepin dans les 100 premiers jours ? » https://lafrancehumaniste.fr/programme/mesures.html",
+  "articles": []
+ },
+ "plan-lafrancehumaniste-fr-423ea59640": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "15 page(s) de programme ajoutée(s) : https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-culture.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-economie.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-education.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-europe.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-immigration.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-institutions.html https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-logement.html et 7 autre(s)",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-france2027-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/france2027.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-chroniques-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/chroniques.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-parrainage-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/parrainage.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-rejoignez-nous-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/rejoignez-nous.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-don-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/don.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-index-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/index.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-etat-des-lieux-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/etat-des-lieux.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-1-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-1.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-2-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-2.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-3-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-3.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-4-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-4.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-5-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-5.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-6-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-6.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-7-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-7.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-8-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-8.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-9-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-9.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-10-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-10.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-11-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-11.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-12-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-12.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-13-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-13.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-14-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-14.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-15-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-15.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-16-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-16.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-17-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-17.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-18-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-18.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-19-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-19.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-20-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-20.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-21-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-21.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-22-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-22.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-23-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-23.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-24-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-24.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-chapitre-25-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/chapitre-25.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-economie-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-economie.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-travail-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-travail.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-logement-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-logement.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-sante-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-sante.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-solidarites-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-solidarites.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-education-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-education.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-ecologie-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-ecologie.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-territoires-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-territoires.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-institutions-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-institutions.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-securite-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-securite.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-immigration-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-immigration.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-europe-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-europe.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-numerique-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-numerique.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-culture-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-culture.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-reussir-a-nouveau-theme-republique-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/reussir-a-nouveau/theme-republique.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-economie-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/economie.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-justice-sociale-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/justice-sociale.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-institutions-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/institutions.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-programme-mesures-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/programme/mesures.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-le-moment-francais-sorbonne-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/le-moment-francais-sorbonne.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-refonder-lecole-pour-refaire-societe-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/refonder-lecole-pour-refaire-societe.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-big-bang-la-regle-republicaine-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/big-bang-la-regle-republicaine.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-pourquoi-je-suis-ecogaulliste-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/pourquoi-je-suis-ecogaulliste.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-souverainete-agricole-et-alimentaire-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/souverainete-agricole-et-alimentaire.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-humanisme-intelligence-artificielle-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/humanisme-intelligence-artificielle.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-ia-pouvoir-de-dire-non-monopole-americain-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/ia-pouvoir-de-dire-non-monopole-americain.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-la-republique-culturelle-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/la-republique-culturelle.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-chemin-gaulliste-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/chemin-gaulliste.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-articles-moment-europeen-europe-souveraine-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/articles/moment-europeen-europe-souveraine.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-dominique-de-villepin-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/dominique-de-villepin.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-statuts-pdf": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/statuts.pdf",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-reglement-interieur-pdf": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/reglement-interieur.pdf",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-notice-information-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/notice-information.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-politique-confidentialite-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/politique-confidentialite.html",
+  "articles": []
+ },
+ "programme-lafrancehumaniste-fr-programme-mentions-legales-html": {
+  "genre": "programme",
+  "sujet": "lafrancehumaniste.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "Page de programme apparue : https://lafrancehumaniste.fr/programme/mentions-legales.html",
+  "articles": []
+ },
+ "plan-unenouvelleenergie-fr-95fa4c0f7d": {
+  "genre": "programme",
+  "sujet": "unenouvelleenergie.fr",
+  "vu": "2026-12-31",
+  "etat": "a-traiter",
+  "detail": "1 page(s) de programme ajoutée(s) : https://www.unenouvelleenergie.fr/event/reunion-publique-de-presentation-du-projet-de-david-lisnard-revin-2027-01-23",
+  "articles": []
  }
 }
