@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-31",
+    "resume": "3 positions mises à jour (Mélenchon : pouvoir d’achat ; Philippe : fiscalité ; Glucksmann : immigration) · 5 sources ajoutées",
+    "fichiers": [
+      "propositions.json"
+    ],
+    "commit": "f1994ceef7"
+  },
+  {
     "date": "2026-12-30",
     "resume": "2 positions mises à jour (Philippe : immigration ; Zemmour : retraites) · 1 position revérifiée (Retailleau : retraites) · 4 sources ajoutées (Lisnard, Philippe, Retailleau, Zemmour)",
     "fichiers": [
