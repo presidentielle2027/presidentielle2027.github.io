@@ -11,6 +11,28 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Veille du 31 décembre 2026
+- **Jean-Luc Mélenchon, congé d'accueil de l'enfant** : 20 semaines, obligatoire et
+  identique pour les deux parents, à la place des congés maternité et paternité.
+  Lu dans 20 Minutes (30 décembre) et sur la page « parents » de
+  `lavenirencommun.org`. Aucun thème du site ne couvre la famille : rien n'a été
+  ajouté. Un humain peut décider d'un thème ou d'un rattachement.
+- **Marine Le Pen, taxe « émeutes »** : CNEWS (30 décembre), lu en entier, cite son
+  message sur X : elle « reviendrait » sur cette taxe si elle est élue. Le JDD
+  (accès refusé) et Frontières (non lu) titrent sur la même promesse. Ses fiches
+  « fiscalité » et « pouvoir d'achat » portent d'autres mesures, et chaque candidat
+  n'a qu'une fiche par thème : les réécrire pour l'y ajouter demande un humain.
+- **Nathalie Arthaud, retraites** : la brochure d'été 2026 de Lutte ouvrière a pu être
+  lue. Elle demande une hausse massive des pensions, sans donner d'âge de départ ni
+  de durée de cotisation. L'article de CNEWS du 2 octobre porte bien 60 ans et 40
+  annuités, mais rien de plus récent ne le confirme. La date de vérification n'a pas
+  été changée.
+- **Raphaël Glucksmann, convention citoyenne sur l'immigration** : toujours sur sa
+  fiche, à côté de la régularisation. Aucune source postérieure au 9 octobre ne la
+  répète ; aucune ne dit qu'il y renonce.
+- **David Lisnard, septennat** : la page de la vidéo de BFMTV du 30 décembre a pu être
+  ouverte. Son texte confirme la mesure déjà sur sa fiche.
+
 ### Relecture du 30 décembre 2026 (matin) : positions de plus de 45 jours
 - **Bruno Retailleau, retraites** : le doute du 17 novembre est levé. LCP (20 décembre)
   écrit que 65 ans est l'âge du taux plein et qu'un départ reste possible dès 63 ans.

@@ -853,14 +853,26 @@
     "id": "glucksmann-immigration",
     "candidat_id": "raphael-glucksmann",
     "theme_id": "immigration",
-    "resume": "Instauration d'une convention citoyenne sur l'immigration, composée de citoyens tirés au sort et « représentatifs », dont les propositions seraient ensuite votées au Parlement.",
-    "detail": "Le candidat propose d'instaurer une convention citoyenne sur le thème de l'immigration, avec des citoyens tirés au sort et « représentatifs », « confrontés aux données démographiques, économiques ou sécuritaires ». Les tenants de positions opposées y seraient tenus d'écouter les arguments contraires. « Les propositions de cette convention citoyenne seront soumises au débat et au vote du Parlement. » Il présente la méthode comme déjà employée par Emmanuel Macron sur le climat et la fin de vie.",
+    "resume": "Régulariser environ 300 000 travailleurs sans-papiers et réunir une convention citoyenne sur l'immigration.",
+    "detail": "Le candidat soutient un texte du Parti socialiste : une personne sans-papiers qui a travaillé au moins six mois sur les deux dernières années recevrait une carte de séjour. La convention réunirait des citoyens tirés au sort, et ses propositions seraient votées au Parlement.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-31",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.sudradio.fr/societe/regularisation-de-travailleurs-sans-papiers-le-ps-et-glucksmann-mettent-un-coup-de-barre-a-gauche",
+        "titre": "L'encadrement des loyers prolongé et voté à l'Assemblée",
+        "type": "article-de-presse",
+        "date": "2026-11-19"
+      },
+      {
+        "url": "https://lcp.fr/actualites/il-faut-sortir-de-l-hypocrisie-les-deputes-ps-defendent-un-texte-pour-regulariser-300000",
+        "titre": "\"Il faut sortir de l'hypocrisie\": les députés PS défendent un texte pour régulariser 300.000 travailleurs sans-papiers",
+        "type": "article-de-presse",
+        "date": "2026-11-09"
+      },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
         "titre": "Fiscalité, école, immigration : ce que propose Raphaël Glucksmann",
@@ -906,14 +918,20 @@
     "id": "melenchon-pouvoir-d-achat",
     "candidat_id": "jean-luc-melenchon",
     "theme_id": "pouvoir-d-achat",
-    "resume": "Augmentation des salaires et du SMIC, présentée comme nécessaire pour éviter une récession.",
-    "detail": "Devant les chefs d'entreprise réunis par le Medef, le candidat a exhorté à « augmenter les salaires » : « Je vous mets en alerte : le budget Lecornu, plus l'inflation alimentaire, si vous n'augmentez pas les salaires, la France va tomber en récession ». Il a répété plus tard dans les échanges : « Il faut augmenter les salaires, il faut augmenter le Smic ». Le montant de SMIC visé n'a pas été précisé à cette occasion.",
+    "resume": "Porter le SMIC à 1 700 euros net par mois et augmenter les fonctionnaires de 10 %.",
+    "detail": "La hausse du SMIC aurait lieu dès son élection, avec une conférence exceptionnelle sur les salaires. Les allocations familiales et l'aide au logement (APL) augmenteraient aussi de 10 %.",
     "citation": "Il faut augmenter les salaires, il faut augmenter le Smic",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-31",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+        "titre": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+        "type": "article-de-presse",
+        "date": "2026-10-30"
+      },
       {
         "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
         "titre": "Présidentielle 2027 : ce qu'il faut retenir du débat entre les candidats devant le Medef",
@@ -1275,14 +1293,26 @@
     "id": "philippe-fiscalite",
     "candidat_id": "edouard-philippe",
     "theme_id": "fiscalite",
-    "resume": "Refus d'« effacer » la dette et remise en ordre des comptes publics, au motif qu'un défaut mettrait la France en « interdit bancaire ».",
-    "detail": "Lors du débat organisé par le Medef, le candidat a réagi à la proposition de Jean-Luc Mélenchon sur la dette française : « Ce que vous êtes en train de dire, Monsieur Mélenchon, au fond, revient à ça : vous expliquez qu'on va brûler la dette et vous allez faire en sorte que la France finisse interdit bancaire. Je ne veux pas de ça. »",
-    "citation": "La France, elle a une parole, elle la tient et elle remet en ordre ses comptes",
-    "nature": "declaration_publique",
+    "resume": "Ne créer aucun nouvel impôt pendant cinq ans et ramener le déficit sous 2,5 % de la richesse nationale.",
+    "detail": "Le candidat vise près de 150 milliards d'euros d'économies et une « règle d'or » budgétaire adoptée par référendum. Il veut baisser de 50 milliards d'euros les impôts de production des entreprises, en supprimant autant d'aides publiques. Il refuse aussi d'effacer la dette.",
+    "citation": "Ne créer aucun nouvel impôt pendant cinq ans.",
+    "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-31",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "titre": "Finances publiques — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-31"
+      },
+      {
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "titre": "Entreprises et industrie — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-31"
+      },
       {
         "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
         "titre": "Présidentielle 2027 : ce qu'il faut retenir du débat entre les candidats devant le Medef",

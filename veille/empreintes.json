@@ -371,10 +371,10 @@
   "vu": "2026-12-29"
  },
  "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit": {
-  "hachage": "694f732cfb",
-  "vu": "2026-12-30",
-  "blocs": "139744e35c",
-  "anciens": "3865832ab0"
+  "hachage": "61f425a3af",
+  "vu": "2026-12-31",
+  "blocs": "3865832ab0",
+  "anciens": "139744e35c"
  },
  "https://generationecologie.fr/a-propos/generation-ecologie/notre-projet": {
   "hachage": "decouvert",
@@ -873,10 +873,10 @@
   "vu": "2026-12-06"
  },
  "https://www.anousmaintenant.fr/": {
-  "hachage": "e44a7d6fcc",
-  "vu": "2026-12-30",
-  "blocs": "f915500bb88df9c0aa6e1b7b95d9b31a6b36794432c4f700d42352e1c8c163a8bbb9bdb25326eaba201ec71539c34491458a005dff4c4cb28fc4a12180bcfec1abfc175f57e416776e798f19bd746f1cc906ebbfb80f12cb195589de7cb0f47ba43d8f51fbe245a6c7875c40a35d4e03d5b1199caa95f0667a882e3c01a1dac609ec6eb53dc1d223d7939b79d6b22fec79a99a4d8b6d7324eab47254c92f2767464cc7b741",
-  "anciens": "89cd82e77d"
+  "hachage": "77b087046f",
+  "vu": "2026-12-31",
+  "blocs": "f915500bb88df9c0aa6e1b7b95d9b31a6b36794432c4f700d42352e1c8c163a8bbb9bdb25326eaba201ec71539c34491458a005dff4c4cb28fc4a12180bcfec1abfc175f57e416776e798f19bd746f1cc906ebbfb80f12cb195589de7cb0f47ba43d8f51fbe245a6c7875c40a35d4e03d5b1199caa95f0667a882e3c01a1dac609ec6eb53dc1d223d7939b79d6b22fec79a99a4d8b6d7324eab47254c92f2767464cc7b74189cd82e77d",
+  "anciens": ""
  },
  "https://www.avecretailleau.fr/projet": {
   "hachage": "decouvert",
