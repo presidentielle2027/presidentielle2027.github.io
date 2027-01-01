@@ -36,7 +36,12 @@ const STYLES: Record<Niveau, { glyphe: string; libelle: string; classes: string 
   },
 };
 
-export function niveauDeLaSource(proposition: Proposition): Niveau {
+/** Ce que le badge lit : le comparateur n'envoie que cela au navigateur. */
+export type PositionEtiquetee = Pick<Proposition, 'nature' | 'programme_anterieur'> & {
+  sources: Pick<Proposition['sources'][number], 'type'>[];
+};
+
+export function niveauDeLaSource(proposition: PositionEtiquetee): Niveau {
   if (proposition.nature !== 'programme_officiel') return 'declaration';
   // Il suffit qu'une seule des sources soit le document lui-même.
   return proposition.sources.some(
@@ -46,7 +51,7 @@ export function niveauDeLaSource(proposition: Proposition): Niveau {
     : 'programme-rapporte';
 }
 
-export default function BadgeNature({ proposition }: { proposition: Proposition }) {
+export default function BadgeNature({ proposition }: { proposition: PositionEtiquetee }) {
   const { glyphe, libelle, classes } = STYLES[niveauDeLaSource(proposition)];
   return (
     <span className="inline-flex flex-wrap items-center gap-1.5">

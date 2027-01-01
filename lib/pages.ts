@@ -197,8 +197,8 @@ function construire(): FichePage[] {
     simple(
       '/comparateur/',
       'Comparateur',
-      'Comparateur de programmes des candidats',
-      'Comparez de 2 à 4 candidats à l’élection présidentielle de 2027, thème par thème, avec leurs chiffres alignés et la source de chaque position.',
+      'Comparer les programmes des candidats',
+      'Comparez les programmes de 2 à 4 candidats à l’élection présidentielle de 2027, côte à côte et thème par thème, avec la source de chaque position.',
       {
         etiquette: 'Le comparateur',
         titre: 'Comparez les candidats côte à côte',

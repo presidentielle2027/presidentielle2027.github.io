@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
-import { derniereMiseAJour } from '@/lib/data';
+import { derniereMiseAJour, statistiques } from '@/lib/data';
 import DonneesStructurees from '@/components/DonneesStructurees';
 import { metadonnees } from '@/lib/metadonnees';
 
@@ -19,6 +19,46 @@ export default function PageAPropos() {
           Un site pour comparer ce que proposent les candidats, sources à l’appui.
         </p>
       </header>
+
+      <section aria-labelledby="quoi" className="max-w-2xl space-y-3">
+        <h2 id="quoi" className="text-lg font-semibold">
+          Ce que vous trouverez ici
+        </h2>
+        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+          {statistiques.enLice} candidatures et {statistiques.themes} thèmes. Chaque position tient
+          en une phrase simple. Le détail et les sources s’ouvrent avec « En savoir plus ».
+        </p>
+        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+          <li>
+            <Link href="/themes/" className="lien">Les thèmes</Link> : ce qui oppose les candidats,
+            sujet par sujet.
+          </li>
+          <li>
+            <Link href="/comparateur/" className="lien">La comparaison</Link> : de deux à quatre
+            candidats, côte à côte.
+          </li>
+          <li>
+            <Link href="/test/" className="lien">Le questionnaire</Link> : votre avis sur des
+            mesures concrètes, puis les candidats dont vous êtes proche.
+          </li>
+          <li>
+            <Link href="/journal/" className="lien">Le journal</Link> : chaque mise à jour, avec sa
+            date.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="neutralite" className="max-w-2xl space-y-3">
+        <h2 id="neutralite" className="text-lg font-semibold">
+          Les mêmes règles pour tous
+        </h2>
+        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+          <li>Les candidats sont présentés par ordre alphabétique.</li>
+          <li>Le site ne donne ni note, ni pronostic, ni consigne de vote.</li>
+          <li>Quand rien n’a été trouvé, la page le dit. Cela ne veut pas dire que le candidat n’a pas d’avis.</li>
+          <li>Quand un candidat change de position, l’ancienne et la nouvelle restent affichées.</li>
+        </ul>
+      </section>
 
       <section aria-labelledby="qui" className="max-w-2xl space-y-3">
         <h2 id="qui" className="text-lg font-semibold">

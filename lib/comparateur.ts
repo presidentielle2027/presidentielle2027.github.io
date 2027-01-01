@@ -48,18 +48,54 @@ export interface IndicateurCompare {
   divergent: boolean;
 }
 
-export interface LigneComparaison {
-  theme: Theme;
+/** Ce que la comparaison lit d'un thème et d'une position. */
+export type ThemeCompare = Pick<Theme, 'id' | 'libelle'>;
+export type PositionMinimale = Pick<
+  Proposition,
+  'id' | 'candidat_id' | 'theme_id' | 'resume' | 'indicateurs'
+>;
+
+/**
+ * Position réduite à ce que la page affiche. Envoyer les citations et les
+ * sources de toutes les mesures pesait 700 Ko, pour un tableau qui renvoie de
+ * toute façon à la fiche du candidat pour les vérifier.
+ */
+export type PositionComparee = PositionMinimale & {
+  nature: Proposition['nature'];
+  programme_anterieur: Proposition['programme_anterieur'];
+  sources: { type: Proposition['sources'][number]['type'] }[];
+  mesures: string[];
+};
+
+export function allegerPosition(p: Proposition): PositionComparee {
+  return {
+    id: p.id,
+    candidat_id: p.candidat_id,
+    theme_id: p.theme_id,
+    resume: p.resume,
+    indicateurs: p.indicateurs,
+    nature: p.nature,
+    programme_anterieur: p.programme_anterieur,
+    sources: p.sources.map(({ type }) => ({ type })),
+    mesures: p.mesures.filter((m) => !m.ancienne).map((m) => m.resume),
+  };
+}
+
+export interface LigneComparaison<P extends PositionMinimale = Proposition> {
+  theme: ThemeCompare;
   /** Même ordre que `candidats` ; tableau vide = position non communiquée. */
-  cellules: Proposition[][];
+  cellules: P[][];
   statut: StatutLigne;
   indicateurs: IndicateurCompare[];
 }
 
 /** Générique sur le type de candidat : le composant client ne manipule qu'un résumé sérialisable. */
-export interface Comparaison<C extends { id: string } = Candidat> {
+export interface Comparaison<
+  C extends { id: string } = Candidat,
+  P extends PositionMinimale = Proposition,
+> {
   candidats: C[];
-  lignes: LigneComparaison[];
+  lignes: LigneComparaison<P>[];
   /** Lignes portant au moins un chiffre commun à aligner. */
   nombreComparables: number;
   /** Lignes où les deux candidats parlent, sans rien de commun à aligner. */
@@ -123,7 +159,7 @@ export function paramDepuisSelection(ids: string[]): string {
   return ids.join(',');
 }
 
-function comparerIndicateurs(cellules: Proposition[][]): IndicateurCompare[] {
+function comparerIndicateurs(cellules: PositionMinimale[][]): IndicateurCompare[] {
   const ordre: string[] = [];
   const parLibelle = new Map<string, (string | null)[]>();
 
@@ -155,7 +191,10 @@ function comparerIndicateurs(cellules: Proposition[][]): IndicateurCompare[] {
     .filter((i) => i.valeurs.filter((v) => v !== null).length >= 2);
 }
 
-function statutDeLigne(cellules: Proposition[][], indicateurs: IndicateurCompare[]): StatutLigne {
+function statutDeLigne(
+  cellules: PositionMinimale[][],
+  indicateurs: IndicateurCompare[],
+): StatutLigne {
   const renseignees = cellules.filter((c) => c.length > 0).length;
   if (renseignees === 0) return 'vide';
   if (renseignees < cellules.length) return 'incomplete';
@@ -169,12 +208,15 @@ function statutDeLigne(cellules: Proposition[][], indicateurs: IndicateurCompare
   return indicateurs.length > 0 ? 'comparable' : 'juxtaposee';
 }
 
-export function construireComparaison<C extends { id: string }>(
+export function construireComparaison<
+  C extends { id: string },
+  P extends PositionMinimale = Proposition,
+>(
   candidatsSelectionnes: C[],
-  themes: Theme[],
-  propositions: Proposition[],
-): Comparaison<C> {
-  const lignes: LigneComparaison[] = themes.map((theme) => {
+  themes: ThemeCompare[],
+  propositions: P[],
+): Comparaison<C, P> {
+  const lignes: LigneComparaison<P>[] = themes.map((theme) => {
     const cellules = candidatsSelectionnes.map((candidat) =>
       propositions.filter((p) => p.candidat_id === candidat.id && p.theme_id === theme.id),
     );

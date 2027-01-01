@@ -68,6 +68,11 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
         <h1 className="titre-page">{theme.libelle}</h1>
         <p className="introduction">{theme.description}</p>
         <DerniereMiseAJour date={derniereMiseAJour} />
+        <p className="pt-2">
+          <Link href={`/comparateur/?t=${theme.id}`} className="lien inline-block py-1.5 text-sm">
+            Comparer 2 à 4 candidats sur ce thème
+          </Link>
+        </p>
 
         {/*
           Un thème peu couvert ne dit rien des programmes : il dit que les

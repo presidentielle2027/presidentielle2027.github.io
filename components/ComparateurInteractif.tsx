@@ -10,10 +10,11 @@ import {
   paramDepuisSelection,
   selectionDepuisParam,
   validerSelection,
+  type PositionComparee,
   type StatutLigne,
+  type ThemeCompare,
 } from '@/lib/comparateur';
 import { nomComplet, pluriel } from '@/lib/format';
-import type { Proposition, Theme } from '@/lib/schemas';
 import type { CandidatResume } from '@/lib/vues';
 
 /**
@@ -48,34 +49,73 @@ const REPERES: Record<StatutLigne, { glyphe: string; libelle: string; classes: s
   },
 };
 
+/** Mesures repliées sous la position, puis la fiche où chaque source est ouverte. */
+function AutresMesures({ proposition, nom }: { proposition: PositionComparee; nom: string }) {
+  const nombre = proposition.mesures.length;
+  return (
+    <details className="group">
+      <summary className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 text-sm text-encre-600 hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100">
+        <span aria-hidden="true" className="transition-transform group-open:rotate-90">
+          ›
+        </span>
+        <span className="underline decoration-encre-300 underline-offset-2 dark:decoration-encre-600">
+          En savoir plus
+        </span>
+        <span className="sr-only"> sur la position de {nom}</span>
+      </summary>
+      <div className="space-y-2 pb-1 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+        {nombre > 0 && (
+          <ul className="space-y-2">
+            {proposition.mesures.map((mesure) => (
+              <li key={mesure} className="border-l-2 border-encre-200 pl-3 dark:border-nuit-bord">
+                {mesure}
+              </li>
+            ))}
+          </ul>
+        )}
+        <Link href={`/candidats/${proposition.candidat_id}/`} className="lien inline-block py-1.5">
+          Détail et sources
+          <span className="sr-only"> : fiche de {nom}</span>
+        </Link>
+      </div>
+    </details>
+  );
+}
+
 export default function ComparateurInteractif({
   candidats,
   themes,
   propositions,
 }: {
   candidats: CandidatResume[];
-  themes: Theme[];
-  propositions: Proposition[];
+  themes: ThemeCompare[];
+  propositions: PositionComparee[];
 }) {
   const idsConnus = useMemo(() => new Set(candidats.map((c) => c.id)), [candidats]);
   const [selection, setSelection] = useState<string[]>([]);
   const [masquerVides, setMasquerVides] = useState(true);
+  /** Thème isolé par `?t=`, ou chaîne vide pour tous les thèmes. */
+  const [themeChoisi, setThemeChoisi] = useState('');
   const [pret, setPret] = useState(false);
 
   // Sélection initiale lue dans l'URL : le lien est partageable sans serveur.
   useEffect(() => {
-    const param = new URLSearchParams(window.location.search).get('c');
-    setSelection(selectionDepuisParam(param, idsConnus));
+    const params = new URLSearchParams(window.location.search);
+    const t = params.get('t') ?? '';
+    setSelection(selectionDepuisParam(params.get('c'), idsConnus));
+    setThemeChoisi(themes.some((theme) => theme.id === t) ? t : '');
     setPret(true);
-  }, [idsConnus]);
+  }, [idsConnus, themes]);
 
   useEffect(() => {
     if (!pret) return;
     const url = new URL(window.location.href);
     if (selection.length > 0) url.searchParams.set('c', paramDepuisSelection(selection));
     else url.searchParams.delete('c');
+    if (themeChoisi !== '') url.searchParams.set('t', themeChoisi);
+    else url.searchParams.delete('t');
     window.history.replaceState(null, '', url);
-  }, [selection, pret]);
+  }, [selection, themeChoisi, pret]);
 
   const erreurs = validerSelection(selection, idsConnus);
   const selectionnes = selection
@@ -83,12 +123,17 @@ export default function ComparateurInteractif({
     .filter((c): c is CandidatResume => c !== undefined);
 
   const comparaison = useMemo(
-    () => construireComparaison(selectionnes, themes, propositions),
+    () =>
+      construireComparaison(
+        selectionnes,
+        themes.filter((t) => themeChoisi === '' || t.id === themeChoisi),
+        propositions,
+      ),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [selection.join(','), themes, propositions],
+    [selection.join(','), themeChoisi, themes, propositions],
   );
 
-  const lignes = comparaison.lignes.filter((l) => !masquerVides || l.statut !== 'vide');
+  const lignes = comparaison.lignes.filter((l) => themeChoisi !== '' || !masquerVides || l.statut !== 'vide');
   const disponibles = candidats.filter((c) => !selection.includes(c.id));
   const complet = selection.length >= MAX_CANDIDATS;
 
@@ -137,6 +182,22 @@ export default function ComparateurInteractif({
                   {c.nombrePropositions === 0
                     ? ' - aucune position relevée'
                     : ` - ${c.nombrePropositions} position${c.nombrePropositions > 1 ? 's' : ''}`}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label className="flex min-w-0 basis-full items-center gap-2 text-sm sm:basis-auto">
+            <span className="sr-only">Limiter la comparaison à un thème</span>
+            <select
+              value={themeChoisi}
+              onChange={(e) => setThemeChoisi(e.target.value)}
+              className="min-h-11 w-full min-w-0 rounded-md border border-encre-300 bg-white px-2.5 py-2 text-base sm:w-auto sm:text-sm dark:border-encre-700 dark:bg-nuit-clair"
+            >
+              <option value="">Tous les thèmes</option>
+              {themes.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.libelle}
                 </option>
               ))}
             </select>
@@ -226,6 +287,7 @@ export default function ComparateurInteractif({
                               <div key={proposition.id} className="mt-1 space-y-1">
                                 <BadgeNature proposition={proposition} />
                                 <p className="text-sm leading-relaxed">{proposition.resume}</p>
+                                <AutresMesures proposition={proposition} nom={nomComplet(candidat)} />
                               </div>
                             ))
                           )}
@@ -334,6 +396,10 @@ export default function ComparateurInteractif({
                                   <div key={proposition.id} className="space-y-1.5">
                                     <BadgeNature proposition={proposition} />
                                     <p className="leading-relaxed">{proposition.resume}</p>
+                                    <AutresMesures
+                                      proposition={proposition}
+                                      nom={nomComplet(selectionnes[i])}
+                                    />
                                   </div>
                                 ))}
                               </div>

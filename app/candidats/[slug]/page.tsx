@@ -116,6 +116,11 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
           {candidat.statut_sources.length > 0 && <Sources sources={candidat.statut_sources} />}
         </div>
         <DerniereMiseAJour date={releve} />
+        {positions > 0 && (
+          <Link href={`/comparateur/?c=${candidat.id}`} className="lien inline-block py-1.5 text-sm">
+            Comparer avec d’autres candidats
+          </Link>
+        )}
 
         {candidat.photo !== null && <CreditPhoto photo={candidat.photo} />}
 
