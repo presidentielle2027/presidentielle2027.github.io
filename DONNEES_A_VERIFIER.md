@@ -1330,3 +1330,27 @@ sur la santé, Riner sur la sécurité, Barbet sur l’Europe). Chaque source a 
     Markovic, Mathieu, Mikolajczak, Mlekuz, Petit, Rohou.
   - Logement : Asselineau, Barbet, Batho, Billetdoux, Chevé, Durif, Egger, Labib,
     Lalanne, Lassalle, Markovic, Mathieu, Mlekuz, Petit, Philippot, Platret, Riner.
+
+## 11. Immigration, éducation, écologie : 1er janvier 2027
+
+108 mesures ajoutées et huit positions nouvelles : Mélenchon et Roussel sur
+l'immigration, Labib et Riner sur l'éducation, Riner, Zemmour et Platret sur
+l'écologie, Riner sur le pouvoir d'achat.
+
+- **David Lisnard**, aides non contributives : cinq ans de résidence sur son site,
+  dix ans selon LCP (14 décembre). Les deux sont affichés. À trancher quand son
+  programme complet paraîtra.
+- **Éric Zemmour**, étrangers au chômage : « un an » le 18 septembre (Paris Match
+  Belgique), « plus de six mois » le 10 novembre (CNews). Les deux sont affichés.
+- **Jean-Luc Mélenchon**, climat : le résumé parlait encore de 2030. Corrigé en 2033,
+  selon l'édition du 6 novembre (LCP et Public Sénat).
+- **Marine Le Pen**, apprentis et étudiants qui travaillent : les chiffres précis
+  (20 %, 200 euros) viennent du livret de 2022. Non repris.
+- **Delphine Batho**, écoles : elle critique l'absence d'isolation et de rénovation,
+  sans chiffrer de mesure. Non repris comme une promesse.
+- **Candidats sans position trouvée** dans les sources ouvertes :
+  - Immigration : Barbet, Batho, Billetdoux, Chevé, Durif, Lalanne, Lassalle,
+    Markovic, Mathieu, Mikolajczak, Mlekuz, Petit, Riner, Rohou.
+  - Éducation : Barbet, Batho, Billetdoux, Chevé, Durif, Lassalle, Markovic,
+    Mathieu, Mlekuz, Petit, Rohou.
+  - Écologie : Barbet, Chevé, Durif, Labib, Lalanne, Lassalle, Mathieu, Mlekuz.

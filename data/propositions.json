@@ -143,7 +143,7 @@
     "citation": "Je veux changer la Constitution pour redonner la parole au peuple",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -157,6 +157,59 @@
         "titre": "Référendum sur l'immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ?",
         "type": "article-de-presse",
         "date": "2026-02-13"
+      },
+      {
+        "url": "https://www.avecretailleau.fr/projet/theme/immigration",
+        "titre": "Immigration - Le programme",
+        "type": "programme-officiel",
+        "date": "2026-11-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les aides non liées à des cotisations demanderaient cinq ans de séjour et de travail.",
+        "citation": "années de séjour et de travail pour bénéficier des prestations non contributives",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+            "titre": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+            "type": "article-de-presse",
+            "date": "2026-10-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les demandes d’asile seraient examinées hors de France.",
+        "citation": "l’examen de l’asile en dehors des frontières",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+            "titre": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+            "type": "article-de-presse",
+            "date": "2026-10-12"
+          }
+        ]
+      },
+      {
+        "resume": "Il y aurait moins d’étudiants étrangers et moins de regroupements familiaux.",
+        "citation": "Réduire l'immigration étudiante",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/immigration",
+            "titre": "Immigration - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-12"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+            "titre": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
+            "type": "article-de-presse",
+            "date": "2026-10-12"
+          }
+        ]
       }
     ]
   },
@@ -1438,7 +1491,7 @@
     "citation": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-30",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -1453,6 +1506,34 @@
         "type": "site-de-campagne",
         "date": "2026-07-19"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Un étranger condamné pourrait de nouveau être expulsé en plus de sa peine.",
+        "citation": "Le retour de la double peine pour les étrangers délinquants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "titre": "Immigration - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "L’acquisition de la nationalité française ne serait plus jamais automatique.",
+        "citation": "ne soit plus jamais automatique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "titre": "Immigration - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      }
     ]
   },
   {
@@ -1464,7 +1545,7 @@
     "citation": "Notre ligne est claire, ce que nous voulons, c'est accueillir moins pour accueillir mieux",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-12",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -1478,6 +1559,34 @@
         "titre": "En vue de la présidentielle 2027, le bloc central montre ses divisions sur le thème de l’immigration",
         "type": "article-de-presse",
         "date": "2026-05-26"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le Parlement voterait tous les deux ans un nombre maximal d’arrivées pour le travail, selon les besoins des entreprises.",
+        "citation": "que le Parlement vote des quotas",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.21news.be/immigration-gabriel-attal-veut-des-quotas-par-metier-et-par-origine-geographique/",
+            "titre": "Immigration : Gabriel Attal veut des quotas par métier et par origine géographique",
+            "type": "article-de-presse",
+            "date": "2026-08-11"
+          }
+        ]
+      },
+      {
+        "resume": "Un étranger devrait vivre plus longtemps en France avant de faire venir son conjoint.",
+        "citation": "augmenter la durée de résidence requise en France",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lagazettefrance.fr/article/attal-veut-une-immigration-plus-faible-et-axee-sur-le-travail",
+            "titre": "Attal veut une immigration plus faible et axée sur le travail",
+            "type": "article-de-presse",
+            "date": "2026-05-26"
+          }
+        ]
       }
     ]
   },
@@ -1517,7 +1626,8 @@
         "type": "article-de-presse",
         "date": "2026-10-09"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "tondelier-pouvoir-d-achat",
@@ -1977,14 +2087,15 @@
         "type": "article-de-presse",
         "date": "2026-08-23"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "melenchon-ecologie",
     "candidat_id": "jean-luc-melenchon",
     "theme_id": "ecologie",
-    "resume": "Planification écologique avec une « règle verte » constitutionnelle, objectif de - 65 % d'émissions en 2030, sortie du nucléaire et 100 % de renouvelables, organisés autour d'« éco-régions » chargées de l'eau et des sols.",
-    "detail": "Le candidat exhorte à « la planification » écologique et met en avant son concept d'« éco-régions », de nouveaux territoires qui devront « organiser et prévoir tout ce qui concerne l'eau, l'air, la fertilité de la terre, la santé publique ». Son groupe parlementaire a présenté fin juin 2026 une actualisation de son plan canicule, et de nouvelles mesures ont été ajoutées au programme sur la lutte contre les incendies : instauration d'une surveillance satellitaire, d'une filière française de bombardiers d'eau, ou encore d'une conscription citoyenne en appui à la sécurité civile. Le programme L'Avenir en commun, dont l'écologie occupe un quart, repose sur la planification écologique : inscription dans la Constitution d'une « règle verte » consistant à ne pas « prélever davantage à la nature que ce qu'elle est en état de reconstituer », relèvement de l'objectif climatique français à une baisse de 65 % des émissions de gaz à effet de serre en 2030 par rapport à 1990, contre 55 % aujourd'hui, sortie du nucléaire, passage à 100 % d'énergies renouvelables et agriculture « relocalisée », « diversifiée » et « écologique ». Les éco-régions seraient découpées à partir des bassins versants des fleuves et rivières, et se verraient confier d'abord la gestion de l'eau ; elles passeraient d'une ligne du programme de 2022 à un livret entier et à un « plan gouvernemental ». S'y ajoutent une « garde régionale de la sécurité civile » constituée par conscription et mobilisable en cas de crise, et l'abrogation de la loi Duplomb de 2025 sur les pesticides. Dans la nouvelle édition du programme présentée le 6 novembre 2026 sous le nom de « Nouvelle France », l'écologie devient le premier axe du programme et les deux horizons sont repoussés : la baisse de 65 % des émissions de gaz à effet de serre par rapport à 1990 est désormais visée pour 2033 (contre 2030 dans l'édition précédente), et le passage à 100 % d'énergies renouvelables pour 2060 au plus tard (contre 2050 en 2022). Une « règle bleue », bâtie sur le même principe que la « règle verte » et destinée à répondre aux risques de sécheresse et d'inondation, complète ce volet constitutionnel.",
+    "resume": "Planification écologique avec une « règle verte » constitutionnelle, objectif de - 65 % d'émissions en 2033, sortie du nucléaire et 100 % de renouvelables, organisés autour d'« éco-régions » chargées de l'eau et des sols.",
+    "detail": "Le candidat exhorte à « la planification » écologique et met en avant son concept d'« éco-régions », de nouveaux territoires qui devront « organiser et prévoir tout ce qui concerne l'eau, l'air, la fertilité de la terre, la santé publique ». Son groupe parlementaire a présenté fin juin 2026 une actualisation de son plan canicule, et de nouvelles mesures ont été ajoutées au programme sur la lutte contre les incendies : instauration d'une surveillance satellitaire, d'une filière française de bombardiers d'eau, ou encore d'une conscription citoyenne en appui à la sécurité civile. Le programme L'Avenir en commun, dont l'écologie occupe un quart, repose sur la planification écologique : inscription dans la Constitution d'une « règle verte » consistant à ne pas « prélever davantage à la nature que ce qu'elle est en état de reconstituer », sortie du nucléaire, passage à 100 % d'énergies renouvelables et agriculture « relocalisée », « diversifiée » et « écologique ». Les éco-régions seraient découpées à partir des bassins versants des fleuves et rivières, et se verraient confier d'abord la gestion de l'eau ; elles passeraient d'une ligne du programme de 2022 à un livret entier et à un « plan gouvernemental ». S'y ajoutent une « garde régionale de la sécurité civile » constituée par conscription et mobilisable en cas de crise, et l'abrogation de la loi Duplomb de 2025 sur les pesticides. Dans la nouvelle édition du programme présentée le 6 novembre 2026 sous le nom de « Nouvelle France », l'écologie devient le premier axe du programme et les deux horizons sont repoussés : la baisse de 65 % des émissions de gaz à effet de serre par rapport à 1990 est désormais visée pour 2033 (contre 2030 dans l'édition précédente), et le passage à 100 % d'énergies renouvelables pour 2060 au plus tard (contre 2050 en 2022). Une « règle bleue », bâtie sur le même principe que la « règle verte » et destinée à répondre aux risques de sécheresse et d'inondation, complète ce volet constitutionnel.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -2007,7 +2118,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-11-07",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2034,6 +2145,34 @@
         "type": "article-de-presse",
         "date": "2026-11-06"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Les vols de nuit seraient interdits dans tous les aéroports.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "type": "article-de-presse",
+            "date": "2026-11-06"
+          }
+        ]
+      },
+      {
+        "resume": "La France fabriquerait des avions bombardiers d’eau et des drones contre les incendies.",
+        "citation": "développement d'une filière française de bombardiers d'eau",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "type": "article-de-presse",
+            "date": "2026-11-06"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2045,7 +2184,7 @@
     "citation": "200 milliards d'euros d'argent public",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2065,6 +2204,47 @@
         "titre": "Primaire à gauche : comparez les propositions des cinq candidats",
         "type": "article-de-presse",
         "date": "2026-10-09"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La production d’énergie renouvelable ferait plus que doubler d’ici 2035.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.blick.ch/fr/monde/france/raphael-glucksmann-200-milliards-pour-lecologie/ss80z96",
+            "titre": "Glucksmann veut investir 200 milliards dans la transition écologique",
+            "type": "article-de-presse",
+            "date": "2026-11-09"
+          }
+        ]
+      },
+      {
+        "resume": "Une loi fixerait les dépenses écologiques sur plusieurs années. La Constitution parlerait de « République écologique ».",
+        "citation": "République écologique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.batiweb.com/actualites/energie/glucksmann-plan-ecologique-200-milliards-49588",
+            "titre": "PAC, EnR... La « révolution écologique » selon Raphaël Glucksmann",
+            "type": "article-de-presse",
+            "date": "2026-11-09"
+          }
+        ]
+      },
+      {
+        "resume": "Les moins de 25 ans auraient un abonnement aux transports à un euro par jour.",
+        "citation": "Pass Mobilité Durable à 1 euro par jour pour les moins de 25 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+            "titre": "Présidentielle 2027 : Raphaël Glucksmann met 200 milliards sur la table et invite le Sénat à voter en faveur d'une future « République écologique »",
+            "type": "article-de-presse",
+            "date": "2026-11-09"
+          }
+        ]
       }
     ]
   },
@@ -2105,6 +2285,60 @@
         "type": "article-de-presse",
         "date": "2026-09-04"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Un référendum porterait sur la suppression du principe de précaution, inscrit dans la Constitution.",
+        "citation": "Supprimer le principe de précaution par référendum",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+            "titre": "Projet de Bruno Retailleau, agriculture",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "L’Office français de la biodiversité serait supprimé.",
+        "citation": "Supprimer l'OFB",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+            "titre": "Projet de Bruno Retailleau, agriculture",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "La France n’ajouterait plus de règles agricoles à celles de l’Europe.",
+        "citation": "l'interdiction de sur-transposer les directives européennes",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+            "titre": "Projet de Bruno Retailleau, agriculture",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "Le stockage de l’eau par les agriculteurs serait reconnu d’intérêt général.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+            "titre": "Projet de Bruno Retailleau, agriculture",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2137,6 +2371,47 @@
         "type": "site-de-campagne",
         "date": "2026-09-17"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Le train transporterait 20 % des marchandises, contre moins de 10 % aujourd’hui.",
+        "citation": "porter sa part à 20 % à la fin du quinquennat",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/energie",
+            "titre": "Énergie - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "L’aide à l’achat d’une voiture électrique serait la même pour une occasion que pour une neuve.",
+        "citation": "la même aide pour une voiture électrique d’occasion que pour une neuve",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/energie",
+            "titre": "Énergie - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "10 % des eaux usées seraient réutilisées, contre moins de 1 % aujourd’hui.",
+        "citation": "réutiliser 10 % des eaux usées traitées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+            "titre": "Adaptation climatique - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2155,7 +2430,7 @@
         "valeur_comparable": 5
       }
     ],
-    "derniere_verification": "2026-10-12",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2169,6 +2444,60 @@
         "titre": "« On ne découvre rien » : les candidats à la présidentielle ont-ils adapté leur programme après les canicules d'un été « apocalyptique » ?",
         "type": "article-de-presse",
         "date": "2026-09-04"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Quatorze réacteurs nucléaires seraient construits, avec davantage d’énergies renouvelables.",
+        "citation": "Construction de 14 nouveaux réacteurs nucléaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+            "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+            "type": "site-de-campagne",
+            "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "L’objectif est une voiture électrique française à 10 000 euros.",
+        "citation": "voiture électrique française à 10 000 €",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+            "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+            "type": "site-de-campagne",
+            "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Les produits agricoles ne pourraient pas être vendus moins cher que leur coût de production.",
+        "citation": "vendre en dessous de leurs coûts de p",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "Les règles pour stocker l’eau seraient simplifiées pour les agriculteurs.",
+        "citation": "en simplifiant les normes relatives au stockage de l’eau",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
       }
     ]
   },
@@ -2361,7 +2690,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": {
       "scrutin": "élections législatives",
       "annee": 2024
@@ -2372,6 +2701,34 @@
         "titre": "Présidentielle 2027 : que proposent les candidats pour l’école ?",
         "type": "article-de-presse",
         "date": "2026-08-31"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les étudiants qui travaillent toucheraient une prime, et les apprentis seraient mieux payés.",
+        "citation": "une hausse de la rémunération des apprentis",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les étudiants étrangers paieraient des frais plus élevés, sauf accord entre pays.",
+        "citation": "Hausse des frais de scolarité des étudiants étrangers",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
+            "type": "programme-officiel",
+            "date": "2025-10-23"
+          }
+        ]
       }
     ]
   },
@@ -2391,7 +2748,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2411,6 +2768,60 @@
         "titre": "Les professeurs courtisés par les candidats : quelles revalorisations proposent-ils, avec quels financements ?",
         "type": "article-de-presse",
         "date": "2026-08-31"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le téléphone serait interdit de l’école au lycée. Il serait confisqué et rendu aux parents.",
+        "citation": "interdire strictement le téléphone portable",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/ecole",
+            "titre": "École - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "Tous les élèves auraient droit à un soutien scolaire.",
+        "citation": "un soutien scolaire universel ouvert à tous les élèves",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/ecole",
+            "titre": "École - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les professeurs seraient de nouveau formés dans des écoles normales.",
+        "citation": "Recréer des écoles normales",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/ecole",
+            "titre": "École - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les résultats de l’évaluation de chaque école seraient publiés.",
+        "citation": "pour repérer et accompagner les écoles en difficulté",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+            "titre": "Capitalisation, suppression de 250.000 postes de fonctionnaires, autonomie des écoles, fin des 35 heures, aides pour les familles : Edouard Philippe présente so",
+            "type": "article-de-presse",
+            "date": "2026-11-18"
+          }
+        ]
       }
     ]
   },
@@ -2442,7 +2853,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": {
       "scrutin": "élection présidentielle",
       "annee": 2022
@@ -2453,6 +2864,34 @@
         "titre": "Présidentielle 2027 : que proposent les candidats pour l’école ?",
         "type": "article-de-presse",
         "date": "2026-08-31"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le bac professionnel durerait quatre ans, contre trois aujourd’hui.",
+        "citation": "rétablir le baccalauréat professionnel en quatre ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les étudiants toucheraient une allocation de 1 337 euros par mois.",
+        "citation": "une allocation d’autonomie de 1 337 euros par mois",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
       }
     ]
   },
@@ -2472,7 +2911,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-10",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2498,6 +2937,53 @@
         "titre": "Glucksmann face à Royal, divisions sur LFI, lycées… Ce qu'il faut retenir du dernier débat de la primaire socialiste",
         "type": "article-de-presse",
         "date": "2026-10-05"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Parcoursup serait remplacé par un outil qu’il veut plus égalitaire.",
+        "citation": "beaucoup plus égalitaire et beaucoup moins angoissant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les écoles privées devraient accueillir des élèves de tous les milieux pour garder leurs aides.",
+        "citation": "leurs efforts en matière de mixité sociale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          },
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+            "titre": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+            "type": "article-de-presse",
+            "date": "2026-05-26"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque enfant partirait au moins une fois en séjour collectif.",
+        "citation": "garantissant à chaque enfant de partir en séjour collectif",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+            "titre": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+            "type": "article-de-presse",
+            "date": "2026-05-26"
+          }
+        ]
       }
     ]
   },
@@ -2529,7 +3015,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-12",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2555,6 +3041,60 @@
         "titre": "Les professeurs courtisés par les candidats : quelles revalorisations proposent-ils, avec quels financements ?",
         "type": "article-de-presse",
         "date": "2026-08-31"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "À la fac, les licences et les masters seraient évalués tous les trois ans, selon les abandons et l’accès à l’emploi.",
+        "citation": "évaluer tous les trois ans les licences et les masters",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-france-info-ecouter-la-jeunesse",
+            "titre": "Gabriel Attal sur France Info : « Il faut écouter la jeunesse et lui donner les moyens de réussir »",
+            "type": "site-de-campagne",
+            "date": "2026-10-15"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque lycéen professionnel signerait un contrat avec une entreprise dès la première.",
+        "citation": "Contrat dès la première entre chaque lycéen professionnel et une entreprise",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+            "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+            "type": "site-de-campagne",
+            "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Il ouvrirait une concertation sur les horaires : cours le matin, sport et culture à partir de 15 heures.",
+        "citation": "des cours fondamentaux le matin",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+            "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+            "type": "site-de-campagne",
+            "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Les sanctions seraient plus sévères dès le primaire, avec un barème national.",
+        "citation": "des sanctions plus sévères",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-cnews-et-europe-1-il-faut-proposer-aux-francais-un-projet-d-espoir",
+            "titre": "Gabriel Attal sur CNEWS et Europe 1 : « Il faut proposer aux Français un projet d'espoir »",
+            "type": "site-de-campagne",
+            "date": "2026-09-30"
+          }
+        ]
       }
     ]
   },
@@ -2595,7 +3135,8 @@
         "type": "article-de-presse",
         "date": "2026-08-31"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "retailleau-education",
@@ -2613,7 +3154,7 @@
         "valeur_comparable": 135
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2627,6 +3168,72 @@
         "titre": "Bruno Retailleau veut « refonder l’école » autour de quatre axes principaux",
         "type": "article-de-presse",
         "date": "2026-09-02"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Mille écoles publiques volontaires choisiraient leur organisation.",
+        "citation": "Créer mille écoles autonomes dans l'école publique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/education",
+            "titre": "Projet de Bruno Retailleau, éducation",
+            "type": "programme-officiel",
+            "date": "2026-10-15"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux",
+            "titre": "Présidentielle 2027 : Bruno Retailleau veut « refonder l’école » autour de quatre axes principaux",
+            "type": "article-de-presse",
+            "date": "2026-08-31"
+          }
+        ]
+      },
+      {
+        "resume": "Au primaire, la moitié du temps irait au français et aux mathématiques.",
+        "citation": "la moitié du temps du primaire consacrée au français et aux mathématiques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/faq",
+            "titre": "Projet de Bruno Retailleau, questions fréquentes",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "L’uniforme serait généralisé au collège.",
+        "citation": "l'uniforme généralisé au collège",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/faq",
+            "titre": "Projet de Bruno Retailleau, questions fréquentes",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Des internats accueilleraient les élèves qui perturbent les cours.",
+        "citation": "Créer des internats disciplinaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/education",
+            "titre": "Projet de Bruno Retailleau, éducation",
+            "type": "programme-officiel",
+            "date": "2026-10-15"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-refonder-lecole-autour-de-quatre-axes-principaux",
+            "titre": "Présidentielle 2027 : Bruno Retailleau veut « refonder l’école » autour de quatre axes principaux",
+            "type": "article-de-presse",
+            "date": "2026-08-31"
+          }
+        ]
       }
     ]
   },
@@ -2660,7 +3267,8 @@
         "type": "article-de-presse",
         "date": "2026-10-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "philippe-securite",
@@ -2966,7 +3574,8 @@
       }
     ],
     "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "programme_anterieur": null,
+    "mesures": []
   },
   {
     "id": "maurel-education",
@@ -2992,7 +3601,8 @@
       }
     ],
     "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "programme_anterieur": null,
+    "mesures": []
   },
   {
     "id": "faure-immigration",
@@ -3025,7 +3635,8 @@
       }
     ],
     "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "programme_anterieur": null,
+    "mesures": []
   },
   {
     "id": "guedj-immigration",
@@ -3051,7 +3662,8 @@
       }
     ],
     "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "programme_anterieur": null,
+    "mesures": []
   },
   {
     "id": "cazeneuve-fiscalite",
@@ -3101,7 +3713,7 @@
     "citation": "Pour réduire les factures et vaincre la spirale de l’explosion de la dette, il faut investir dans la sortie des énergies fossiles et la sobriété",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3109,6 +3721,34 @@
         "titre": "Sécurité climatique : transition énergétique et paix | Delphine Batho",
         "type": "programme-officiel",
         "date": "2026-10-08"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un plan d’urgence préparerait le pays aux effets du changement climatique.",
+        "citation": "un plan d’urgence immédiat pour la résilience de la France",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.generationecologie.fr/2026/07/09/rapport-du-haut-conseil-pour-le-climat-un-indispensable-electrochoc/",
+            "titre": "Rapport du Haut conseil pour le climat : un indispensable électrochoc",
+            "type": "article-de-presse",
+            "date": "2026-07-09"
+          }
+        ]
+      },
+      {
+        "resume": "La France saisirait la justice européenne contre l’accord commercial avec le Mercosur.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.generationecologie.fr/2026/01/09/accord-avec-le-mercosur-la-france-doit-saisir-la-cour-de-justice-de-lunion-europeenne/",
+            "titre": "Accord avec le Mercosur : la France doit saisir la Cour de justice de l’Union européenne",
+            "type": "article-de-presse",
+            "date": "2026-01-09"
+          }
+        ]
       }
     ]
   },
@@ -3425,7 +4065,7 @@
     "citation": "Recréer les Écoles normales",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3433,6 +4073,60 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Aucune école rurale ne fermerait pendant la révision de la carte scolaire.",
+        "citation": "un moratoire sur les fermetures d’écoles rurales",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/ecoliers",
+            "titre": "Ton avenir n’est pas écrit à ta naissance",
+            "type": "programme-officiel",
+            "date": "2026-09-04"
+          }
+        ]
+      },
+      {
+        "resume": "Les accompagnants d’élèves handicapés deviendraient fonctionnaires.",
+        "citation": "des AESH des fonctionnaires à part entière",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/handicap",
+            "titre": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+            "type": "programme-officiel",
+            "date": "2026-12-01"
+          }
+        ]
+      },
+      {
+        "resume": "Le bac technologique disparaîtrait. Tous les lycéens pourraient choisir ses matières.",
+        "citation": "Les voies technologiques du baccalauréat doivent être supprimées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/mesures",
+            "titre": "15 mesures pour changer la France",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les nouvelles places à l’université iraient d’abord aux métiers qui manquent de bras.",
+        "citation": "prioriser l’ouverture de places dans les formations",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/mesures",
+            "titre": "15 mesures pour changer la France",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -3721,7 +4415,7 @@
     "citation": "Conduire une diplomatie migratoire ambitieuse",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3729,6 +4423,21 @@
         "titre": "La République courageuse — Projet France 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un livre blanc préparerait cette politique, avec des experts, les partenaires sociaux et une convention citoyenne.",
+        "citation": "livre blanc de l'immigration",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+            "titre": "Présidentielle 2027: que retenir des 258 propositions du programme de Dominique de Villepin?",
+            "type": "article-de-presse",
+            "date": "2026-11-20"
+          }
+        ]
       }
     ]
   },
@@ -3828,7 +4537,7 @@
     "citation": "Il faudra poursuivre le programme des six EPR2",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3836,6 +4545,47 @@
         "titre": "Et si on se disait tout ? — Projet France 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un million de voitures électriques seraient louées à bas prix, et un million de pompes à chaleur installées.",
+        "citation": "1 million de voitures électriques en leasing social",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/economie.html",
+            "titre": "Programme économique de Dominique de Villepin : 20 propositions",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Le prix du carbone serait reversé à tous les habitants.",
+        "citation": "dividende climat",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+            "titre": "Big Bang : La règle républicaine",
+            "type": "site-de-campagne",
+            "date": "2026-08-28"
+          }
+        ]
+      },
+      {
+        "resume": "Les autoroutes redeviendraient publiques à la fin des contrats actuels.",
+        "citation": "Retour des autoroutes en régie publique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/economie.html",
+            "titre": "Programme économique de Dominique de Villepin : 20 propositions",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
       }
     ]
   },
@@ -3848,7 +4598,7 @@
     "citation": "sanctuariser le budget de l’éducation",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3862,6 +4612,60 @@
         "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
         "type": "article-de-presse",
         "date": "2026-12-17"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’après-midi serait réservé à la pratique : travaux, recherche, théâtre, sport.",
+        "citation": "consacrer les après-midis du primaire au lycée aux savoirs appliqués",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+            "titre": "Refonder l'école pour refaire société",
+            "type": "site-de-campagne",
+            "date": "2026-09-01"
+          }
+        ]
+      },
+      {
+        "resume": "L’argent public versé aux écoles privées dépendrait de leurs efforts de mixité.",
+        "citation": "Le privé, largement financé sur fonds publics, doit prendre toute sa part de la mixité sociale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+            "titre": "Refonder l'école pour refaire société",
+            "type": "site-de-campagne",
+            "date": "2026-09-01"
+          }
+        ]
+      },
+      {
+        "resume": "Un « semestre civique » serait proposé à partir de 15 ans.",
+        "citation": "un « semestre civique » à partir de 15 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+            "titre": "Refonder l'école pour refaire société",
+            "type": "site-de-campagne",
+            "date": "2026-09-01"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque établissement aurait un responsable de la protection des enfants.",
+        "citation": "désigner un coordinateur de bien-être et de protection",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html",
+            "titre": "Refonder l'école pour refaire société",
+            "type": "site-de-campagne",
+            "date": "2026-09-01"
+          }
+        ]
       }
     ]
   },
@@ -4480,7 +5284,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4494,6 +5298,21 @@
         "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
         "type": "article-de-presse",
         "date": "2026-12-08"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’État n’achèterait plus l’électricité éolienne et solaire à un tarif garanti.",
+        "citation": "Suppression des tarifs préférentiels de rachat d'électricité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
+            "type": "programme-officiel",
+            "date": "2025-10-23"
+          }
+        ]
       }
     ]
   },
@@ -4586,7 +5405,7 @@
     "citation": "l’instauration d’un certificat de fin de primaire",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4594,6 +5413,47 @@
         "titre": "École : le programme pour 2027 | Nouvelle Énergie",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les enseignants gagneraient 20 % de plus en cinq ans. En échange, ils seraient plus présents et régulièrement évalués.",
+        "citation": "Nous proposons une augmentation de 20 % des rémunérations en cinq ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+            "titre": "École : le projet de David Lisnard",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les chefs d’établissement recruteraient leur équipe et géreraient leur budget.",
+        "citation": "recruter leurs équipes pédagogiques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+            "titre": "École : le projet de David Lisnard",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque ancien canton garderait une école publique.",
+        "citation": "un réseau d'écoles publiques dans chaque ancien canton",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-donner-leur-autonomie-aux-etablissements-scolaires/",
+            "titre": "Quel candidat à la présidentielle 2027 veut donner leur autonomie aux établissements scolaires ?",
+            "type": "site-de-parti",
+            "date": "2026-10-03"
+          }
+        ]
       }
     ]
   },
@@ -4682,11 +5542,11 @@
     "candidat_id": "david-lisnard",
     "theme_id": "immigration",
     "resume": "Choisir l'immigration par quotas, supprimer l'aide médicale d'État et consulter les Français par référendum.",
-    "detail": "L'aide médicale d'État serait remplacée par une aide d'urgence. Les prestations non contributives demanderaient dix ans de résidence régulière. Les demandes d'asile seraient traitées dans les consulats et le droit du sol ne serait plus automatique.",
+    "detail": "L'aide médicale d'État serait remplacée par une aide d'urgence. Les aides non liées à des cotisations demanderaient plusieurs années de résidence régulière. Les demandes d'asile seraient traitées dans les consulats et le droit du sol ne serait plus automatique.",
     "citation": "Mettre fin à l’automaticité du droit du sol",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4700,6 +5560,66 @@
         "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
         "type": "article-de-presse",
         "date": "2026-12-14"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le nombre de titres de séjour serait limité à 100 000 par an.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+            "titre": "David Lisnard se pose en antidote aux extrêmes et défend son programme libéral",
+            "type": "article-de-presse",
+            "date": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "resume": "Une personne entrée sans autorisation ne pourrait jamais être régularisée.",
+        "citation": "supprimer toute possibilité d’être régularisé",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+            "titre": "Réussir une nouvelle ambition française (L'ambition française de David Lisnard)",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Pour ces aides, son site demande cinq ans de résidence. LCP rapporte dix ans, le 14 décembre 2026.",
+        "citation": "depuis au moins cinq ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/",
+            "titre": "Le programme de David Lisnard est-il chiffré ?",
+            "type": "site-de-parti",
+            "date": "2026-10-03"
+          },
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "resume": "Les pays qui refusent de reprendre leurs ressortissants auraient moins de visas et d’aides.",
+        "citation": "prendre des mesures de rétorsion à l’égard des pays non-coopératifs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+            "titre": "Immigration : le projet de David Lisnard",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -4942,7 +5862,7 @@
     "citation": "construction d’EPR de nouvelle génération",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4950,6 +5870,47 @@
         "titre": "Le renouveau civique : le programme | Nouvelle Énergie",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les zones à faibles émissions, interdites aux voitures les plus polluantes, seraient supprimées.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/",
+            "titre": "Quel candidat à la présidentielle 2027 veut supprimer les zones à faibles émissions (ZFE) ?",
+            "type": "site-de-parti",
+            "date": "2026-10-03"
+          }
+        ]
+      },
+      {
+        "resume": "Une taxe carbone serait possible, mais d’autres prélèvements baisseraient d’autant.",
+        "citation": "à taxation totale constante",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+            "titre": "Générer un renouveau civique (Le renouveau civique de David Lisnard)",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les agriculteurs pourraient stocker l’eau, avec des décisions prises localement.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+            "titre": "Agriculture : le projet de David Lisnard",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -5036,7 +5997,7 @@
     "citation": "Supprimer le droit du sol via un référendum",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5044,6 +6005,34 @@
         "titre": "Immigration et assimilation - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les sans-papiers ne pourraient plus être régularisés.",
+        "citation": "supprimer la régularisation pour les étrangers en situation irrégulière",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+            "titre": "Projet immigration",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "resume": "Vivre en France sans papiers redeviendrait un délit, puni de prison.",
+        "citation": "Rétablir le délit de séjour irrégulier",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/justice/",
+            "titre": "Projet justice",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
       }
     ]
   },
@@ -5204,7 +6193,7 @@
     "citation": "Augmenter de 30 % les heures consacrées au français et aux mathématiques",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5218,6 +6207,27 @@
         "titre": "20 mesures chocs pour rétablir l'ordre et défendre la justice sociale",
         "type": "site-de-campagne",
         "date": "2026-10-20"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/",
+        "titre": "Communiqué de presse : 20 mesures chocs pour rétablir l’ordre et défendre la justice sociale.",
+        "type": "site-de-parti",
+        "date": "2026-10-20"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les étudiants français seraient prioritaires pour les aides à l’université.",
+        "citation": "Priorité aux étudiants français pour les aides universitaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/",
+            "titre": "Communiqué de presse : 20 mesures chocs pour rétablir l’ordre et défendre la justice sociale.",
+            "type": "site-de-parti",
+            "date": "2026-10-20"
+          }
+        ]
       }
     ]
   },
@@ -5230,7 +6240,7 @@
     "citation": "Supprimer les aides de l'État à l'installation des éoliennes et des panneaux solaires",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5244,6 +6254,60 @@
         "titre": "Environnement et Énergie - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les importations agricoles qui ne respectent pas les normes françaises seraient bloquées.",
+        "citation": "bloquer les importations de produits qui ne respectent aucune de nos normes sanitaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "titre": "Projet agriculture",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "resume": "Des prix garantis seraient rétablis pour le lait, la viande et les céréales.",
+        "citation": "Ces prix garantis seront rétablis sur quelques grandes productions agricoles",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "titre": "Projet agriculture",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les cantines et services publics achèteraient français : 50 %, puis 80 % de leurs produits.",
+        "citation": "Réserver aux producteurs français 50% puis progressivement 80%",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "titre": "Projet agriculture",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les jeunes agriculteurs ne paieraient pas de droits de succession sur les 100 premiers hectares.",
+        "citation": "en supprimant tout droit de succession sur les 100 premiers hectares",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/agriculture/",
+            "titre": "Projet agriculture",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
       }
     ]
   },
@@ -5465,7 +6529,7 @@
     "citation": "avec la construction de 20 EPR2 et de 12 petits réacteurs",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5480,6 +6544,60 @@
         "type": "programme-officiel",
         "date": "2026-12-14"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "La France sortirait du pétrole, du gaz et du charbon en quinze ans.",
+        "citation": "la sortie des énergies fossiles dans les quinze prochaines années",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+            "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
+            "type": "discours",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Le plan coûterait 500 milliards d’euros sur cinq ans, avec l’aide de banques publiques.",
+        "citation": "500 milliards d'euros",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-08-26"
+          }
+        ]
+      },
+      {
+        "resume": "Deux millions de pompes à chaleur seraient installées chaque année.",
+        "citation": "installer 2 millions de pompes à chaleur par an",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-08-26"
+          }
+        ]
+      },
+      {
+        "resume": "Un million de voitures électriques seraient vendues moins de 10 000 euros.",
+        "citation": "un million de véhicules électriques à bas coût",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-08-26"
+          }
+        ]
+      }
     ]
   },
   {
@@ -5491,7 +6609,7 @@
     "citation": "Recrutement de 90 000 enseignantes et enseignants",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5505,6 +6623,60 @@
         "titre": "Fabien Roussel 2027 - les 20 mesures",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les filières du lycée général seraient rétablies, à la place des spécialités.",
+        "citation": "Rétablir les filières au lycée",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf",
+            "titre": "Plan « Jeunesse 2027-2032 »",
+            "type": "programme-officiel",
+            "date": "2026-10-06"
+          }
+        ]
+      },
+      {
+        "resume": "Les lycées recevraient 5 milliards d’euros pour les travaux les plus urgents.",
+        "citation": "5 milliards d’euros pour les lycées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf",
+            "titre": "Plan « Jeunesse 2027-2032 »",
+            "type": "programme-officiel",
+            "date": "2026-10-06"
+          }
+        ]
+      },
+      {
+        "resume": "Il y aurait un médecin scolaire pour 3 000 collégiens et lycéens.",
+        "citation": "Un médecin scolaire pour 3 000 élèves du secondaire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf",
+            "titre": "Plan « Jeunesse 2027-2032 »",
+            "type": "programme-officiel",
+            "date": "2026-10-06"
+          }
+        ]
+      },
+      {
+        "resume": "Les étudiants toucheraient un revenu. Le document ne donne pas de montant.",
+        "citation": "mettre en place un revenu étudiant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://assets.nationbuilder.com/pcf/pages/44586/attachments/original/1791210673/tract_moblycee_6oct.pdf",
+            "titre": "6 octobre aux côtés de la jeunesse, pour l'école publique (tract)",
+            "type": "programme-officiel",
+            "date": "2026-10-05"
+          }
+        ]
       }
     ]
   },
@@ -5610,7 +6782,7 @@
     "citation": "Supprimer l’AME qui soigne les clandestins avec votre argent",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5624,6 +6796,40 @@
         "titre": "Présidentielle 2027 : Eric Zemmour annonce officiellement sa candidature à l'élection",
         "type": "article-de-presse",
         "date": "2026-11-10"
+      },
+      {
+        "url": "https://www.politiquematin.fr/zemmour-presidentielle-2027-confirme-candidature-tf1-programme-101126-2055",
+        "titre": "Présidentielle 2027 : Zemmour confirme sa candidature sur TF1 et détaille ses premières mesures",
+        "type": "article-de-presse",
+        "date": "2026-11-10"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "En septembre 2026, il parlait d’un an de chômage avant le renvoi d’un étranger. En novembre, il parle de six mois.",
+        "citation": null,
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.parismatch.be/actualites/monde/2026/09/18/eric-zemmour-confirme-sa-candidature-a-lelection-presidentielle-francaise-5CKEL6PZ4BDONOUKVHMMCG65NU/",
+            "titre": "Eric Zemmour confirme sa candidature à l'élection présidentielle française",
+            "type": "article-de-presse",
+            "date": "2026-09-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les étrangers sans papiers et ceux qui vivent seulement d’aides sociales seraient renvoyés.",
+        "citation": "renvoyer, c'est une évidence, les clandestins",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.parismatch.be/actualites/monde/2026/09/18/eric-zemmour-confirme-sa-candidature-a-lelection-presidentielle-francaise-5CKEL6PZ4BDONOUKVHMMCG65NU/",
+            "titre": "Eric Zemmour confirme sa candidature à l'élection présidentielle française",
+            "type": "article-de-presse",
+            "date": "2026-09-18"
+          }
+        ]
       }
     ]
   },
@@ -5756,7 +6962,7 @@
     "citation": "fin du collège unique , examens exigeants à chaque cycle",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5770,6 +6976,27 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "type": "article-de-presse",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’école insisterait sur la grammaire, la dictée, le calcul mental et les langues anciennes.",
+        "citation": "grammaire, dictée, calcul mental",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+            "titre": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027",
+            "type": "article-de-presse",
+            "date": "2026-09-13"
+          }
+        ]
       }
     ]
   },
@@ -6483,7 +7710,7 @@
     "citation": "Investir massivement dans le nucléaire",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6491,6 +7718,47 @@
         "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
         "type": "programme-officiel",
         "date": "2026-09-24"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La vente de voitures à essence et diesel continuerait après 2035.",
+        "citation": "Préserver la voiture thermique au-delà de 2035",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Les agriculteurs seraient aidés à passer au bio.",
+        "citation": "accompagner la transition des exploitations agricoles vers la permaculture",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Un plan national protégerait les animaux et les plantes sauvages.",
+        "citation": "replanter les haies bocagères",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
       }
     ]
   },
@@ -6623,7 +7891,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6631,6 +7899,47 @@
         "titre": "Le Pen toujours pour le \"référendum d'initiative populaire\", mais à partir de 2 millions de signatures | La Gazette France",
         "type": "article-de-presse",
         "date": "2026-12-09"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Il faudrait cinq ans de travail à temps plein en France pour toucher les aides de solidarité.",
+        "citation": "Réserver le bénéfice des prestations de solidarités aux étrangers ayant au moins 5 ans ETP travaillés en France",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
+            "type": "programme-officiel",
+            "date": "2025-10-23"
+          }
+        ]
+      },
+      {
+        "resume": "Un étranger sans emploi pendant un an et sans ressources devrait repartir.",
+        "citation": "Renvoyer les étrangers qui n’ont pas eu d’emploi pendant 1 an",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
+            "type": "programme-officiel",
+            "date": "2025-10-23"
+          }
+        ]
+      },
+      {
+        "resume": "La France mettrait fin à l’accord de 1968, qui donne aux Algériens des règles de séjour particulières.",
+        "citation": "Fin de l'accord de 1968 avec l'Algérie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
+            "type": "programme-officiel",
+            "date": "2025-10-23"
+          }
+        ]
       }
     ]
   },
@@ -6682,7 +7991,7 @@
     "citation": "conditionnement du regroupement familial à cinq années de résidence",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6690,6 +7999,34 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Pour faire venir sa famille, il faudrait cinq ans de résidence et un revenu de deux Smic.",
+        "citation": "cinq années de résidence",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/mesures",
+            "titre": "15 mesures pour changer la France",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "À Mayotte, les moyens en mer contre les passeurs seraient renforcés.",
+        "citation": "À Mayotte, renforcer les moyens maritimes",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/outre-mer",
+            "titre": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+            "type": "programme-officiel",
+            "date": "2026-11-29"
+          }
+        ]
       }
     ]
   },
@@ -6926,7 +8263,7 @@
     "citation": "Nous multiplierons par dix la réutilisation des eaux usées traitées d’ici 2030",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6934,6 +8271,47 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Aucun agriculteur à temps plein ne gagnerait moins que le Smic.",
+        "citation": "Aucun agriculteur travaillant à temps plein ne doit gagner moins que le SMIC",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/paysans",
+            "titre": "Sans paysan, il y a moins de France",
+            "type": "programme-officiel",
+            "date": "2026-05-30"
+          }
+        ]
+      },
+      {
+        "resume": "EDF redeviendrait un service public unique, sans concurrence.",
+        "citation": "sa vocation de grand service public national monopolistique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+            "type": "discours",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "resume": "Le programme nucléaire serait relancé, avec la recherche sur de nouveaux réacteurs.",
+        "citation": "je relancerai notre programme nucléaire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+            "type": "discours",
+            "date": "2026-12-12"
+          }
+        ]
       }
     ]
   },
@@ -6975,7 +8353,8 @@
         "type": "programme-officiel",
         "date": "2026-11-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "mikolajczak-retraites",
@@ -7095,7 +8474,8 @@
         "type": "programme-officiel",
         "date": "2026-11-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "mikolajczak-sante",
@@ -7326,7 +8706,8 @@
         "type": "programme-officiel",
         "date": "2026-11-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "egger-ecologie",
@@ -7346,7 +8727,8 @@
         "type": "programme-officiel",
         "date": "2026-11-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "egger-defense",
@@ -7386,7 +8768,8 @@
         "type": "programme-officiel",
         "date": "2026-11-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "egger-sante",
@@ -7528,7 +8911,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "kazib-securite",
@@ -7609,7 +8993,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "kazib-ecologie",
@@ -7620,7 +9005,7 @@
     "citation": "coordonner la dépollution des sols et de l’eau",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -7628,6 +9013,21 @@
         "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’énergie et les transports seraient retirés aux propriétaires privés et contrôlés par les travailleurs.",
+        "citation": "Expropriation des secteurs stratégiques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://anasse2027.fr/programme",
+            "titre": "Programme d'Anasse Kazib (2027 en élaboration)",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -7821,7 +9221,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "legendre-europe",
@@ -7883,7 +9284,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "legendre-defense",
@@ -7930,7 +9332,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "legendre-sante",
@@ -7977,7 +9380,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "becht-pouvoir-d-achat",
@@ -8162,7 +9566,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "becht-institutions",
@@ -8206,7 +9611,7 @@
     "citation": "Parcoursup sera supprimé et remplacé par une épreuve complémentaire au baccalauréat",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8226,6 +9631,21 @@
         "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les chefs d’établissement choisiraient leur équipe d’enseignants.",
+        "citation": "composer leurs équipes pédagogiques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
+            "titre": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\"",
+            "type": "article-de-presse",
+            "date": "2026-10-11"
+          }
+        ]
       }
     ]
   },
@@ -8412,7 +9832,7 @@
     "citation": "réduction drastique de la délivrance des titres de séjour",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8427,7 +9847,8 @@
         "type": "article-de-presse",
         "date": "2026-10-10"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "platret-retraites",
@@ -8512,7 +9933,8 @@
         "type": "article-de-presse",
         "date": "2026-10-10"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "platret-institutions",
@@ -8708,7 +10130,8 @@
         "type": "interview",
         "date": "2026-07-13"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "labib-defense",
@@ -8897,7 +10320,8 @@
         "type": "programme-officiel",
         "date": "2026-07-26"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "markovic-ecologie",
@@ -8908,7 +10332,7 @@
     "citation": "la fin des pratiques cruelles comme la chasse et la corrida",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8916,6 +10340,21 @@
         "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
         "type": "communique",
         "date": "2026-10-02"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un ministère serait consacré à la condition animale.",
+        "citation": "la création d’un ministère indépendant de la Condition animale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+            "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
+            "type": "site-de-parti",
+            "date": "2026-10-02"
+          }
+        ]
       }
     ]
   },
@@ -8985,7 +10424,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "collovati-retraites",
@@ -9188,7 +10628,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "collovati-sante",
@@ -9249,7 +10690,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "cheve-institutions",
@@ -9315,7 +10757,8 @@
         "type": "programme-officiel",
         "date": "2026-10-22"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "rohou-fiscalite",
@@ -9463,7 +10906,8 @@
         "type": "article-de-presse",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "durif-institutions",
@@ -9665,7 +11109,7 @@
     "citation": "Conditionnalisation du regroupement familial",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9674,7 +11118,8 @@
         "type": "programme-officiel",
         "date": "2026-07-16"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "branco-securite",
@@ -9740,7 +11185,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9748,6 +11193,47 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les pesticides les plus dangereux pour la santé seraient interdits en cinq ans.",
+        "citation": "Interdiction à horizon quinquennal des pesticides CMR de catégorie 1",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les élevages en cage seraient interdits peu à peu.",
+        "citation": "Interdiction progressive des élevages en cage",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Un fonds public assurerait les agriculteurs contre les risques climatiques.",
+        "citation": "Création d’un fonds assurantiel public",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -9828,7 +11314,7 @@
         "valeur_comparable": 30
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9837,7 +11323,8 @@
         "type": "programme-officiel",
         "date": "2026-07-16"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "branco-sante",
@@ -9896,7 +11383,7 @@
     "citation": "Revaloriser la voie professionnelle et en finir avec le collège unique.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9904,6 +11391,34 @@
         "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
         "type": "programme-officiel",
         "date": "2026-09-24"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’éducation civique serait enseignée à tous les niveaux du collège et du lycée.",
+        "citation": "Une éducation civique exigeante",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Les enseignants seraient mieux payés. Aucun montant n’est donné.",
+        "citation": "leur carrière revalorisée, notamment sur le plan salarial",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
       }
     ]
   },
@@ -9943,7 +11458,7 @@
     "citation": "Retrouver des frontières nationales en quittant l’espace Schengen et l’UE.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9951,6 +11466,47 @@
         "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
         "type": "programme-officiel",
         "date": "2026-09-24"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Pour devenir français, il faudrait maîtriser la langue, connaître l’histoire et adhérer aux valeurs du pays.",
+        "citation": "conditionnée à la maîtrise du français",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "La France sortirait du pacte européen sur les migrations et voudrait dissoudre Frontex, l’agence des frontières.",
+        "citation": "Échapper au Pacte migratoire imposé par l’UE",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Les étrangers qui ont reçu l’ordre de quitter la France seraient renvoyés.",
+        "citation": "Renvoyer les clandestins chez eux et appliquer les OQTF",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
       }
     ]
   },
@@ -10147,7 +11703,8 @@
         "type": "site-de-parti",
         "date": "2026-07-20"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "arthaud-education",
@@ -10167,7 +11724,8 @@
         "type": "site-de-parti",
         "date": "2026-10-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "arthaud-europe",
@@ -10260,7 +11818,8 @@
         "type": "site-de-parti",
         "date": "2026-08-03"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "arthaud-institutions",
@@ -10386,7 +11945,8 @@
         "type": "site-de-parti",
         "date": "2026-01-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "asselineau-education",
@@ -10412,7 +11972,8 @@
         "type": "site-de-parti",
         "date": "2026-09-28"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "asselineau-fiscalite",
@@ -10470,7 +12031,8 @@
         "type": "site-de-parti",
         "date": "2026-08-11"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "asselineau-institutions",
@@ -10647,7 +12209,7 @@
     "citation": "Avec moi, il n’y aura pas de taxation des voitures électriques",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10661,6 +12223,21 @@
         "titre": "« Je m’y prépare » : Xavier Bertrand pose les bases de son projet (Var-Matin, repris par Nous France)",
         "type": "article-de-presse",
         "date": "2026-08-03"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La France saisirait la justice européenne contre l’accord commercial avec le Mercosur.",
+        "citation": "Saisir la CJUE : le dernier recours contre le Mercosur",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/01/saisir-la-cjue-le-dernier-recours-contre-le-mercosur-par-julien-dive-et-xavier-bertrand-la-tribune/",
+            "titre": "« Saisir la CJUE : le dernier recours contre le Mercosur », par Julien Dive et Xavier Bertrand (tribune à La Tribune reprise par Nous France)",
+            "type": "site-de-parti",
+            "date": "2026-01-08"
+          }
+        ]
       }
     ]
   },
@@ -10682,7 +12259,8 @@
         "type": "article-de-presse",
         "date": "2026-08-03"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "bertrand-europe",
@@ -10735,7 +12313,8 @@
         "type": "article-de-presse",
         "date": "2026-07-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "bertrand-logement",
@@ -11101,6 +12680,185 @@
         "titre": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
         "type": "article-de-presse",
         "date": "2026-12-28"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "melenchon-immigration",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "immigration",
+    "resume": "Régulariser les travailleurs, les étudiants et les parents d’enfants scolarisés qui sont sans papiers.",
+    "detail": "Le programme facilite aussi les visas. Une carte de séjour de dix ans deviendrait le titre de référence.",
+    "citation": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "titre": "L'Avenir en commun - Chapitre 3 : Les nouvelles coopérations de la diplomatie altermondialiste",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://brusselssignal.eu/2026/06/melenchon-backs-regularisation-migrant-scheme-and-criticises-eu-return-policy/",
+        "titre": "Mélenchon backs regularisation migrant scheme",
+        "type": "article-de-presse",
+        "date": "2026-06-25"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "roussel-immigration",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "immigration",
+    "resume": "Régulariser en priorité les sans-papiers qui travaillent déjà en France.",
+    "detail": "Le candidat l’a dit dans un entretien à Alternatives économiques en juin 2026.",
+    "citation": "Notre priorité doit être la régularisation des travailleurs sans papiers",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
+        "titre": "Fabien Roussel : « Il faut relancer l’économie par les salaires »",
+        "type": "article-de-presse",
+        "date": "2026-06-27"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "labib-education",
+    "candidat_id": "selma-labib",
+    "theme_id": "education",
+    "resume": "Supprimer la mesure « Bienvenue en France », qui fait payer plus cher les étudiants étrangers.",
+    "detail": "La candidate l’a demandé à la fête de l’Humanité en septembre 2026. Elle y voit un premier pas vers une hausse des frais pour tous.",
+    "citation": "l’abrogation de cette mesure",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+        "titre": "Intervention de Selma Labib à la fête de l’Humanité 2026",
+        "type": "site-de-parti",
+        "date": "2026-09-12"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "riner-education",
+    "candidat_id": "teddy-riner",
+    "theme_id": "education",
+    "resume": "Mettre l’accent sur la lecture, l’écriture, le calcul et le sport, et faire découvrir des métiers aux jeunes.",
+    "detail": "Il l’a dit lors de son premier meeting, en Guadeloupe, le 26 décembre 2026.",
+    "citation": "lire, écrire, compter, courir",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "titre": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "riner-ecologie",
+    "candidat_id": "teddy-riner",
+    "theme_id": "ecologie",
+    "resume": "Lancer un plan de cinq ans pour l’accès à l’eau dans les Outre-mer.",
+    "detail": "Le plan associerait le public et le privé. Le candidat l’estime entre 2 et 2,5 milliards d’euros.",
+    "citation": "un grand plan de l'eau sur cinq ans",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "titre": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "riner-pouvoir-achat",
+    "candidat_id": "teddy-riner",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Fixer un prix maximal pour dix produits essentiels dans les Outre-mer.",
+    "detail": "Les associations de consommateurs choisiraient les produits. Les préfets négocieraient ensuite les prix avec les magasins.",
+    "citation": "choisir dix produits essentiels",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "titre": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-ecologie",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "ecologie",
+    "resume": "Relancer massivement le nucléaire et orienter les aides agricoles vers la production.",
+    "detail": "Le candidat réduirait les impôts et les normes des agriculteurs. Il augmenterait le stockage de l’eau.",
+    "citation": "relancer massivement le nucléaire",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+        "titre": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027",
+        "type": "article-de-presse",
+        "date": "2026-09-13"
+      },
+      {
+        "url": "https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme",
+        "titre": "Éric Zemmour et la production",
+        "type": "article-de-presse",
+        "date": "2026-10-07"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "platret-ecologie",
+    "candidat_id": "gilles-platret",
+    "theme_id": "ecologie",
+    "resume": "Soutenir davantage l’agriculture française, pour que le pays se nourrisse lui-même.",
+    "detail": "Le candidat y voit un enjeu stratégique. La source ne donne pas de montant.",
+    "citation": "la souveraineté alimentaire",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s’est lancé dans la course à l’Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
       }
     ],
     "mesures": []
