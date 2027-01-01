@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "resume": "2 positions mises à jour (Philippe, Retailleau : écologie) · 1 position revérifiée (Mélenchon : Europe) · 5 sources ajoutées · 1 réponse ajoutée au questionnaire (Villepin : taxes sur les carburants)",
+    "fichiers": [
+      "propositions.json",
+      "questions.json"
+    ],
+    "commit": "8324a75759"
+  },
+  {
     "date": "2026-12-31",
     "resume": "3 positions mises à jour (Mélenchon : pouvoir d’achat ; Philippe : fiscalité ; Glucksmann : immigration) · 5 sources ajoutées",
     "fichiers": [
