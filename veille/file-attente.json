@@ -1846,5 +1846,267 @@
   "articles": [],
   "note": "Seule l'année du pied de page a changé (© 2027).",
   "traite_le": "2027-01-01"
+ },
+ "page-attalpresident-fr-e9abcca9a1": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/travail-salaires",
+  "articles": []
+ },
+ "candidature-inconnu-2027-01-01": {
+  "genre": "candidature",
+  "sujet": "inconnu",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "articles": [
+   {
+    "titre": "François Fillon candidat à la présidentielle 2017, en pleine « affaire Penelope » : « Personne ne peut m’empêcher d’être candidat »",
+    "url": "https://www.nouvelobs.com/politique/20270101.OBS351789/francois-fillon-candidat-a-la-presidentielle-2017-en-pleine-affaire-penelope-personne-ne-peut-m-empecher-d-etre-candidat.html",
+    "date": "2027-01-01",
+    "media": "Le Nouvel Obs"
+   }
+  ]
+ },
+ "page-attalpresident-fr-22b25787fb": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/frontieres",
+  "articles": []
+ },
+ "page-attalpresident-fr-d4771c0b32": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/dette-ecologique",
+  "articles": []
+ },
+ "page-attalpresident-fr-fec3d870ad": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/education",
+  "articles": []
+ },
+ "page-attalpresident-fr-8a295e54bc": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+  "articles": []
+ },
+ "page-attalpresident-fr-dad06abdef": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+  "articles": []
+ },
+ "page-attalpresident-fr-940d58c147": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+  "articles": []
+ },
+ "page-attalpresident-fr-84f6bb70a2": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs",
+  "articles": []
+ },
+ "page-attalpresident-fr-87e8b9bbb3": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+  "articles": []
+ },
+ "page-attalpresident-fr-83130edae4": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+  "articles": []
+ },
+ "page-attalpresident-fr-2a7312d5bd": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+  "articles": []
+ },
+ "page-attalpresident-fr-1028c49bd9": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+  "articles": []
+ },
+ "page-attalpresident-fr-db8d72c7d1": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+  "articles": []
+ },
+ "page-attalpresident-fr-bd35ae5218": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+  "articles": []
+ },
+ "page-attalpresident-fr-0ab9a7528a": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers",
+  "articles": []
+ },
+ "page-upr-fr-31b676f65d": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+  "articles": []
+ },
+ "page-attalpresident-fr-bd53ebe157": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/loi-programmation-logement",
+  "articles": []
+ },
+ "page-attalpresident-fr-3e45a7fc52": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans",
+  "articles": []
+ },
+ "page-upr-fr-c7b844c96f": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026",
+  "articles": []
+ },
+ "page-upr-fr-81e2504173": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 5 passage(s) nouveau(x), 5 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero – 01/01/2027 » « Dans le cadre de la campagne présidentielle de 2027, la chaîne Karl Zéro Absolu poursuit sa série de rencontres avec les candidats afin de r » « Voeux pour 2027 de François Asselineau » https://upr.fr/",
+  "articles": []
+ },
+ "page-attalpresident-fr-c614361bf7": {
+  "genre": "programme",
+  "sujet": "attalpresident.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+  "articles": []
+ },
+ "page-upr-fr-385f94fc64": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+  "articles": []
+ },
+ "page-upr-fr-4809f7e46a": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026",
+  "articles": []
+ },
+ "page-upr-fr-8a0bed0a72": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026",
+  "articles": []
+ },
+ "page-upr-fr-8e73fbca79": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-daxelle-le-gal-sur-tocsin-11-08-2026",
+  "articles": []
+ },
+ "page-upr-fr-0c77f130c9": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026",
+  "articles": []
+ },
+ "page-upr-fr-721de6d70c": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+  "articles": []
+ },
+ "page-upr-fr-5da225570f": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+  "articles": []
+ },
+ "page-upr-fr-19cf43a11b": {
+  "genre": "programme",
+  "sujet": "upr.fr",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 2 passage(s) nouveau(x), 2 retiré(s). « François Asselineau invité de Marc Tellenne sur Karl Zero… » « Voeux pour 2027 de François Asselineau » https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026",
+  "articles": []
+ },
+ "page-attal-programme-35b996aaf1": {
+  "genre": "programme",
+  "sujet": "attal-programme",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « © 2027 Attal Président. Site édité dans le cadre de la campagne pour l'élection présidentielle de 2027. » https://attalpresident.fr/programme",
+  "articles": []
+ },
+ "page-lisnard-programme-e18e1b1d97": {
+  "genre": "programme",
+  "sujet": "lisnard-programme",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prochains rendez-vous : Dijon, Alençon, Paris 16e et Paris » https://www.unenouvelleenergie.fr/notre-programme/",
+  "articles": []
  }
 }
