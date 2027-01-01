@@ -11,6 +11,21 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Veille du 1er janvier 2027
+- **Dominique de Villepin, adresses signalées à tort** : 68 adresses « apparues » sur
+  lafrancehumaniste.fr renvoient une erreur 404. L'adresse du site est enregistrée
+  sans barre oblique finale (`/programme`) : `scripts/veille.ts` reconstitue donc mal
+  ses liens relatifs. Un humain peut corriger l'adresse ou le script.
+- **Bruno Retailleau, énergies fossiles** : l'objectif de 43 % en 2035 vient de
+  franceinfo (4 septembre 2026). Ses pages « Électricité » et « Agriculture » ne le
+  répètent pas et ne le retirent pas. Il reste dans le détail, avec sa date.
+- **Édouard Philippe, Fonds vert** : le doublement annoncé en septembre ne figure plus
+  sur son site. Il propose maintenant un fonds d'adaptation de 2 milliards d'euros par
+  an, qui réunirait le fonds Barnier et le Fonds vert. L'ancienne adresse reste citée,
+  mais elle mène à la page d'accueil du programme.
+- **Nathalie Arthaud, retraites** : toujours pas de source récente pour les 60 ans et
+  40 annuités (voir le 31 décembre). Date de vérification inchangée.
+
 ### Veille du 31 décembre 2026
 - **Jean-Luc Mélenchon, congé d'accueil de l'enfant** : 20 semaines, obligatoire et
   identique pour les deux parents, à la place des congés maternité et paternité.

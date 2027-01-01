@@ -1330,6 +1330,17 @@
           "type": "article-de-presse",
           "date": "2026-09-15"
         }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement et maintenu à 1,75 euros par litre par une augmentation respective de l’accise",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+          "titre": "Et si on se disait tout ? — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2027-01-01"
+        }
       }
     ]
   },

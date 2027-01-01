@@ -1440,10 +1440,10 @@
     "id": "retailleau-ecologie",
     "candidat_id": "bruno-retailleau",
     "theme_id": "ecologie",
-    "resume": "Un cap d'« atténuation » et d'« adaptation » : faire reculer les énergies fossiles de 57 % à 43 % de la consommation d'ici 2035 en baissant le prix de l'électricité, stocker l'eau et climatiser hôpitaux et écoles.",
-    "detail": "Le candidat assume un discours offensif contre la gauche et les écologistes, accusés de proposer une vision fondée sur « la décroissance ». Assurant n'avoir « pas modifié » son programme après l'été 2026, il fixe « un cap précis : atténuer et adapter ». « Atténuer, c'est faire reculer les énergies fossiles de 57 % à 43 % de notre consommation d'ici 2035 (...) Pour ça, il faut faire baisser le prix de l'électricité, pas l'augmenter ! Adapter, c'est stocker l'eau, climatiser nos hôpitaux et nos écoles, rendre à nos agriculteurs et à nos forestiers le droit de se protéger. » Il indique que son projet pour l'écologie sera dévoilé ultérieurement.",
-    "citation": "Ni décroissance ni privation.",
-    "nature": "declaration_publique",
+    "resume": "Prolonger les centrales nucléaires jusqu'à 80 ans, construire de nouveaux réacteurs et ne plus subventionner l'éolien ni le solaire.",
+    "detail": "Son projet vise une baisse de 5 à 10 % des factures d'électricité à partir de 2030. Les aides déjà accordées à l'éolien et au solaire seraient maintenues, et l'outre-mer garderait ses propres soutiens. Il veut aussi permettre aux agriculteurs de stocker l'eau. En septembre 2026, il fixait l'objectif de faire reculer les énergies fossiles de 57 % à 43 % de la consommation d'ici 2035 et voulait climatiser hôpitaux et écoles.",
+    "citation": "Prolonger les centrales nucléaires jusqu’à 80 ans",
+    "nature": "programme_officiel",
     "indicateurs": [
       {
         "libelle": "Part des énergies fossiles dans la consommation visée en 2035",
@@ -1452,9 +1452,21 @@
         "valeur_comparable": 43
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.avecretailleau.fr/projet/theme/electricite",
+        "titre": "Électricité · Le projet · Bruno Retailleau 2027",
+        "type": "programme-officiel",
+        "date": "2027-01-01"
+      },
+      {
+        "url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+        "titre": "Agriculture · Le projet · Bruno Retailleau 2027",
+        "type": "programme-officiel",
+        "date": "2027-01-01"
+      },
       {
         "url": "https://www.franceinfo.fr/elections/presidentielle/on-ne-decouvre-rien-les-candidats-a-la-presidentielle-ont-ils-adapte-leur-programme-apres-les-canicules-d-un-ete-apocalyptique_8174960.html",
         "titre": "« On ne découvre rien » : les candidats à la présidentielle ont-ils adapté leur programme après les canicules d'un été « apocalyptique » ?",
@@ -1467,14 +1479,26 @@
     "id": "philippe-ecologie",
     "candidat_id": "edouard-philippe",
     "theme_id": "ecologie",
-    "resume": "Souveraineté énergétique par la relance du nucléaire, les renouvelables et l'électrification des usages ; prix du carbone aux frontières européennes ; doublement du Fonds vert recentré sur l'adaptation et la climatisation des bâtiments publics.",
-    "detail": "Le candidat qualifie le dérèglement climatique de « grande bascule » qui « redessine les rapports de force mondiaux ». Dans son programme, il préconise « d'assurer la souveraineté énergétique de la France », en « relançant le nucléaire », tout en « développant les renouvelables et en électrifiant massivement nos usages ». Il défend l'instauration d'un « prix du carbone aux frontières européennes », ainsi que de grands travaux de rénovation. Il souhaite « doubler le montant du Fonds vert », en le recentrant sur l'adaptation et la climatisation des bâtiments publics, et multiplier les plantations d'arbres en levant les règles d'urbanisme qui freinent l'adaptation des espaces publics.",
-    "citation": null,
+    "resume": "Relancer le nucléaire, développer les renouvelables et consacrer 2 milliards d'euros par an à l'adaptation au climat.",
+    "detail": "Il veut lancer 8 réacteurs EPR en plus des 6 déjà prévus, remplacer le pétrole et le gaz par l'électricité et renforcer le prix du carbone aux frontières européennes. Un fonds d'adaptation de 2 milliards d'euros par an réunirait le fonds Barnier et le Fonds vert. Il veut aussi climatiser les lieux qui accueillent des personnes fragiles, planter des arbres en ville et stocker davantage l'eau agricole.",
+    "citation": "Un fonds d’adaptation au changement climatique de 2 milliards d’euros par an",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "titre": "Adaptation climatique — Le programme",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      },
+      {
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "titre": "Énergie — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      },
       {
         "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
         "titre": "Pour une France plus conquérante",
@@ -1525,9 +1549,15 @@
     "citation": "Nous devons donc modifier le traité qui fait l'Union européenne",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      },
       {
         "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
         "titre": "Présidentielle 2027 : ce qu'il faut retenir du débat entre les candidats devant le Medef",
