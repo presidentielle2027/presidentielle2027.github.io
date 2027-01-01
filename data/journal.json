@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Nouvelles mesures vérifiées pour Attal, Glucksmann, Mélenchon, Polony et Villepin.",
+    "fichiers": [
+      "data/propositions.json"
+    ],
+    "commit": "3790e77e54"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Nouvelles mesures vérifiées pour Le Pen, Lisnard, Philippe et Retailleau, sur l’immigration, la justice, les impôts et la santé.",
     "fichiers": [
       "data/propositions.json",
