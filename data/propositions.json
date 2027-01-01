@@ -195,7 +195,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -209,6 +209,40 @@
         "titre": "« Je trace ma route » : candidat à la présidentielle 2027, Bruno Retailleau dévoile les grandes lignes de son programme",
         "type": "article-de-presse",
         "date": "2026-02-13"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le juge de l’application des peines serait supprimé.",
+        "citation": "supprimer les juges d’application des peines",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les grandes règles de la justice pénale seraient soumises à référendum.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable",
+            "titre": "Référendum sur l’immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ?",
+            "type": "article-de-presse",
+            "date": "2026-02-13"
+          }
+        ]
       }
     ]
   },
@@ -2162,6 +2196,21 @@
         "type": "article-de-presse",
         "date": "2026-08-27"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Le Parlement français voterait une suspension de certaines règles : libre circulation des marchandises et des capitaux, concurrence appliquée aux services publics, accords de libre-échange.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "type": "article-de-presse",
+            "date": "2026-11-06"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2195,7 +2244,8 @@
         "type": "article-de-presse",
         "date": "2026-10-09"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "glucksmann-defense",
@@ -2621,7 +2671,7 @@
     "citation": "Il faut remettre de l'ordre chez nous, dans nos rues",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2629,6 +2679,72 @@
         "titre": "Pour une France plus sûre",
         "type": "site-de-campagne",
         "date": "2026-07-19"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’État construirait 30 000 places de prison, pour des peines courtes.",
+        "citation": "Construire 30 000 places de prison pour les peines courtes",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/justice",
+            "titre": "Justice - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+            "titre": "Présidentielle 2027: Édouard Philippe promet \"des réformes radicales\" pour relancer sa campagne, loin des discussions sur la primaire",
+            "type": "article-de-presse",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les personnes condamnées pour délinquance perdraient automatiquement le RSA.",
+        "citation": "Suspendre automatiquement le RSA pour les délinquants condamnés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/securite",
+            "titre": "Sécurité - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+            "titre": "Présidentielle 2027: Édouard Philippe promet \"des réformes radicales\" pour relancer sa campagne, loin des discussions sur la primaire",
+            "type": "article-de-presse",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "La reconnaissance faciale serait permise dans certains cas : narcotrafic et émeutes, pour une durée et une zone limitées.",
+        "citation": "l’usage ciblé de la reconnaissance faciale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/securite",
+            "titre": "Sécurité - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les magistrats n’auraient plus le droit de se syndiquer.",
+        "citation": "La possibilité de se syndiquer doit être interdite",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
       }
     ]
   },
@@ -2689,7 +2805,8 @@
       }
     ],
     "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "programme_anterieur": null,
+    "mesures": []
   },
   {
     "id": "maurel-logement",
@@ -2715,7 +2832,8 @@
       }
     ],
     "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "programme_anterieur": null,
+    "mesures": []
   },
   {
     "id": "glucksmann-europe",
@@ -2740,8 +2858,23 @@
         "date": "2026-10-09"
       }
     ],
-    "derniere_verification": "2026-10-10",
-    "programme_anterieur": null
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "mesures": [
+      {
+        "resume": "Un pays ne pourrait plus bloquer seul une décision européenne : le droit de veto serait supprimé.",
+        "citation": "la suppression du droit de veto au sein de l'Union européenne",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+            "titre": "Présidentielle: Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+            "type": "article-de-presse",
+            "date": "2026-05-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "guedj-retraites",
@@ -3010,7 +3143,8 @@
         "type": "programme-officiel",
         "date": "2026-07-15"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "cazeneuve-logement",
@@ -3036,7 +3170,8 @@
         "type": "programme-officiel",
         "date": "2026-07-15"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "cazeneuve-securite",
@@ -3069,7 +3204,8 @@
         "type": "programme-officiel",
         "date": "2026-07-15"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "cazeneuve-institutions",
@@ -3134,7 +3270,8 @@
         "type": "programme-officiel",
         "date": "2026-07-15"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "cazeneuve-defense",
@@ -3328,7 +3465,7 @@
     "citation": "pour produire 500 000 logements par an",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3336,6 +3473,34 @@
         "titre": "Rendre aux Français le pouvoir de vivre — Projet France 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Une taxe porterait sur le terrain, et non sur la maison.",
+        "citation": "Taxer le terrain, pas la maison",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/economie.html",
+            "titre": "Programme économique de Dominique de Villepin : 20 propositions",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Les litiges sur le logement seraient jugés en trois mois.",
+        "citation": "justice du logement en trois mois",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/economie.html",
+            "titre": "Programme économique de Dominique de Villepin : 20 propositions",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
       }
     ]
   },
@@ -3357,7 +3522,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "villepin-fiscalite",
@@ -3543,7 +3709,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "villepin-immigration",
@@ -3600,7 +3767,7 @@
     "citation": "Conclure un Pacte de souveraineté européen",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3608,6 +3775,47 @@
         "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Ce conseil réunirait cinq pays, dont la France, et aurait une voix prépondérante sur les sujets de sécurité.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+            "titre": "Le moment européen : manifeste pour une Europe souveraine",
+            "type": "site-de-campagne",
+            "date": "2026-03-06"
+          }
+        ]
+      },
+      {
+        "resume": "La taxe carbone aux frontières de l’Europe serait étendue, pour protéger les producteurs européens.",
+        "citation": "qui doit être étendue et améliorée",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+            "titre": "Le moment européen : manifeste pour une Europe souveraine",
+            "type": "site-de-campagne",
+            "date": "2026-03-06"
+          }
+        ]
+      },
+      {
+        "resume": "L’impôt sur les sociétés serait calculé de la même façon dans les pays européens. Chacun garderait son taux.",
+        "citation": "laissant à chacun la liberté du taux",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+            "titre": "Le moment européen : manifeste pour une Europe souveraine",
+            "type": "site-de-campagne",
+            "date": "2026-03-06"
+          }
+        ]
       }
     ]
   },
@@ -3692,7 +3900,7 @@
     "citation": "Mettre fin au caractère automatique de l'excuse de minorité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3712,6 +3920,46 @@
         "titre": "Loi d'urgence pour construire prisons et CRA | Gabriel Attal 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-cnews-et-europe-1-il-faut-proposer-aux-francais-un-projet-d-espoir",
+        "titre": "Gabriel Attal sur CNEWS et Europe 1 : « Il faut proposer aux Français un projet d'espoir »",
+        "type": "site-de-campagne",
+        "date": "2026-09-30"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le juge de l’application des peines, qui aménage les peines de prison, serait supprimé. Les réductions automatiques aussi.",
+        "citation": "la suppression du juge de l'application des peines",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
+            "titre": "Dans le JDD : Gabriel Attal veut proposer « la plus grande réforme institutionnelle depuis 1958 »",
+            "type": "site-de-campagne",
+            "date": "2026-08-02"
+          },
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque plainte pour violence contre un enfant entraînerait un premier acte d’enquête sous 48 heures.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
       }
     ]
   },
@@ -3750,7 +3998,7 @@
     "citation": "Engager une fusion économique, technologique et écologique",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3764,6 +4012,53 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
         "type": "article-de-presse",
         "date": "2026-12-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Ces pays mettraient leur économie en commun : impôts plus proches, droit du travail et droit des affaires partagés.",
+        "citation": "créer une économie unique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-veut-construire-les-etats-unis-deurope-proposition-choc-pour-relancer-lideal-europeen",
+            "titre": "Gabriel Attal veut construire « les Etats-Unis d’Europe », proposition choc pour « relancer l’idéal européen »",
+            "type": "article-de-presse",
+            "date": "2026-09-17"
+          },
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+            "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+            "type": "site-de-campagne",
+            "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Les pays garderaient leurs pouvoirs sur la défense, les migrations et l’éducation.",
+        "citation": "la disparition des nations",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-veut-construire-les-etats-unis-deurope-proposition-choc-pour-relancer-lideal-europeen",
+            "titre": "Gabriel Attal veut construire « les Etats-Unis d’Europe », proposition choc pour « relancer l’idéal européen »",
+            "type": "article-de-presse",
+            "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "resume": "Ils porteraient ensemble de grands projets : intelligence artificielle, espace, énergie ou vaccin contre le cancer.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-veut-construire-les-etats-unis-deurope-proposition-choc-pour-relancer-lideal-europeen",
+            "titre": "Gabriel Attal veut construire « les Etats-Unis d’Europe », proposition choc pour « relancer l’idéal européen »",
+            "type": "article-de-presse",
+            "date": "2026-09-17"
+          }
+        ]
       }
     ]
   },
@@ -3802,7 +4097,7 @@
     "citation": "L'État se porte caution pour tous les locataires",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3817,6 +4112,47 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Une banque nationale financerait une partie de l’achat d’un logement. Le ménage rembourserait cette part à la revente.",
+        "citation": "banque nationale pour le logement",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "De nouvelles résidences universitaires seraient construites.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "L’État aiderait à remplacer les chaudières au gaz par des pompes à chaleur.",
+        "citation": "remplacement des chaudières au gaz par des pompes à chaleur",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      }
     ]
   },
   {
@@ -3828,7 +4164,7 @@
     "citation": "Une loi de programmation qui fixe pour cinq ans les règles de financement de la santé",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3843,6 +4179,60 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "La France formerait 20 000 médecins par an dans les prochaines années.",
+        "citation": "arriver à 20 000 formés dans les années qui viennent",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "Les généralistes resteraient libres de choisir leur lieu d’installation.",
+        "citation": "Imposer aux généralistes leur lieu d'installation serait contre-productif",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "Infirmiers, pharmaciens et kinésithérapeutes feraient davantage d’actes, pour libérer du temps aux médecins.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "Un plan serait consacré à la santé mentale et à la psychiatrie.",
+        "citation": "Plan massif pour la santé mentale et la psychiatrie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+            "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
+            "type": "site-de-campagne",
+            "date": "2026-10-11"
+          }
+        ]
+      }
     ]
   },
   {
@@ -3854,7 +4244,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3868,6 +4258,21 @@
         "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
         "type": "article-de-presse",
         "date": "2026-11-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les logements vacants seraient remis sur le marché et la construction de logements sociaux relancée.",
+        "citation": "remettre sur le marché les logements vacants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
       }
     ]
   },
@@ -3880,7 +4285,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3894,6 +4299,53 @@
         "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
         "type": "article-de-presse",
         "date": "2026-11-16"
+      },
+      {
+        "url": "https://www.sudradio.fr/politique/programme-presidentiel-et-communication-que-vaut-la-rentree-politique-de-marine-le-pen",
+        "titre": "Programme et communication : que vaut la rentrée de Le Pen ?",
+        "type": "article-de-presse",
+        "date": "2026-09-14"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’État donnerait des terrains publics pour construire des logements à loyer modéré.",
+        "citation": "mettre gratuitement à disposition des terrains publics",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/politique/programme-presidentiel-et-communication-que-vaut-la-rentree-politique-de-marine-le-pen",
+            "titre": "Programme et communication : que vaut la rentrée de Le Pen ?",
+            "type": "article-de-presse",
+            "date": "2026-09-14"
+          }
+        ]
+      },
+      {
+        "resume": "L’objectif de ne plus bétonner de nouvelles terres serait supprimé.",
+        "citation": "supprimer le dispositif « zéro artificialisation nette »",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/politique/programme-presidentiel-et-communication-que-vaut-la-rentree-politique-de-marine-le-pen",
+            "titre": "Programme et communication : que vaut la rentrée de Le Pen ?",
+            "type": "article-de-presse",
+            "date": "2026-09-14"
+          }
+        ]
+      },
+      {
+        "resume": "Des bureaux vides deviendraient des logements.",
+        "citation": "transformer des bureaux vacants en logements",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
       }
     ]
   },
@@ -3906,7 +4358,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3914,6 +4366,34 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
         "type": "article-de-presse",
         "date": "2026-12-17"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’accord sur le budget européen 2028-2034 devrait attendre les élections en France, en Italie, en Pologne et en Espagne.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/",
+            "titre": "Présidentielle française - Si elle arrive à l’Elysée, Marine Le Pen promet de couper l’aide à l’Ukraine : \"Je ne prends personne en traître\"",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          }
+        ]
+      },
+      {
+        "resume": "La contribution de la France n’augmenterait pas. La Commission abandonnerait des programmes de diplomatie et de développement.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/",
+            "titre": "Présidentielle française - Si elle arrive à l’Elysée, Marine Le Pen promet de couper l’aide à l’Ukraine : \"Je ne prends personne en traître\"",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          }
+        ]
       }
     ]
   },
@@ -3926,7 +4406,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3934,6 +4414,34 @@
         "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
         "type": "article-de-presse",
         "date": "2026-12-17"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les médias seraient punis plus sévèrement s’ils publient des éléments secrets d’une enquête.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l",
+            "titre": "Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
+            "type": "article-de-presse",
+            "date": "2026-11-27"
+          }
+        ]
+      },
+      {
+        "resume": "Les familles jugées délinquantes perdraient leur logement social.",
+        "citation": "expulsant les familles jugées délinquantes",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/politique/programme-presidentiel-et-communication-que-vaut-la-rentree-politique-de-marine-le-pen",
+            "titre": "Programme et communication : que vaut la rentrée de Le Pen ?",
+            "type": "article-de-presse",
+            "date": "2026-09-14"
+          }
+        ]
       }
     ]
   },
@@ -4018,7 +4526,7 @@
     "citation": "supprimer les ARS, transférer les responsabilités aux préfets et aux élus",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4038,6 +4546,34 @@
         "titre": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
         "type": "article-de-presse",
         "date": "2026-12-10"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’aide médicale d’État serait remplacée par une aide d’urgence. Il en attend 700 millions d’euros d’économies.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-supprimer-l-aide-medicale-d-etat/",
+            "titre": "Quel candidat à la présidentielle 2027 propose de supprimer l'aide médicale d'État ?",
+            "type": "site-de-parti",
+            "date": "2026-08-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les assurés auraient un seul interlocuteur, à la place de la Sécurité sociale et de leur complémentaire.",
+        "citation": "un guichet unique, au libre choix des assurés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+            "titre": "À Lyon, David Lisnard défend sa \"candidature de rupture\" pour 2027",
+            "type": "article-de-presse",
+            "date": "2026-12-13"
+          }
+        ]
       }
     ]
   },
@@ -4070,7 +4606,7 @@
     "citation": "abaisser la majorité pénale à 16 ans",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4084,6 +4620,60 @@
         "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
         "type": "article-de-presse",
         "date": "2026-12-14"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La moitié au moins des forces de sécurité serait sur le terrain, contre 37 % aujourd’hui selon lui.",
+        "citation": "50 % de présence minimum, contre 37 % aujourd’hui",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+            "titre": "Sécurité : le projet de David Lisnard",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les communes qui le souhaitent armeraient leur police et lui donneraient accès aux fichiers.",
+        "citation": "permettre aux communes volontaires d’armer leur police municipale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+            "titre": "Sécurité : le projet de David Lisnard",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "L’État construirait 20 000 places de prison.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/",
+            "titre": "Quel candidat à la présidentielle 2027 propose de construire des places de prison ?",
+            "type": "site-de-parti",
+            "date": "2026-08-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les magistrats seraient responsables de leurs fautes.",
+        "citation": "Nous rétablirons évidemment la responsabilité des magistrats",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-retablir-la-responsabilite-des-magistrats/",
+            "titre": "Quel candidat à la présidentielle 2027 propose de rétablir la responsabilité des magistrats ?",
+            "type": "site-de-parti",
+            "date": "2026-08-18"
+          }
+        ]
       }
     ]
   },
@@ -4212,7 +4802,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4227,6 +4817,60 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Un nouveau traité renforcerait les institutions élues ou issues des États : le Conseil européen et le Parlement.",
+        "citation": "Traité de démocratisation de l’Europe",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+            "titre": "Être maître de notre destin (Institutions et dette : David Lisnard)",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "La France demanderait une dérogation sur l’asile et l’immigration, comme le Danemark.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/",
+            "titre": "Que pense David Lisnard de l'Union européenne ?",
+            "type": "site-de-parti",
+            "date": "2026-10-03"
+          }
+        ]
+      },
+      {
+        "resume": "Les aides aux régions seraient réservées aux pays qui respectent l’État de droit et les règles contre la corruption.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+            "titre": "Être maître de notre destin (Institutions et dette : David Lisnard)",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les pays volontaires avanceraient ensemble sur des projets précis.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+            "titre": "Être maître de notre destin (Institutions et dette : David Lisnard)",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      }
     ]
   },
   {
@@ -4238,7 +4882,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4252,6 +4896,40 @@
         "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
         "type": "article-de-presse",
         "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+        "titre": "Réussir une nouvelle ambition française (L'ambition française de David Lisnard)",
+        "type": "programme-officiel",
+        "date": "2027-01-01"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les squatteurs seraient expulsés tout de suite. Ce serait à l’occupant de prouver son droit.",
+        "citation": "L'expulsion immédiate des squatteurs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "titre": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "resume": "Une incitation à construire plus dense remplacerait l’objectif de ne plus bétonner de nouvelles terres.",
+        "citation": "une incitation à la densité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reindustrialiser-la-france/",
+            "titre": "Quel candidat à la présidentielle 2027 veut réindustrialiser la France ?",
+            "type": "site-de-parti",
+            "date": "2026-10-03"
+          }
+        ]
       }
     ]
   },
@@ -4310,7 +4988,7 @@
     "citation": "Former 50 % de médecins supplémentaires",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4318,6 +4996,34 @@
         "titre": "Santé - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Il y aurait deux fois plus de médecins, d’infirmiers et d’assistants sociaux à l’école.",
+        "citation": "Reconstruire la médecine scolaire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "titre": "Projet santé",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "resume": "L’administration des hôpitaux serait réduite d’au moins 30 %.",
+        "citation": "une réduction d’au moins 30 % des structures administratives hospitalières",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/sante/",
+            "titre": "Projet santé",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
       }
     ]
   },
@@ -4370,7 +5076,7 @@
     "citation": "Mettre fin aux aménagements de peine pour les multirécidivistes",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4385,6 +5091,47 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "La loi de 2019 qui évite la prison pour les peines de moins d’un an serait supprimée.",
+        "citation": "Abroger la loi du 23 mars 2019",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/justice/",
+            "titre": "Projet justice",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "resume": "Toute nouvelle infraction compterait comme une récidive, même si elle est différente de la première.",
+        "citation": "doit déclencher la récidive et une peine aggravée",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/justice/",
+            "titre": "Projet justice",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "resume": "Les crimes seraient toujours jugés avec un jury de citoyens.",
+        "citation": "Rétablir la cour d’assises avec jurys populaires systématiques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/justice/",
+            "titre": "Projet justice",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
+      }
     ]
   },
   {
@@ -4396,7 +5143,7 @@
     "citation": "Construire 400 000 logements par an",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4404,6 +5151,47 @@
         "titre": "Logement - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les locataires HLM pourraient acheter leur logement plus facilement, grâce à une remise plus forte par année de location.",
+        "citation": "Généraliser un dispositif de location-accession",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "titre": "Projet logement",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "resume": "Un locataire HLM coupable de trafic de drogue perdrait son bail.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "titre": "Projet logement",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les maires pourraient mieux encadrer les locations touristiques.",
+        "citation": "Réguler les locations de tourisme type Airbnb",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/logement/",
+            "titre": "Projet logement",
+            "type": "programme-officiel",
+            "date": "2026-12-17"
+          }
+        ]
       }
     ]
   },
@@ -4508,7 +5296,7 @@
     "citation": "Nous organiserons un référendum sur l'appartenance à l'Union européenne",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4516,6 +5304,27 @@
         "titre": "Affaires européennes - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/",
+        "titre": "Communiqué de presse : 20 mesures chocs pour rétablir l’ordre et défendre la justice sociale.",
+        "type": "site-de-parti",
+        "date": "2026-10-20"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Il attend de la sortie une économie de 15 milliards d’euros par an, la différence entre ce que la France verse et reçoit.",
+        "citation": "les 15 milliards d’euros de notre solde contributeur",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "titre": "Projet économie et travail",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
       }
     ]
   },
@@ -4580,7 +5389,7 @@
     "citation": "Remboursement des soins à 100 %",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4588,6 +5397,21 @@
         "titre": "Fabien Roussel 2027 - accueil",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un service public produirait et distribuerait des médicaments et du matériel médical.",
+        "citation": "un pôle public de la santé, incluant le médicament",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf",
+            "titre": "Cahier « La Sécurité sociale, une ambition communiste »",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -4600,7 +5424,7 @@
     "citation": "produire 2 millions de logements en 5 ans",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4614,6 +5438,21 @@
         "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
         "type": "article-de-presse",
         "date": "2026-12-13"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les communes concernées auraient 30 % de logements sociaux, contre 20 à 25 % aujourd’hui.",
+        "citation": "porter le quota de logements sociaux à 30 % en zone urbaine",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.journaldelagence.com/1414457-presidentielle-2027-les-propositions-de-fabien-roussel-pour-relancer-le-logement",
+            "titre": "Présidentielle 2027 : les propositions de Fabien Roussel pour relancer le logement",
+            "type": "article-de-presse",
+            "date": "2026-10-28"
+          }
+        ]
       }
     ]
   },
@@ -4678,7 +5517,7 @@
     "citation": "Rétablissement de la police de proximité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4692,6 +5531,27 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "type": "article-de-presse",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Une loi contre les violences sexuelles serait dotée de 3 milliards d’euros.",
+        "citation": "Nous voulons une loi intégrale et surtout les 3 milliards d'euros qui vont avec",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-08-26"
+          }
+        ]
       }
     ]
   },
@@ -4776,7 +5636,7 @@
     "citation": "Fin des aménagements de peine et de l’excuse de minorité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4790,6 +5650,27 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "type": "article-de-presse",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les détenus et les délinquants étrangers seraient renvoyés dans leur pays.",
+        "citation": "Il faut renvoyer tous les étrangers qui sont dans les prisons françaises",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lavenir.net/actu/monde/2026/09/18/zemmour-confirme-quil-sera-candidat-a-lelection-presidentielle-en-france-et-durcit-encore-son-discours-sur-limmigration-5OFMOVM6CVCDFHY4B3GI5QID3Q/",
+            "titre": "Zemmour confirme qu’il sera candidat à l’élection présidentielle en France et durcit encore son discours sur l’immigration",
+            "type": "article-de-presse",
+            "date": "2026-09-17"
+          }
+        ]
       }
     ]
   },
@@ -4863,7 +5744,8 @@
         "type": "article-de-presse",
         "date": "2026-12-13"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "zemmour-education",
@@ -4900,7 +5782,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4908,8 +5790,15 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "type": "article-de-presse",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "melenchon-sante",
@@ -4920,7 +5809,7 @@
     "citation": "Réguler l’installation des médecins",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4928,6 +5817,21 @@
         "titre": "L'Avenir en commun - Chapitre 4 : Faire de la santé un enjeu global",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les séances de psychothérapie seraient remboursées aux moins de 26 ans.",
+        "citation": "le remboursement des séances de psychothérapie pour les moins de 26 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "type": "article-de-presse",
+            "date": "2026-11-06"
+          }
+        ]
       }
     ]
   },
@@ -4940,7 +5844,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4960,6 +5864,21 @@
         "titre": "L'Avenir en commun - Chapitre 3 : Les grands chantiers de la bifurcation écologique",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’épargne du Livret A aiderait à financer ces logements.",
+        "citation": "financés notamment grâce à l’épargne du Livret A",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
       }
     ]
   },
@@ -5012,7 +5931,7 @@
     "citation": "nous rétablirons enfin la police de proximité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5026,6 +5945,21 @@
         "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
         "type": "article-de-presse",
         "date": "2026-12-17"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les policiers passeraient un brevet obligatoire sur la lutte contre les discriminations.",
+        "citation": "un brevet obligatoire pour les policiers",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+            "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
+            "type": "article-de-presse",
+            "date": "2026-11-06"
+          }
+        ]
       }
     ]
   },
@@ -5064,7 +5998,7 @@
     "citation": "chaque médecin consacrera au moins une semaine par an à des consultations",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5072,6 +6006,40 @@
         "titre": "Santé — Le programme — Avec Édouard 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le vaccin contre les papillomavirus serait obligatoire pour les filles et les garçons. Celui contre la grippe le serait pour les soignants et les résidents d’Ehpad.",
+        "citation": "De nouvelles vaccinations obligatoires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/sante",
+            "titre": "Santé - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-30"
+          },
+          {
+            "url": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la",
+            "titre": "« Éradiquer le cancer du col de l'utérus » : Édouard Philippe veut rendre obligatoire la vaccination contre le papillomavirus",
+            "type": "article-de-presse",
+            "date": "2026-11-24"
+          }
+        ]
+      },
+      {
+        "resume": "L’État recruterait 20 000 assistants médicaux et 10 000 infirmiers aux compétences élargies.",
+        "citation": "20 000 assistants médicaux et 10 000 infirmiers en pratique avancée recrutés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/sante",
+            "titre": "Santé - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-30"
+          }
+        ]
       }
     ]
   },
@@ -5084,7 +6052,7 @@
     "citation": "construire 4 millions de logements en dix ans",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5092,6 +6060,47 @@
         "titre": "Logement — Le programme — Avec Édouard 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les parents auraient droit à un prêt à taux zéro à la naissance de chaque enfant.",
+        "citation": "un nouveau prêt à taux zéro à la naissance de chaque enfant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/logement",
+            "titre": "Logement - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-20"
+          }
+        ]
+      },
+      {
+        "resume": "Les maires recevraient la TVA des logements neufs construits dans leur commune.",
+        "citation": "Affectation aux maires de la TVA sur les logements neufs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/logement",
+            "titre": "Logement - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-20"
+          }
+        ]
+      },
+      {
+        "resume": "Les logements loués longtemps ne compteraient plus dans l’impôt sur la fortune immobilière.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/logement",
+            "titre": "Logement - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-20"
+          }
+        ]
       }
     ]
   },
@@ -5133,7 +6142,8 @@
         "type": "article-de-presse",
         "date": "2026-12-01"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "retailleau-logement",
@@ -5144,7 +6154,7 @@
     "citation": "Nous supprimerons l’encadrement des loyers",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5152,6 +6162,53 @@
         "titre": "Se loger mieux et moins cher",
         "type": "programme-officiel",
         "date": "2026-05-28"
+      },
+      {
+        "url": "https://www.avecretailleau.fr/projet/theme/logement",
+        "titre": "Projet de Bruno Retailleau, logement",
+        "type": "programme-officiel",
+        "date": "2026-09-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’objectif est d’ajouter un million de logements en cinq ans.",
+        "citation": "1 million de logements supplémentaires en 5 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/logement",
+            "titre": "Projet de Bruno Retailleau, logement",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les familles pourraient déduire de leurs impôts les intérêts de leur emprunt immobilier.",
+        "citation": "Rendre les intérêts d'emprunt déductibles pour les familles",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/logement",
+            "titre": "Projet de Bruno Retailleau, logement",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les quotas de logements sociaux par commune seraient supprimés. Les familles seraient prioritaires.",
+        "citation": "Mettre fin au quotas SRU",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/logement",
+            "titre": "Projet de Bruno Retailleau, logement",
+            "type": "programme-officiel",
+            "date": "2026-09-12"
+          }
+        ]
       }
     ]
   },
@@ -5216,7 +6273,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5224,6 +6281,21 @@
         "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
         "type": "article-de-presse",
         "date": "2026-12-04"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La Constitution serait modifiée par référendum pour redonner la priorité au droit national.",
+        "citation": "redonner la primauté à notre droit national",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable",
+            "titre": "Référendum sur l’immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ?",
+            "type": "article-de-presse",
+            "date": "2026-02-13"
+          }
+        ]
       }
     ]
   },
@@ -5236,7 +6308,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5244,6 +6316,34 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "type": "article-de-presse",
         "date": "2026-11-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’intelligence artificielle ferait gagner à l’hôpital l’équivalent de 6 000 postes de médecins.",
+        "citation": "dégager l’équivalent de 6 000 postes de médecins",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les étudiants en dernière année de médecine générale seraient mieux payés.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+            "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
       }
     ]
   },
@@ -5302,7 +6402,7 @@
     "citation": "en quittant toutes les instances supranationales",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5310,6 +6410,47 @@
         "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
         "type": "programme-officiel",
         "date": "2026-09-24"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La France activerait l’article 50 du traité, qui permet à un pays de partir.",
+        "citation": "Par l’activation de l’Article 50 du TUE",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "La fin de la contribution française rapporterait, selon lui, plusieurs milliards d’euros au budget.",
+        "citation": "la fin de la contribution française à l’UE",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Les aides agricoles européennes seraient remplacées par une politique agricole française.",
+        "citation": "Remplacer la PAC par la PAF",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
       }
     ]
   },
@@ -5362,7 +6503,7 @@
     "citation": "dès la première semaine de son mandat",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5382,6 +6523,21 @@
         "titre": "Union Populaire Républicaine",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’État contrôlerait de nouveau les mouvements de capitaux, libres dans l’Union européenne.",
+        "citation": "le rétablissement du contrôle des mouvements de capitaux",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise",
+            "titre": "François Asselineau invité de L.-A. Michelet sur TV Finance – 07/07/2026",
+            "type": "site-de-parti",
+            "date": "2026-07-07"
+          }
+        ]
       }
     ]
   },
@@ -5414,7 +6570,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5428,8 +6584,15 @@
         "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
         "type": "article-de-presse",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "le-pen-institutions",
@@ -5539,7 +6702,7 @@
     "citation": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5547,6 +6710,40 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.npolony.fr/discours/premier-meeting",
+        "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+        "type": "discours",
+        "date": "2026-12-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’objectif est qu’aucun enfant ne dorme à la rue à la rentrée 2027.",
+        "citation": "plus aucun enfant ne soit contraint de dormir dans la rue en France",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+            "type": "discours",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les locations touristiques seraient strictement encadrées là où les logements manquent.",
+        "citation": "Nous réglementerons strictement les Airbnb en zone tendue",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+            "type": "discours",
+            "date": "2026-12-12"
+          }
+        ]
       }
     ]
   },
@@ -5579,7 +6776,7 @@
     "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5587,6 +6784,40 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.npolony.fr/discours/premier-meeting",
+        "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+        "type": "discours",
+        "date": "2026-12-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Des centres publics de santé emploieraient des médecins salariés.",
+        "citation": "Nous développerons les centres publics de santé",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+            "type": "discours",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les jeunes psychiatres qui s’installent dans une zone sous-dotée auraient une bourse, une prime et un poste garanti.",
+        "citation": "un plan d’urgence contre les déserts psychiatriques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/handicap",
+            "titre": "Handicap : une France qui n’oublie personne — Le projet de Natacha Polony",
+            "type": "programme-officiel",
+            "date": "2026-12-01"
+          }
+        ]
       }
     ]
   },
@@ -5599,7 +6830,7 @@
     "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5607,6 +6838,47 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un parquet national serait chargé des crimes sexuels.",
+        "citation": "un parquet national spécialisé",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/enfants",
+            "titre": "Protéger les enfants, priorité absolue de la justice",
+            "type": "programme-officiel",
+            "date": "2026-06-06"
+          }
+        ]
+      },
+      {
+        "resume": "Les jeunes qui commencent à dériver iraient dans des centres éducatifs fermés.",
+        "citation": "des centres éducatifs fermés qui fonctionnent réellement",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/sud-radio/no-future-et-irresponsabilite-generalisee-les-declarations-chocs-et-les-solutions-de-natacha-polony-pour-les-lycees-et-leducation",
+            "titre": "Présidentielle 2027 : les propositions chocs de Natacha Polony pour sortir de la crise lycéenne et étudiante",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          }
+        ]
+      },
+      {
+        "resume": "La police, la justice et les douanes auraient plus de moyens aux Antilles et en Guyane contre le narcotrafic.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/outre-mer",
+            "titre": "Outre-mer : aux avant-postes — Le projet de Natacha Polony",
+            "type": "programme-officiel",
+            "date": "2026-11-29"
+          }
+        ]
       }
     ]
   },
@@ -5843,7 +7115,8 @@
         "type": "programme-officiel",
         "date": "2026-11-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "mikolajczak-logement",
@@ -5863,7 +7136,8 @@
         "type": "programme-officiel",
         "date": "2026-11-18"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "mikolajczak-pouvoir-d-achat",
@@ -5903,7 +7177,8 @@
         "type": "programme-officiel",
         "date": "2026-10-08"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "batho-institutions",
@@ -5943,7 +7218,8 @@
         "type": "programme-officiel",
         "date": "2026-10-08"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "egger-institutions",
@@ -6029,7 +7305,8 @@
         "type": "programme-officiel",
         "date": "2026-11-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "egger-immigration",
@@ -6129,7 +7406,8 @@
         "type": "programme-officiel",
         "date": "2026-11-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "kazib-pouvoir-d-achat",
@@ -6209,7 +7487,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "kazib-fiscalite",
@@ -6260,7 +7539,7 @@
     "citation": "Dissolution des corps spéciaux de police.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6269,7 +7548,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "kazib-institutions",
@@ -6360,7 +7640,7 @@
     "citation": "Avortement, PMA, transitions libres et gratuits.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6368,8 +7648,15 @@
         "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere",
+        "titre": "Présidentielle 2027 : Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière",
+        "type": "site-de-parti",
+        "date": "2026-06-01"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "mathieu-institutions",
@@ -6513,7 +7800,8 @@
         "type": "site-de-campagne",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "legendre-ecologie",
@@ -6553,7 +7841,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "legendre-securite",
@@ -6573,7 +7862,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "legendre-immigration",
@@ -6660,7 +7950,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "becht-ecologie",
@@ -6780,7 +8071,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "becht-sante",
@@ -6807,7 +8099,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "becht-securite",
@@ -6825,7 +8118,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6833,6 +8126,21 @@
         "titre": "La sécurité - Olivier Becht Président 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Dans les centres de redressement, les délinquants travailleraient et apprendraient un métier.",
+        "citation": "centres de redressement",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/politique/qui-est-olivier-becht-cet-ancien-ministre-qui-se-lance-dans-la-course-a-lelysee",
+            "titre": "Qui est Olivier Becht qui se lance dans la Présidentielle ?",
+            "type": "article-de-presse",
+            "date": "2026-10-08"
+          }
+        ]
       }
     ]
   },
@@ -6930,7 +8238,7 @@
     "citation": "Nous avons besoin d’une Europe des 3 cercles, claire, démocratique et puissante.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6938,6 +8246,21 @@
         "titre": "Un nouveau modèle de rayonnement - Olivier Becht Président 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "En octobre 2026, il évoque un « noyau dur » de six à huit pays. Son programme parle de 6 à 10.",
+        "citation": "noyau dur de six, sept ou peut-être huit États",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout",
+            "titre": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\"",
+            "type": "article-de-presse",
+            "date": "2026-10-11"
+          }
+        ]
       }
     ]
   },
@@ -7012,7 +8335,8 @@
         "type": "site-de-campagne",
         "date": "2026-12-10"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "bertrand-fiscalite",
@@ -7240,7 +8564,8 @@
         "type": "article-de-presse",
         "date": "2026-10-10"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "platret-defense",
@@ -7429,7 +8754,8 @@
         "type": "programme-officiel",
         "date": "2026-07-26"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "lalanne-defense",
@@ -7529,7 +8855,8 @@
         "type": "programme-officiel",
         "date": "2026-07-26"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "lalanne-securite",
@@ -7549,7 +8876,8 @@
         "type": "programme-officiel",
         "date": "2026-07-26"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "lalanne-education",
@@ -7636,7 +8964,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "collovati-immigration",
@@ -7810,7 +9139,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "collovati-logement",
@@ -7837,7 +9167,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "collovati-education",
@@ -7877,7 +9208,8 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "collovati-defense",
@@ -8063,7 +9395,8 @@
         "type": "programme-officiel",
         "date": "2026-10-22"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "rohou-europe",
@@ -8083,7 +9416,8 @@
         "type": "programme-officiel",
         "date": "2026-10-22"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "lassalle-pouvoir-d-achat",
@@ -8160,7 +9494,7 @@
     "citation": "La sortie de l’Union européenne et de l’euro, soumise à référendum",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8168,6 +9502,21 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Elle quitterait le marché européen de l’électricité.",
+        "citation": "Sortie du marché européen de l’électricité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -8336,7 +9685,7 @@
     "citation": "au profit d’une police de proximité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8344,6 +9693,34 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Un procureur de la nation, élu, fixerait les priorités des poursuites.",
+        "citation": "Création d’un Procureur de la nation, élu",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les citoyens éliraient les magistrats et pourraient les révoquer.",
+        "citation": "d’élection et de révocation des magistrats",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -8383,7 +9760,7 @@
     "citation": "Création d’une garantie universelle des loyers.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8391,6 +9768,47 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Laisser un logement vide plus de douze mois donnerait lieu à une amende.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "L’État gérerait lui-même les logements sociaux, avec un logement attribué en moins d’un an.",
+        "citation": "Étatisation de la gestion des logements sociaux",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les aides à l’isolation seraient suspendues, au profit du chauffage électrique et des rénovations globales.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -8430,7 +9848,7 @@
     "citation": "Plan d’urgence d’éradication des déserts médicaux.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8438,6 +9856,34 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Une industrie publique fabriquerait des médicaments.",
+        "citation": "Création d’une industrie pharmaceutique publique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Jusqu’à la moitié des postes d’encadrement administratif serait supprimée dans les hôpitaux.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "Le Projet 2027 — Programme en 6 piliers",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -8577,7 +10023,7 @@
     "citation": "Il faut supprimer les ARS (Agences régionales de santé).",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8585,6 +10031,40 @@
         "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
         "type": "programme-officiel",
         "date": "2026-09-24"
+      },
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+        "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+        "type": "programme-officiel",
+        "date": "2026-09-15"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les hôpitaux se concentreraient sur les maladies graves, et recruteraient en priorité des soignants.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "Aucun vaccin ne serait imposé, y compris aux soignants.",
+        "citation": "Assurer une liberté vaccinale pour tous les citoyens et les soignants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
       }
     ]
   },
@@ -8597,7 +10077,7 @@
     "citation": "Recréer une police de proximité visible et permanente.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8605,6 +10085,27 @@
         "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
         "type": "programme-officiel",
         "date": "2026-09-24"
+      },
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+        "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+        "type": "programme-officiel",
+        "date": "2026-09-15"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le juge devrait justifier toute réduction de peine accordée à un mineur en raison de son âge.",
+        "citation": "l’excuse de minorité ne doit s’appliquer qu’à la condition que le juge la motive spécialement",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
+            "type": "programme-officiel",
+            "date": "2026-09-15"
+          }
+        ]
       }
     ]
   },
@@ -8677,7 +10178,7 @@
     "citation": "À bas l’Europe-forteresse !",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8685,6 +10186,21 @@
         "titre": "Nathalie Arthaud, présidentielle 2027 (brochure de campagne)",
         "type": "programme-officiel",
         "date": "2026-06-26"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Elle critique le souverainisme et le protectionnisme, qu’elle relie au nationalisme.",
+        "citation": "Le nationalisme, même quand il n’est pas teinté de racisme crasse, est un poison",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+            "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+            "type": "discours",
+            "date": "2026-09-26"
+          }
+        ]
       }
     ]
   },
@@ -8790,7 +10306,8 @@
         "type": "site-de-parti",
         "date": "2026-09-26"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "arthaud-sante",
@@ -8822,7 +10339,8 @@
         "type": "programme-officiel",
         "date": "2026-06-26"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "asselineau-defense",
@@ -9044,7 +10562,8 @@
         "type": "site-de-parti",
         "date": "2026-11-30"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "asselineau-securite",
@@ -9076,7 +10595,8 @@
         "type": "site-de-parti",
         "date": "2026-11-30"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "bertrand-retraites",
@@ -9182,7 +10702,8 @@
         "type": "site-de-campagne",
         "date": "2026-01-08"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "bertrand-immigration",
@@ -9246,7 +10767,8 @@
         "type": "article-de-presse",
         "date": "2026-08-04"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "bertrand-pouvoir-d-achat",
@@ -9298,6 +10820,289 @@
         "type": "site-de-campagne",
         "date": "2026-03-30"
       }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "roussel-europe",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "europe",
+    "resume": "Refuser une Europe fédérale et construire des coopérations choisies entre peuples souverains.",
+    "detail": "Le candidat estime que la voix de la France se perdrait dans une Europe fédérale. Un cahier de son parti défend des coopérations différentes d’un projet à l’autre, entre pays qui restent souverains.",
+    "citation": "nous ne partageons pas le choix d'une Europe fédérale",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.pcf.fr/ue_26_discours_fr",
+        "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+        "type": "discours",
+        "date": "2026-08-26"
+      },
+      {
+        "url": "https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf",
+        "titre": "Cahier « Paix et défense nationale »",
+        "type": "programme-officiel",
+        "date": "2027-01-01"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "polony-europe",
+    "candidat_id": "natacha-polony",
+    "theme_id": "europe",
+    "resume": "Rester dans l’euro, mais défendre les intérêts français à la Banque centrale européenne et taxer le carbone des produits importés.",
+    "detail": "La candidate veut une « vision française » à la Banque centrale européenne, dans le respect des traités. Elle demande la réciprocité commerciale : les mêmes règles pour les produits importés et les produits européens.",
+    "citation": "Nous instaurerons la réciprocité commerciale",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/discours/premier-meeting",
+        "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+        "type": "discours",
+        "date": "2026-12-12"
+      },
+      {
+        "url": "https://www.npolony.fr/projet/monnaie",
+        "titre": "Une France qui retrouve sa place à la table",
+        "type": "programme-officiel",
+        "date": "2026-07-04"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les droits de douane reviendraient surtout au pays où la marchandise est vendue, et non au premier pays d’entrée.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/discours/premier-meeting",
+            "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+            "type": "discours",
+            "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les échanges entre pays européens passeraient avant les autres.",
+        "citation": "la préférence communautaire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
+            "titre": "Natacha Polony candidate : son projet pour l’agriculture",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          }
+        ]
+      }
     ]
+  },
+  {
+    "id": "le-pen-sante",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "sante",
+    "resume": "Remplacer l’aide médicale d’État par une aide limitée à l’urgence, et supprimer le visa pour soins.",
+    "detail": "Ces mesures figurent dans le contre-budget de son parti publié en octobre 2025. Il prévoit aussi de délivrer les médicaments à l’unité.",
+    "citation": "Suppression du visa pour soins",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+        "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
+        "type": "programme-officiel",
+        "date": "2025-10-23"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "barbet-europe",
+    "candidat_id": "didier-barbet",
+    "theme_id": "europe",
+    "resume": "Taxer les importations, pour protéger les emplois en France.",
+    "detail": "C’est sa priorité, dit-il sur ICI Maine. Il ne précise ni le montant ni les produits concernés.",
+    "citation": "rétablir l'équité dans les échanges internationaux",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ici.fr/emissions/l-invite-ici-maine/un-chef-d-entreprise-sarthois-est-candidat-a-l-election-presidentielle-4530277",
+        "titre": "Un chef d'entreprise de la Sarthe est candidat à l'élection présidentielle de 2027",
+        "type": "article-de-presse",
+        "date": "2026-11-30"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "barbet-institutions",
+    "candidat_id": "didier-barbet",
+    "theme_id": "institutions",
+    "resume": "Former un gouvernement d’ouverture, sans parti majoritaire.",
+    "detail": "Le candidat rappelle qu’il n’a jamais été rattaché à un parti politique.",
+    "citation": "un gouvernement d'ouverture",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ici.fr/emissions/l-invite-ici-maine/un-chef-d-entreprise-sarthois-est-candidat-a-l-election-presidentielle-4530277",
+        "titre": "Un chef d'entreprise de la Sarthe est candidat à l'élection présidentielle de 2027",
+        "type": "article-de-presse",
+        "date": "2026-11-30"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "barbet-fiscalite",
+    "candidat_id": "didier-barbet",
+    "theme_id": "fiscalite",
+    "resume": "Réserver davantage les aides économiques aux entreprises qui embauchent ou modernisent leur outil de travail.",
+    "detail": "Il veut aussi une répartition plus équitable entre l’industrie, les petites entreprises, les commerces et les artisans.",
+    "citation": "Il faut revoir la répartition des aides économiques",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/sarthe/qui-est-didier-bardet-ce-sarthois-qui-se-porte-candidat-a-l-election-presidentielle-3470378.html",
+        "titre": "Qui est Didier Barbet, ce Sarthois qui se porte candidat à l'élection présidentielle ?",
+        "type": "article-de-presse",
+        "date": "2026-12-23"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "petit-institutions",
+    "candidat_id": "philippe-petit",
+    "theme_id": "institutions",
+    "resume": "Donner plus de pouvoirs aux régions.",
+    "detail": "Il parle d’une « autonomie renforcée » pour toutes les régions. Il défend aussi l’égalité entre l’outre-mer et l’Hexagone.",
+    "citation": "autonomie renforcée",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/philippe-petit-un-militant-martiniquais-candidat-a-lelection-presidentielle-51ba515a-c4a0-11f0-a196-a9dcf76600e4",
+        "titre": "Philippe Petit, un militant martiniquais, candidat à l’élection présidentielle",
+        "type": "article-de-presse",
+        "date": "2025-11-18"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-30"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "petit-pouvoir-achat",
+    "candidat_id": "philippe-petit",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Créer un revenu minimum universel de 650 euros et baisser le Smic.",
+    "detail": "Le revenu minimum compenserait la baisse du Smic. Le candidat veut ainsi favoriser les créations d’emplois.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/philippe-petit-un-militant-martiniquais-candidat-a-lelection-presidentielle-51ba515a-c4a0-11f0-a196-a9dcf76600e4",
+        "titre": "Philippe Petit, un militant martiniquais, candidat à l’élection présidentielle",
+        "type": "article-de-presse",
+        "date": "2025-11-18"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-30"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "petit-defense",
+    "candidat_id": "philippe-petit",
+    "theme_id": "defense",
+    "resume": "Rétablir le service militaire obligatoire.",
+    "detail": "Les sources consultées ne précisent ni la durée ni l’âge concerné.",
+    "citation": "rétablissement du service militaire obligatoire",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ouest-france.fr/elections/presidentielle/philippe-petit-un-militant-martiniquais-candidat-a-lelection-presidentielle-51ba515a-c4a0-11f0-a196-a9dcf76600e4",
+        "titre": "Philippe Petit, un militant martiniquais, candidat à l’élection présidentielle",
+        "type": "article-de-presse",
+        "date": "2025-11-18"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "petit-ecologie",
+    "candidat_id": "philippe-petit",
+    "theme_id": "ecologie",
+    "resume": "Développer le transport ferroviaire.",
+    "detail": "Les sources consultées ne donnent pas de détail.",
+    "citation": "développer le transport ferroviaire",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-30"
+      }
+    ],
+    "mesures": []
+  },
+  {
+    "id": "riner-securite",
+    "candidat_id": "teddy-riner",
+    "theme_id": "securite",
+    "resume": "Renforcer les contrôles contre le trafic de drogue dans les Outre-mer, sur terre, en mer et dans les airs.",
+    "detail": "Il l’a promis en Guadeloupe le 26 décembre 2026. Il veut aussi s’attaquer à l’argent des trafiquants.",
+    "citation": "renforcer les contrôles sur terre, dans les airs et mers",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "titre": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      }
+    ],
+    "mesures": []
   }
 ]

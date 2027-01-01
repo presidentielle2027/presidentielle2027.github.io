@@ -191,12 +191,14 @@ disant la même chose) et leur `derniere_verification` mise à jour.
   upr.fr, glucks2027.fr et nousfrance.fr répondent à curl, pas au client Node.
 
 ### Refonte du 29 décembre 2026 : ce qui reste ouvert
-- **Philippe Petit** (UDEM, Martinique) et **Serge Tinland** : une seule source
-  (franceinfo, 29 décembre). Non enregistrés tant qu'une seconde rédaction ne
-  confirme pas.
+- **Philippe Petit** : ajouté le 1er janvier 2027 (franceinfo et Ouest-France).
+- **Didier Barbet** : ajouté le 1er janvier 2027 (ICI Maine, France 3, Ouest-France).
+- **Serge Tinland** : une seule rédaction (franceinfo), et son site ne s'ouvre pas.
+  Non enregistré tant qu'une seconde rédaction ne confirme pas.
 - **Jean Lassalle** : candidature confirmée par LCP et franceinfo, mais **jour de
   la déclaration inconnu** : `statut_date` reste nul.
-- **Xavier Bertrand** : il dit qu'il sera candidat, sans déclaration formelle. Les
+- **Xavier Bertrand** : il dit qu'il sera candidat (LCP, 27 août), sans déclaration
+  formelle : il l'annonce pour plus tard. Statut à revoir en janvier. Les
   pages « programme » de nousfrance.fr datent de 2021 à 2024 : **ne pas les
   reprendre**. Son programme 2027 est annoncé comme prêt (L'Opinion, 10 décembre).
 - **Marine Le Pen** : son programme 2027 n'est pas publié. Ses positions viennent
@@ -1253,7 +1255,7 @@ Deux candidatures reposent sur des déclarations antérieures à 2026 :
 
 Chaque vidéo de `data/videos.json` a été contrôlée sur YouTube : elle existe,
 elle peut être affichée sur un autre site, et sa date est connue au jour près.
-41 vidéos, 33 candidats sur 36.
+41 vidéos, 33 candidats sur 38.
 
 - **Juan Branco** : l'entretien Thinkerview est devenu privé, il est remplacé.
 - **Erwan Rohou** : le reportage de deux minutes est remplacé par un entretien.
@@ -1267,7 +1269,8 @@ elle peut être affichée sur un autre site, et sa date est connue au jour près
 - **Jean-François Legendre** : présentation par son propre mouvement.
 
 Rien de récent et de fiable pour Augustin Billetdoux, Joël Chevé et Christian
-Collovati : leur fiche reste sans vidéo.
+Collovati : leur fiche reste sans vidéo. Rien
+non plus, à ce jour, pour Didier Barbet et Philippe Petit.
 
 ## 8. Synthèses des thèmes
 
@@ -1278,11 +1281,12 @@ une position citée change, le corriger à la main. Chiffres à actualiser : pri
 
 ## 9. Retraites : pilote du 1er janvier 2027
 
-26 candidats sur 36 ont une position. Ce qui reste ouvert :
+26 candidats sur 38 ont une position. Ce qui reste ouvert :
 
 - **Aucune position trouvée** pour Delphine Batho, Augustin Billetdoux, Joël
   Chevé, Sylvain Durif, Francis Lalanne, Jean Lassalle, Jean-François Legendre,
-  Mira Markovic, Benoît Mathieu et Manolo Mlekuz. Leurs sites ont été parcourus
+  Mira Markovic, Benoît Mathieu, Manolo Mlekuz, Didier
+  Barbet et Philippe Petit. Leurs sites ont été parcourus
   (45 pages au plus par site). Génération Écologie a combattu la réforme de 2023 :
   c'est la position du parti, pas une proposition de Delphine Batho.
 - **Jean-Luc Mélenchon** : `melenchon2027.fr` refuse la lecture automatique. Ses
@@ -1299,3 +1303,30 @@ une position citée change, le corriger à la main. Chiffres à actualiser : pri
 - **Une seule source** : Asselineau, Becht, Bertrand, Branco, Collovati,
   Kazib, Labib, Mikolajczak, Philippot, Polony et Rohou.
 - **Xavier Bertrand** n'est pas officiellement candidat selon l'article cité.
+
+## 10. Europe, santé, sécurité, logement : 1er janvier 2027
+
+99 mesures ajoutées et cinq positions nouvelles (Roussel et Polony sur l’Europe, Le Pen
+sur la santé, Riner sur la sécurité, Barbet sur l’Europe). Chaque source a été ouverte, chaque citation comparée au texte.
+
+- **Marine Le Pen** : le « livret entreprise » du RN est la version de 2022, le
+  document le dit lui-même. Non utilisé. Le contre-budget 2026 (octobre 2025) est
+  signé par le groupe RN à l'Assemblée.
+- **Debout la France** : ses pages « projet » datent de 2022 mais sont modifiées
+  régulièrement. Date retenue : la dernière modification affichée par la page.
+- **Becht** : son programme parle d'une confédération de 6 à 10 pays, l'entretien
+  du 11 octobre d'un noyau de six à huit. Les deux sont gardés.
+- **Philippe Petit** : âge de 68 ans en novembre 2025 (Ouest-France).
+- **Francis Lalanne** (Europe) : seule source, un média en anglais. Non repris.
+- **Sources non ouvertes** : melenchon.fr et melenchon2027.fr refusent la lecture
+  automatique ; les copies de web.archive.org répondent « trop de demandes ».
+  Les mesures de Jean-Luc Mélenchon viennent donc surtout de LCP et Public Sénat.
+- **Candidats sans position trouvée** dans les sources ouvertes :
+  - Europe : Batho, Billetdoux, Chevé, Durif, Kazib, Labib, Lassalle, Markovic,
+    Mathieu, Mikolajczak, Mlekuz, Petit, Platret, Riner, Zemmour.
+  - Santé : Barbet, Billetdoux, Chevé, Durif, Glucksmann, Labib, Lassalle, Markovic,
+    Mathieu, Mlekuz, Petit, Platret, Riner, Rohou.
+  - Sécurité : Arthaud, Barbet, Billetdoux, Chevé, Durif, Egger, Labib, Lassalle,
+    Markovic, Mathieu, Mikolajczak, Mlekuz, Petit, Rohou.
+  - Logement : Asselineau, Barbet, Batho, Billetdoux, Chevé, Durif, Egger, Labib,
+    Lalanne, Lassalle, Markovic, Mathieu, Mlekuz, Petit, Philippot, Platret, Riner.
