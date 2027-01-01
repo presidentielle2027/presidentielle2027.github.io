@@ -1,6 +1,16 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Davantage de mesures sourcées sur la défense, les impôts, le pouvoir d'achat et les institutions ; quatre positions nouvelles ; synthèses et questionnaire relus.",
+    "fichiers": [
+      "propositions.json",
+      "themes.json",
+      "questions.json"
+    ],
+    "commit": "f75f54e2a6"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Immigration, éducation, écologie : 108 mesures complémentaires et huit positions nouvelles · objectif climat de Mélenchon corrigé (2033) · synthèses relues",
     "fichiers": [
       "propositions.json",
