@@ -7,6 +7,18 @@ import { idYoutube } from '@/lib/youtube';
 
 const LIBELLES_FORMAT = { integrale: 'Version intégrale', extrait: 'Extrait' } as const;
 
+/** « BFMTV, 18 décembre 2026 », sans le jour quand il n'est pas confirmé. */
+function origine(video: Video): string {
+  const date = formaterDate(video.date);
+  const quand =
+    video.date_precision === 'jour' ? date : `mise en ligne en ${date.split(' ').slice(1).join(' ')}`;
+  if (video.media !== null) return `${video.media}, ${quand}`;
+  return quand.charAt(0).toUpperCase() + quand.slice(1);
+}
+
+/** Émission et média, pour le titre de la fenêtre. */
+const intitule = (video: Video) => [video.emission, video.media].filter(Boolean).join(', ');
+
 /**
  * Les vidéos s'ouvrent dans la page, après un accord explicite : YouTube n'est
  * pas contacté avant. L'accord n'est pas enregistré sur l'appareil : il vaut
@@ -44,7 +56,7 @@ export default function ListeVideos({ videos }: { videos: Video[] }) {
                 <span className="sr-only">Lire la vidéo : </span>
                 <span className="block font-semibold leading-snug">{video.emission}</span>
                 <span className="block text-sm text-encre-600 dark:text-encre-400">
-                  {video.media}, {formaterDate(video.date)}
+                  {origine(video)}
                 </span>
                 {(video.format !== null ||
                   video.chaine_du_candidat ||
@@ -68,14 +80,14 @@ export default function ListeVideos({ videos }: { videos: Video[] }) {
       {ouverte && (
         <dialog
           ref={dialogue}
-          aria-label={`${ouverte.emission}, ${ouverte.media}`}
+          aria-label={intitule(ouverte)}
           onClose={() => setOuverte(null)}
           onClick={(e) => e.target === e.currentTarget && dialogue.current?.close()}
           className="m-auto w-[min(60rem,calc(100vw-1.5rem))] max-w-none overflow-hidden rounded-2xl bg-white p-0 text-encre-900 backdrop:bg-black/75 dark:bg-nuit-clair dark:text-encre-100"
         >
           <div className="flex items-center justify-between gap-3 py-2 pl-4 pr-2">
             <p className="min-w-0 text-sm font-semibold">
-              {ouverte.emission}, {ouverte.media}
+              {intitule(ouverte)}
             </p>
             <button
               type="button"
@@ -89,7 +101,7 @@ export default function ListeVideos({ videos }: { videos: Video[] }) {
             <>
               <iframe
                 src={`https://www.youtube-nocookie.com/embed/${idYoutube(ouverte.url)}?autoplay=1&playsinline=1&rel=0`}
-                title={`${ouverte.emission}, ${ouverte.media}, ${formaterDate(ouverte.date)}`}
+                title={intitule(ouverte)}
                 allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
                 allowFullScreen
                 referrerPolicy="strict-origin-when-cross-origin"

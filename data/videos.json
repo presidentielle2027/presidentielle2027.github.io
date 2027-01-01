@@ -10,7 +10,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=Cx63fVke7Gk",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "gabriel-attal-franceinfo-2026-12-09",
@@ -23,7 +24,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=4AEkESZE6pM",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "nicolas-dupont-aignan-cnews-2026-12-15",
@@ -36,7 +38,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=c5M1AxA_lK0",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "raphael-glucksmann-france-televisions-2026-12-08",
@@ -49,7 +52,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=IGCbHBdbQqk",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "marine-le-pen-bfmtv-2026-12-16",
@@ -62,7 +66,8 @@
     "format": "integrale",
     "chaine_du_candidat": true,
     "url": "https://www.youtube.com/watch?v=SZJGuH9ES-M",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "marine-le-pen-lcp-2026-12-07",
@@ -75,7 +80,8 @@
     "format": "integrale",
     "chaine_du_candidat": true,
     "url": "https://www.youtube.com/watch?v=2ZAmYT9vVQM",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "david-lisnard-tf1-2026-11-18",
@@ -88,7 +94,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=51qBUwVwGpE",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "jean-luc-melenchon-rci-guadeloupe-2026-12-16",
@@ -101,7 +108,8 @@
     "format": null,
     "chaine_du_candidat": true,
     "url": "https://www.youtube.com/watch?v=0dAzDkysT0s",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "jean-luc-melenchon-lcp-2026-12-07",
@@ -114,7 +122,8 @@
     "format": null,
     "chaine_du_candidat": true,
     "url": "https://www.youtube.com/watch?v=VsjWaVmzTDk",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "edouard-philippe-lcp-2026-12-07",
@@ -128,7 +137,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=KvWqB0xieQ0",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "bruno-retailleau-lci-2026-12-09",
@@ -141,7 +151,8 @@
     "format": null,
     "chaine_du_candidat": true,
     "url": "https://www.youtube.com/watch?v=e3ytDdNExe4",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "bruno-retailleau-bfmtv-2026-12-05",
@@ -154,7 +165,8 @@
     "format": "integrale",
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=t6IIPSo9dpM",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "teddy-riner-france-2-2026-11-29",
@@ -167,7 +179,8 @@
     "format": "extrait",
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/shorts/cbejtyqYgyE",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "fabien-roussel-tf1-2026-12-13",
@@ -180,7 +193,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=VBx_ufzl42c",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "fabien-roussel-bfmtv-et-rmc-2026-12-07",
@@ -193,7 +207,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=ULFPjZuoQCw",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "dominique-de-villepin-franceinfo-2026-12-13",
@@ -206,7 +221,8 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=O1q4G73IuRY",
-    "derniere_verification": "2027-01-01"
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
   },
   {
     "id": "eric-zemmour-tf1-2026-11-10",
@@ -219,6 +235,231 @@
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=Rflw8O9CF_A",
+    "derniere_verification": "2027-01-01",
+    "date_precision": "jour"
+  },
+  {
+    "id": "natacha-polony-bfmtv-et-le-figaro-2026-12-06",
+    "candidat_ids": [
+      "natacha-polony"
+    ],
+    "emission": "Le grand oral 2027",
+    "media": "BFMTV et Le Figaro",
+    "date": "2026-12-06",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=DceKQM0_Q_A",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "natacha-polony-bfmtv-2026-12-20",
+    "candidat_ids": [
+      "natacha-polony"
+    ],
+    "emission": "Interview",
+    "media": "BFMTV",
+    "date": "2026-12-20",
+    "date_precision": "jour",
+    "format": "integrale",
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=pVHbxEYvJR0",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "delphine-batho-franceinfo-2026-06-07",
+    "candidat_ids": [
+      "delphine-batho"
+    ],
+    "emission": "Le 8h30 franceinfo",
+    "media": "franceinfo",
+    "date": "2026-06-07",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=K8_1whQek38",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "benoit-mathieu-nfu58ezulw",
+    "candidat_ids": [
+      "benoit-mathieu"
+    ],
+    "emission": "Le Grand JT de l’éducation",
+    "media": null,
+    "date": "2026-10-19",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=NFu58EZu_Lw",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "manolo-mlekuz-3lfxo7vffzc",
+    "candidat_ids": [
+      "manolo-mlekuz"
+    ],
+    "emission": "Le Grand JT de l’éducation",
+    "media": null,
+    "date": "2026-09-24",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=3LfXo7Vffzc",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "nathalie-arthaud-dn7s5vm5tu",
+    "candidat_ids": [
+      "nathalie-arthaud"
+    ],
+    "emission": "Entretien avec Antoine Defives",
+    "media": null,
+    "date": "2026-10-07",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=dN_7S5vm5TU",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "francois-asselineau-vmp5ugixrs",
+    "candidat_ids": [
+      "francois-asselineau"
+    ],
+    "emission": "Face aux jeunes 2027",
+    "media": null,
+    "date": "2026-12-19",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=v_Mp5UgIxRs",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "florian-philippot-x9cxcbz2fwm",
+    "candidat_ids": [
+      "florian-philippot"
+    ],
+    "emission": "Entretien sans filtre",
+    "media": null,
+    "date": "2026-10-12",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=x9cxcBZ2fWM",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "juan-branco-thinkerview-2026-10-17",
+    "candidat_ids": [
+      "juan-branco"
+    ],
+    "emission": "Entretien",
+    "media": "Thinkerview",
+    "date": "2026-10-17",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=px4ou61ScA8",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "francis-lalanne-ahlizi89ncg",
+    "candidat_ids": [
+      "francis-lalanne"
+    ],
+    "emission": "Entretien sur son projet",
+    "media": null,
+    "date": "2026-09-09",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=AHlizi89Ncg",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "sylvain-durif-gtdoj47eysw",
+    "candidat_ids": [
+      "sylvain-durif"
+    ],
+    "emission": "Le grand entretien",
+    "media": null,
+    "date": "2026-10-30",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=gtdoJ47eYsw",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "selma-labib-solution-democratique-2026-09-14",
+    "candidat_ids": [
+      "selma-labib"
+    ],
+    "emission": "Interviewée par Clara Egger, autre candidate",
+    "media": "Solution démocratique",
+    "date": "2026-09-14",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=ZlAmYQsKLSU",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "olivier-becht-tpavi42fwde",
+    "candidat_ids": [
+      "olivier-becht"
+    ],
+    "emission": "Entretien sur sa candidature",
+    "media": null,
+    "date": "2026-09-24",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=tpavI42fWDE",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "clara-egger-ligne-droite-2026-04-24",
+    "candidat_ids": [
+      "clara-egger"
+    ],
+    "emission": "Entretien",
+    "media": "Ligne droite",
+    "date": "2026-04-24",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=AtPe13xCxl8",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "antoine-mikolajczak-equinoxe-2026-09-16",
+    "candidat_ids": [
+      "antoine-mikolajczak"
+    ],
+    "emission": "Podcast de présentation",
+    "media": "Équinoxe, son parti",
+    "date": "2026-09-16",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=DeBcRGKyPzQ",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "erwan-rohou-lllj0oryum",
+    "candidat_ids": [
+      "erwan-rohou"
+    ],
+    "emission": "Portrait du candidat",
+    "media": null,
+    "date": "2026-12-05",
+    "date_precision": "mois",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=LlLJ0ORY_uM",
     "derniere_verification": "2027-01-01"
   }
 ]

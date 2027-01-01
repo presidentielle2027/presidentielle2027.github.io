@@ -2,47 +2,334 @@
   {
     "id": "defense",
     "libelle": "Défense",
-    "description": "Armées, budget de la défense, dissuasion nucléaire, industrie de l'armement et engagements militaires."
+    "description": "Armées, budget de la défense, dissuasion nucléaire, industrie de l'armement et engagements militaires.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "La loi du 16 août 2026 prévoit 436 milliards d’euros pour les armées entre 2024 et 2030, soit 36 milliards de plus que la programmation de 2023. Le projet de budget 2027 y consacre 63,4 milliards, hors pensions. Selon le ministère, l’effort de défense atteindrait alors 2,4 % du PIB, pensions comprises.",
+            "La France est membre de l’OTAN et participe à son commandement intégré, la structure qui prépare et dirige les opérations communes."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Le budget. Attal vise 3 % du PIB en 2032 et 3,5 % en 2035, Villepin 3,5 % selon la croissance. Faut-il augmenter les dépenses ? Pour : {favorable:budget-defense}. Contre : {oppose:budget-defense}.",
+            "L’OTAN. Le Pen et Dupont-Aignan quitteraient le commandement intégré en restant dans l’Alliance. Mélenchon en sortirait par étapes. Faut-il quitter l’OTAN ? Pour : {favorable:otan}. Contre : {oppose:otan}. Entre les deux : {nuance:otan}.",
+            "L’Ukraine. Faut-il arrêter l’aide de la France ? Pour : {favorable:aide-ukraine}. Contre : {oppose:aide-ukraine}. Entre les deux : {nuance:aide-ukraine}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Budget de la défense pour 2027, rapport du Sénat",
+          "url": "https://www.senat.fr/rap/l26-156-39/l26-156-39_mono.html"
+        },
+        {
+          "libelle": "Projet de budget 2027, ministère des Armées",
+          "url": "https://www.defense.gouv.fr/ministere/politique-defense/loi-programmation-militaire-2024-2030/projet-loi-finances-armees-2027-lpm-annee-4"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "ecologie",
     "libelle": "Écologie",
-    "description": "Climat, énergie, biodiversité, transports et adaptation du territoire."
+    "description": "Climat, énergie, biodiversité, transports et adaptation du territoire.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "En 2025, la France a émis environ 359 millions de tonnes de gaz à effet de serre sur son territoire, selon une estimation provisoire : 2,1 % de moins qu’en 2024 et 34 % de moins qu’en 1990. Au printemps 2026, le ministère chargé de l’Écologie estimait qu’il faudrait baisser de 5 % par an jusqu’en 2030 pour tenir les engagements du pays.",
+            "Les 57 réacteurs nucléaires produisent plus des deux tiers de l’électricité. Six nouveaux sont prévus et huit autres sont en discussion."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Le nucléaire. Faut-il construire de nouveaux réacteurs ? Pour : {favorable:nouveaux-reacteurs}. Contre : {oppose:nouveaux-reacteurs}. Entre les deux : {nuance:nouveaux-reacteurs}.",
+            "L’éolien et le solaire. Faut-il accélérer leur développement ? Pour : {favorable:renouvelables}. Contre : {oppose:renouvelables}. Entre les deux : {nuance:renouvelables}.",
+            "Les moyens. Glucksmann investirait 200 milliards d’euros publics en cinq ans pour sortir des énergies fossiles. Mélenchon inscrirait une « règle verte » dans la Constitution. Batho mise sur la sobriété. Philippe consacrerait 2 milliards par an à l’adaptation au climat. Mikolajczak créerait une taxe carbone, reversée à 80 % aux ménages.",
+            "L’eau. Faut-il construire de nouvelles mégabassines pour l’agriculture ? Pour : {favorable:megabassines}. Contre : {oppose:megabassines}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Émissions de la France en 2025, service statistique du ministère",
+          "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-du-climat/fr/10-panorama-francais-des-gaz-a"
+        },
+        {
+          "libelle": "Rythme de baisse nécessaire, ministère chargé de l’Écologie",
+          "url": "https://www.ecologie.gouv.fr/presse/barometre-citepa-baisse-emissions-gaz-effet-serre-france-se-poursuit-2025-laction-0"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "education",
     "libelle": "Éducation",
-    "description": "École, collège, lycée, enseignement supérieur, recherche et formation professionnelle."
+    "description": "École, collège, lycée, enseignement supérieur, recherche et formation professionnelle.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "À la rentrée 2026, les écoles comptent 6,02 millions d’élèves, et les collèges et lycées 5,57 millions. Le nombre d’élèves diminue avec les naissances : il y en aurait près de 1,7 million de moins en 2035 qu’en 2025.",
+            "Cette baisse peut servir à alléger les classes ou à réduire le nombre de postes. Le ministère prévoyait en moyenne 21 élèves par classe dans le premier degré à la rentrée 2026."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Les salaires des enseignants. Philippe promet 20 % de plus sur le quinquennat, Polony au moins 20 %, Mélenchon environ 15 %, Glucksmann 10 à 25 % et Villepin au moins 10 %. Le Pen prévoit 3 % par an. Attal ajouterait 200 euros par mois, et Retailleau 135 à 300 euros net selon la carrière.",
+            "La taille des classes. Mélenchon vise 19 élèves en moyenne et 160 000 recrutements, Roussel 90 000 recrutements. Attal passerait sous 20 élèves en primaire.",
+            "Les examens. Dupont-Aignan et Retailleau créeraient un examen d’entrée au collège, et Lisnard un examen de fin de primaire. Zemmour en placerait un à chaque étape et, comme Philippot, mettrait fin au collège unique.",
+            "Parcoursup. Faut-il conserver la plateforme ? Pour : {favorable:parcoursup}. Contre : {oppose:parcoursup}. Entre les deux : {nuance:parcoursup}.",
+            "L’uniforme. Faut-il le rendre obligatoire ? Pour : {favorable:uniforme}. Contre : {oppose:uniforme}. Entre les deux : {nuance:uniforme}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Effectifs de la rentrée 2026, ministère de l’Éducation nationale",
+          "url": "https://www.education.gouv.fr/depp/les-notes-d-information-de-la-depp"
+        },
+        {
+          "libelle": "Projections jusqu’en 2035, Vie publique",
+          "url": "https://www.vie-publique.fr/en-bref/302765-1-676-800-eleves-en-moins-dans-le-systeme-scolaire-en-2035"
+        },
+        {
+          "libelle": "Dossier de rentrée 2026, ministère de l’Éducation nationale",
+          "url": "https://www.education.gouv.fr/sites/default/files/document/rentree-scolaire-2026-2027-l-ecole-au-coeur-519805.pdf"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "europe",
     "libelle": "Europe",
-    "description": "Union européenne, traités, élargissement, politique commerciale et souveraineté européenne."
+    "description": "Union européenne, traités, élargissement, politique commerciale et souveraineté européenne.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "L’Union européenne réunit 27 pays. Certaines décisions s’y prennent en commun, comme le commerce avec le reste du monde. D’autres, comme les impôts ou l’armée, restent surtout nationales.",
+            "La France prévoit de verser 30,9 milliards d’euros au budget européen en 2027, après près de 23 milliards en 2025. Elle a reçu 16,4 milliards d’euros de dépenses européennes en 2025, hors plan de relance. Un pays peut quitter l’Union en suivant l’article 50 du traité."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Rester ou partir. Branco et Egger laisseraient les électeurs décider par un vote. La France doit-elle quitter l’Union européenne ? Pour : {favorable:sortie-ue}. Contre : {oppose:sortie-ue}.",
+            "Le partage des pouvoirs. Faut-il en donner davantage à l’Union ? Pour : {favorable:pouvoirs-ue}. Contre : {oppose:pouvoirs-ue}.",
+            "Changer les règles. Mélenchon désobéirait aux décisions qu’il juge contraires aux intérêts des Français. Retailleau écarterait le droit européen quand il contredit la Constitution. Le Pen réduirait la contribution française. Attal créerait des « États-Unis d’Europe » avec quelques pays volontaires, et Becht une confédération de 6 à 10 pays."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Contribution de la France, Toute l’Europe",
+          "url": "https://www.touteleurope.eu/economie-et-social/budget-combien-versent-la-france-et-les-autres-pays-a-l-union-europeenne/"
+        },
+        {
+          "libelle": "Versements et retours, rapport du Sénat",
+          "url": "https://www.senat.fr/rap/l26-156-22/l26-156-221.pdf"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "fiscalite",
     "libelle": "Fiscalité",
-    "description": "Impôts, prélèvements, dépense publique, dette et équilibre budgétaire."
+    "description": "Impôts, prélèvements, dépense publique, dette et équilibre budgétaire.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "En 2025, les administrations publiques ont dépensé 152,5 milliards d’euros de plus qu’elles n’ont reçu. Ce déficit représente 5,1 % du PIB, alors que la règle européenne fixe un plafond de 3 %. Fin septembre 2026, la dette publique atteignait 119,6 % du PIB.",
+            "Depuis 2018, l’impôt sur la fortune ne porte plus que sur les biens immobiliers. Entre un parent et son enfant, l’héritage est imposé au-delà de 100 000 euros."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Le déficit. Le Pen le ramènerait sous 3 % dès 2030, avec 140 milliards d’euros d’économies d’ici 2032. Attal et Polony visent ce seuil d’ici 2032, avec 150 milliards d’économies pour Attal. Philippe vise moins de 2,5 %. Pendant cinq ans, Attal exclut toute hausse d’impôt et Philippe tout nouvel impôt.",
+            "La fortune. Faut-il rétablir un impôt sur l’ensemble du patrimoine ? Pour : {favorable:impot-fortune}. Contre : {oppose:impot-fortune}. Entre les deux : {nuance:impot-fortune}.",
+            "L’héritage. Mélenchon le plafonnerait à 12 millions d’euros. Lisnard et Zemmour supprimeraient l’impôt entre parents et enfants. Faut-il taxer davantage les très gros héritages ? Pour : {favorable:gros-heritages}. Contre : {oppose:gros-heritages}.",
+            "Les carburants. Faut-il baisser les taxes ? Pour : {favorable:taxes-carburants}. Contre : {oppose:taxes-carburants}. Entre les deux : {nuance:taxes-carburants}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Déficit public en 2025, Insee",
+          "url": "https://www.insee.fr/fr/statistiques/8997691"
+        },
+        {
+          "libelle": "Dette publique au troisième trimestre 2026, Insee",
+          "url": "https://www.insee.fr/fr/statistiques/9203481"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "immigration",
     "libelle": "Immigration",
-    "description": "Entrées et séjour des étrangers, asile, nationalité, éloignements et accords migratoires."
+    "description": "Entrées et séjour des étrangers, asile, nationalité, éloignements et accords migratoires.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "En 2025, la France a délivré environ 377 000 premiers titres de séjour à des ressortissants de pays extérieurs à l’Union européenne, 9 % de plus qu’en 2024. Les études sont le premier motif (117 000), devant la famille (91 000), les raisons humanitaires (88 000) et le travail (51 000).",
+            "Les premières demandes d’asile ont reculé d’environ 10 %, à près de 116 500. Fin 2025, près de 4,5 millions d’étrangers avaient un titre de séjour en cours de validité."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "L’immigration légale. Philippe la diviserait par deux, et Lisnard la choisirait par quotas. Attal créerait un système à points. Faut-il la réduire ? Pour : {favorable:immigration-legale}. Contre : {oppose:immigration-legale}. Entre les deux : {nuance:immigration-legale}.",
+            "Les travailleurs sans papiers. Glucksmann en régulariserait environ 300 000. Faut-il régulariser largement ? Pour : {favorable:regularisation}. Contre : {oppose:regularisation}.",
+            "Le droit du sol. Faut-il le supprimer ? Pour : {favorable:droit-du-sol}. Contre : {oppose:droit-du-sol}. Entre les deux : {nuance:droit-du-sol}.",
+            "Le référendum. Le Pen, Lisnard, Retailleau et Zemmour en organiseraient un sur l’immigration, et Dupont-Aignan sur le droit du sol. Glucksmann réunirait plutôt une convention citoyenne."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Titres de séjour et immigration, Insee",
+          "url": "https://www.insee.fr/fr/statistiques/8996938?sommaire=8996963"
+        },
+        {
+          "libelle": "Demandes d’asile en 2025, ministère de l’Intérieur",
+          "url": "https://www.immigration.interieur.gouv.fr/Info-ressources/Etudes-et-statistiques/Les-chiffres-de-l-immigration-en-France/Asile"
+        },
+        {
+          "libelle": "Chiffres de l’année 2025, ministère de l’Intérieur",
+          "url": "https://www.immigration.interieur.gouv.fr/actualites/communiques/publication-des-chiffres-provisoires-de-limmigration-pour-lannee-2025"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "institutions",
     "libelle": "Institutions",
-    "description": "Constitution, référendum, mode de scrutin, décentralisation et fonctionnement des pouvoirs publics."
+    "description": "Constitution, référendum, mode de scrutin, décentralisation et fonctionnement des pouvoirs publics.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La règle aujourd’hui",
+          "texte": [
+            "La Ve République date de 1958. Le président est élu pour cinq ans et ne peut pas faire plus de deux mandats de suite.",
+            "Les citoyens ne peuvent pas déclencher seuls un référendum national. Le référendum d’initiative partagée demande l’accord d’un cinquième des parlementaires et le soutien d’un dixième des électeurs. Pour réviser la Constitution, l’Assemblée et le Sénat doivent voter le même texte, qui passe ensuite par un référendum ou par un vote des trois cinquièmes du Parlement."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Changer de République. Faut-il passer à une VIe République ? Pour : {favorable:sixieme-republique}. Contre : {oppose:sixieme-republique}. Entre les deux : {nuance:sixieme-republique}.",
+            "Le référendum à la demande des citoyens. Il faudrait 500 000 signatures pour Polony, 700 000 pour Egger et 2 millions pour Le Pen. Asselineau, Becht, Branco, Dupont-Aignan, Lalanne, Legendre, Lisnard, Mélenchon, Philippot, Rohou et Villepin y sont aussi favorables. Attal et Philippe organiseraient des consultations chaque année.",
+            "Le mandat du président. Le Pen et Lisnard reviendraient à sept ans, renouvelables une fois pour Lisnard. Bertrand le limiterait à un seul mandat.",
+            "L’administration. Faut-il réduire le nombre d’agents publics ? Pour : {favorable:postes-publics}. Contre : {oppose:postes-publics}. Entre les deux : {nuance:postes-publics}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Référendum d’initiative partagée, Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr/dossier-referendum-d-initiative-partagee-rip"
+        },
+        {
+          "libelle": "Référendums et révision de la Constitution, Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr/la-constitution/la-souverainete-nationale"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "logement",
     "libelle": "Logement",
-    "description": "Construction, logement social, encadrement des loyers, accession à la propriété et hébergement d'urgence."
+    "description": "Construction, logement social, encadrement des loyers, accession à la propriété et hébergement d'urgence.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "En 2025, 269 700 logements ont été mis en chantier. C’est 3,2 % de plus qu’en 2024, mais le niveau reste très bas après deux années de forte baisse.",
+            "Fin 2025, près de 2,9 millions de ménages attendaient un logement social, pour 394 000 attributions dans l’année. Le parc social représente 18 % des résidences principales. La loi SRU demande à de nombreuses communes d’en compter 20 ou 25 %."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "La construction. Par an, Villepin vise 500 000 logements, Glucksmann 420 000, Dupont-Aignan 400 000 et Mélenchon 400 000 logements abordables. Roussel en promet 2 millions en cinq ans, et Philippe 4 millions en dix ans.",
+            "Les loyers. Faut-il les encadrer là où ils sont très élevés ? Pour : {favorable:encadrement-loyers}. Contre : {oppose:encadrement-loyers}. Entre les deux : {nuance:encadrement-loyers}.",
+            "Le logement social. Faut-il supprimer la part minimale imposée aux communes ? Pour : {favorable:quotas-hlm}. Contre : {oppose:quotas-hlm}. Entre les deux : {nuance:quotas-hlm}.",
+            "Faut-il attribuer les logements sociaux en priorité aux Français ? Pour : {favorable:priorite-hlm}. Contre : {oppose:priorite-hlm}.",
+            "L’énergie. Faut-il interdire la location des logements qui en consomment le plus ? Pour : {favorable:logements-energivores}. Contre : {oppose:logements-energivores}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Construction en 2025, rapport du compte du logement",
+          "url": "https://statistiques.developpement-durable.gouv.fr/media/9740/download?inline="
+        },
+        {
+          "libelle": "Demandes de logement social fin 2025, Union sociale pour l’habitat",
+          "url": "https://www.union-habitat.org/centre-de-ressources/economie-financement/la-demande-et-les-attributions-de-logement-social-fin-0"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "pouvoir-d-achat",
     "libelle": "Pouvoir d'achat",
-    "description": "Salaires, SMIC, prix de l'énergie et de l'alimentation, prestations sociales et minima sociaux."
+    "description": "Salaires, SMIC, prix de l'énergie et de l'alimentation, prestations sociales et minima sociaux.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "Depuis le 1er décembre 2026, le SMIC est de 1 501,94 euros net par mois pour un temps plein, soit 1 897,35 euros brut. Il suit automatiquement la hausse des prix, et l’État peut décider d’aller au-delà.",
+            "L’écart entre brut et net vient des cotisations et de la CSG, qui financent surtout la protection sociale. C’est pourquoi plusieurs candidats veulent relever le salaire net en changeant ces prélèvements."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Le montant du SMIC. Par mois et en net, Arthaud propose 2 200 euros, Kazib et Labib 2 000, Mélenchon 1 700 et Dupont-Aignan 1 600. Roussel propose 2 200 euros brut.",
+            "Faut-il augmenter le SMIC plus vite que les prix ? Pour : {favorable:smic}. Contre : {oppose:smic}. Entre les deux : {nuance:smic}.",
+            "Le salaire net. Glucksmann et Lisnard baisseraient la CSG des actifs, et Zemmour la supprimerait. Polony et Villepin remplaceraient une partie des cotisations par la CSG. Philippe compte sur des économies sur les retraites, le chômage et les arrêts maladie.",
+            "Le temps de travail. Faut-il supprimer la durée légale de 35 heures ? Pour : {favorable:temps-travail}. Contre : {oppose:temps-travail}. Entre les deux : {nuance:temps-travail}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Montant du SMIC, Service-Public",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
+        },
+        {
+          "libelle": "Ce qui change en 2027, ministère du Travail",
+          "url": "https://travail-emploi.gouv.fr/ce-qui-change-en-2027-pour-le-travail-et-lemploi"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "retraites",
@@ -67,7 +354,7 @@
           "titre": "Ce qui sépare les candidats",
           "texte": [
             "L’âge de départ. Arthaud, Kazib, Mélenchon et Roussel visent 60 ans, Le Pen entre 60 et 62 ans selon l’âge d’entrée dans la vie active, Glucksmann une base à 62 ans. Dupont-Aignan garde les règles actuelles. Retailleau fixe un minimum de 63 ans et le taux plein à 65 ans. Lisnard, Philippe et Zemmour vont jusqu’à 65 ans. Collovati, et à terme Attal, suppriment l’âge légal au profit de la durée cotisée.",
-            "La capitalisation, c’est-à-dire placer une partie des cotisations pour financer sa propre pension. Attal, Becht, Bertrand, Collovati, Dupont-Aignan, Le Pen, Lisnard, Philippe, Retailleau, Villepin et Zemmour y sont favorables, sous des formes différentes. Glucksmann, Labib et Mélenchon s’y opposent.",
+            "La capitalisation, c’est-à-dire placer une partie des cotisations pour financer sa propre pension. Les formes proposées varient. Faut-il en ajouter une part ? Pour : {favorable:capitalisation}. Contre : {oppose:capitalisation}. Entre les deux : {nuance:capitalisation}.",
             "Le niveau des pensions. Arthaud vise un minimum de 2 000 euros, Mélenchon le SMIC pour une carrière complète. Labib propose 400 euros de plus par mois. Polony cesserait d’indexer sur les prix les pensions supérieures à 2 500 euros."
           ]
         }
@@ -96,11 +383,70 @@
   {
     "id": "sante",
     "libelle": "Santé",
-    "description": "Hôpital, accès aux soins, déserts médicaux, assurance maladie et santé mentale."
+    "description": "Hôpital, accès aux soins, déserts médicaux, assurance maladie et santé mentale.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "Les dépenses de santé représentent 11,8 % du PIB en 2025. Les administrations publiques, surtout la Sécurité sociale, en paient 77,4 %. Le reste revient aux complémentaires et aux ménages.",
+            "En 2025, un peu plus de 6 millions d’assurés adultes n’avaient pas de médecin traitant, selon la Cour des comptes."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Les déserts médicaux. Batho, Mélenchon et Mikolajczak encadreraient l’installation des médecins. Polony imposerait trois ans de service aux nouveaux médecins de certaines spécialités, et Philippe une semaine par an à chaque médecin. Lisnard garderait la liberté d’installation. Retailleau et Zemmour feraient appel aux médecins retraités.",
+            "Le financement. Roussel rembourserait les soins à 100 %, et Branco créerait une Sécurité sociale unique à la place des mutuelles. Villepin plafonnerait ce qui reste à payer selon le revenu. Lisnard mettrait l’assurance maladie en concurrence. Legendre réduirait les remboursements.",
+            "L’aide médicale d’État, qui couvre les soins d’étrangers sans papiers. Faut-il la supprimer ? Pour : {favorable:aide-medicale-etat}. Contre : {oppose:aide-medicale-etat}.",
+            "L’aide à mourir. Faut-il conserver la loi adoptée en juillet 2026 ? Pour : {favorable:aide-a-mourir}. Contre : {oppose:aide-a-mourir}. Entre les deux : {nuance:aide-a-mourir}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Dépenses de santé en 2025, Drees",
+          "url": "https://www.vie-publique.fr/files/rapport/pdf/304836.pdf"
+        },
+        {
+          "libelle": "Le dispositif du médecin traitant, Cour des comptes",
+          "url": "https://www.ccomptes.fr/sites/default/files/2026-09/20260930-Dispositif-du-medecin-traitant.pdf"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "securite",
     "libelle": "Sécurité",
-    "description": "Police, justice pénale, prisons, narcotrafic et sécurité du quotidien."
+    "description": "Police, justice pénale, prisons, narcotrafic et sécurité du quotidien.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La situation aujourd’hui",
+          "texte": [
+            "Au 1er décembre 2026, les prisons comptaient 91 606 détenus pour 63 481 places, selon le ministère de la Justice. Le nombre de détenus a augmenté de 6,2 % en un an.",
+            "Un mineur encourt en principe la moitié de la peine prévue pour un adulte. Un juge peut écarter cette règle à partir de 16 ans."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "Les peines minimales. Dupont-Aignan, Le Pen, Lisnard, Philippe, Philippot, Polony, Retailleau et Zemmour veulent en créer ou en rétablir pour certaines infractions.",
+            "Les prisons. Zemmour construirait 100 000 places, Dupont-Aignan 40 000 et Le Pen 30 000. Villepin créerait 15 000 places éducatives fermées pour les primo-délinquants.",
+            "La police. Branco, Mélenchon, Philippot et Roussel veulent une police de proximité. Roussel recruterait 60 000 agents dans la police, la gendarmerie et les douanes. Kazib dissoudrait les corps spéciaux.",
+            "Les mineurs. Faut-il qu’ils puissent être punis plus souvent comme des adultes ? Pour : {favorable:justice-mineurs}. Contre : {oppose:justice-mineurs}. Entre les deux : {nuance:justice-mineurs}.",
+            "Le cannabis. Faut-il le légaliser ? Pour : {favorable:cannabis}. Contre : {oppose:cannabis}."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Détenus et places de prison au 1er décembre 2026, Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/prison/avec-91-606-detenus-les-prisons-francaises-atteignent-un-nouveau-record-de-surpopulation-95d0cf4e-0555-11f2-a857-f1736a6d7287"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   }
 ]

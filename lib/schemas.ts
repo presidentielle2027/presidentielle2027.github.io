@@ -695,9 +695,12 @@ export const Video = z
     /** Plusieurs candidats quand l'émission les reçoit tour à tour. */
     candidat_ids: z.array(Slug).min(1),
     emission: z.string().min(3),
-    media: z.string().min(2),
-    /** Date de l'entretien. */
+    /** null quand le média n'a pas été identifié. */
+    media: z.string().min(2).nullable(),
+    /** Date de l'entretien, ou de mise en ligne quand seul le mois est établi. */
     date: DateISO,
+    /** « mois » : le jour n'est pas confirmé, il n'est donc pas affiché. */
+    date_precision: z.enum(['jour', 'mois']),
     /** null quand la source ne dit pas si l'entretien est complet. */
     format: z.enum(['integrale', 'extrait']).nullable(),
     /** Vrai si la vidéo est hébergée par le candidat et non par le média. */

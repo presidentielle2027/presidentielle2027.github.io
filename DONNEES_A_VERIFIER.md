@@ -1241,12 +1241,26 @@ Deux candidatures reposent sur des déclarations antérieures à 2026 :
 
 ## 7. Vidéos : premier relevé du 1er janvier 2027
 
-Les 17 vidéos de `data/videos.json` ont été relevées dans des résultats de
+Les 33 vidéos de `data/videos.json` ont été relevées dans des résultats de
 recherche, sans pouvoir ouvrir YouTube. À contrôler en les ouvrant :
 
-- que chaque lien fonctionne, et que l'émission et la date sont exactes ;
-- `chaine_du_candidat`, déduit du texte de description ;
+- que chaque vidéo se lance, et que l'émission et la date sont exactes ;
+- `media: null` : le média n'a pas été identifié ;
+- `date_precision: mois` : date déduite de l'ancienneté de la vidéo, jour inconnu ;
+- `chaine_du_candidat`, déduit du texte de description. Celle de Francis
+  Lalanne est à vérifier : la description renvoie vers son site de campagne ;
 - **CNEWS** pour « Objectif Élysée 2027 » (Dupont-Aignan), déduit de l'animatrice ;
-- **LCP** pour « Face à la presse présidentielle », diffusé aussi par Public Sénat.
+- **LCP** pour « Face à la presse présidentielle », diffusé aussi par Public Sénat ;
+- **Erwan Rohou** : portrait, peut-être sans interview. **Antoine Mikolajczak** :
+  podcast de son parti, peut-être sans image.
 
-Seuls douze candidats ont été cherchés. Les autres restent à relever.
+Aucune vidéo récente et exploitable trouvée pour Xavier Bertrand, Augustin
+Billetdoux, Joël Chevé, Christian Collovati, Anasse Kazib, Jean Lassalle,
+Jean-François Legendre, Mira Markovic et Gilles Platret.
+
+## 8. Synthèses des thèmes
+
+Les listes « Pour » et « Contre » viennent de `data/questions.json` et se
+mettent à jour seules. Le reste du texte de `data/themes.json` est rédigé : quand
+une position citée change, le corriger à la main. Chiffres à actualiser : prisons
+(chaque mois), dette (chaque trimestre), SMIC, budget 2027 une fois adopté.

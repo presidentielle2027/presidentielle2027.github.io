@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { idYoutube } from '@/lib/youtube';
-import { candidats, getCandidat, getTheme, questions, videos, videosDuCandidat } from '@/lib/data';
+import { candidats, propositionsDuCandidat, themes, videos, videosDuCandidat } from '@/lib/data';
+import { enLice } from '@/lib/schemas';
+import { completerSynthese } from '@/lib/synthese-theme';
 
 describe('vidéos', () => {
   it('ne pointent que vers YouTube et ne sont pas datées du futur', () => {
@@ -16,22 +18,23 @@ describe('vidéos', () => {
   });
 });
 
-describe('synthèse retraites', () => {
-  /* Le texte nomme des candidats : il doit suivre le questionnaire quand celui-ci change. */
-  it('range les candidats sur la capitalisation comme le questionnaire', () => {
-    const texte = getTheme('retraites')!
-      .synthese!.blocs.flatMap((b) => b.texte)
-      .find((t) => t.startsWith('La capitalisation'))!;
-    const [pour, contre] = texte.split('y sont favorables');
-    const noms = (t: string) =>
-      candidats.filter((c) => t.includes(c.nom.replace(/^de /, ''))).map((c) => c.id).sort();
-    const avis = (a: string) =>
-      questions
-        .find((q) => q.id === 'capitalisation')!
-        .positions.filter((p) => p.avis === a && getCandidat(p.candidat_id))
-        .map((p) => p.candidat_id)
-        .sort();
-    expect(noms(pour)).toEqual(avis('favorable'));
-    expect(noms(contre)).toEqual(avis('oppose'));
+describe('synthèses des thèmes', () => {
+  it('existent pour chaque thème, et leurs marques sont toutes remplacées', () => {
+    for (const theme of themes) {
+      expect(theme.synthese, theme.id).toBeDefined();
+      for (const texte of theme.synthese!.blocs.flatMap((b) => b.texte))
+        expect(completerSynthese(texte)).not.toMatch(/[{}]/);
+    }
+  });
+
+  /* Un candidat nommé en toutes lettres doit encore concourir et avoir une position sur le thème. */
+  it('ne nomment que des candidats en lice dont la position est relevée', () => {
+    for (const theme of themes)
+      for (const texte of theme.synthese!.blocs.flatMap((b) => b.texte))
+        for (const c of candidats)
+          if (new RegExp(`(^|[^\\p{L}-])${c.nom.replace(/^de /, '')}(?![\\p{L}-])`, 'u').test(texte)) {
+            expect(enLice(c.statut), `${theme.id} : ${c.nom}`).toBe(true);
+            expect(propositionsDuCandidat(c.id, theme.id).length, `${theme.id} : ${c.nom}`).toBeGreaterThan(0);
+          }
   });
 });
