@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Adresse d’une source corrigée pour trois candidatures retirées.",
+    "fichiers": [
+      "data/candidats.json"
+    ],
+    "commit": "589ee2e18d"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Questionnaire : quatre réponses de Jean-Luc Mélenchon citent désormais son programme, et non plus l’accord entre partis.",
     "fichiers": [
       "data/questions.json"
