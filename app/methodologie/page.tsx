@@ -306,7 +306,7 @@ export default function PageMethodologie() {
         </h2>
         <p className="max-w-2xl text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Les portraits viennent de Wikimedia Commons, qui n’héberge que des fichiers librement
-          réutilisables, et pour un candidat d’une vidéo YouTube sous licence Creative Commons. Chacun est repris avec son auteur et sa licence, comme toute autre
+          réutilisables, sauf deux : l’un vient d’une vidéo YouTube sous licence Creative Commons, l’autre du site du candidat, qui autorise la reproduction. Chacun est repris avec son auteur et sa licence, comme toute autre
           source du site. Les {statistiques.candidats - candidats.filter((c) => c.photo !== null).length}{' '}
           candidats pour lesquels aucune image libre n’existe conservent un monogramme.
         </p>
