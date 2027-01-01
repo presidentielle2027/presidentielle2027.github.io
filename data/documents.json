@@ -91,178 +91,6 @@
     "format": "pdf"
   },
   {
-    "id": "philippot-projet-pour-la-france",
-    "candidat_id": "florian-philippot",
-    "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-    "nature": "programme",
-    "publie_par": "parti",
-    "editeur": "Les Patriotes",
-    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-    "page_source": "https://les-patriotes.fr/projet-pour-la-france/",
-    "pages": 19,
-    "poids_ko": 753,
-    "date_document": "2026-09-24",
-    "origine_date": "metadonnees-pdf",
-    "themes": [],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-competitivite-pouvoir-d-achat",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Compétitivité et pouvoir d'achat",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 40,
-    "poids_ko": 7781,
-    "date_document": "2026-01-09",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "pouvoir-d-achat",
-      "fiscalite"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-produire-plus",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Produire plus pour vivre mieux",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 40,
-    "poids_ko": 13648,
-    "date_document": "2026-02-18",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "pouvoir-d-achat"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-agriculture",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Réarmer notre agriculture",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 40,
-    "poids_ko": 26242,
-    "date_document": "2026-03-03",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "ecologie"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-famille",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Retrouver une vraie politique familiale",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 24,
-    "poids_ko": 12552,
-    "date_document": "2026-04-28",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "pouvoir-d-achat"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-electricite",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Baisser la facture d'électricité des Français",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 40,
-    "poids_ko": 37026,
-    "date_document": "2026-05-06",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "ecologie",
-      "pouvoir-d-achat"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-logement",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Se loger mieux et moins cher",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 48,
-    "poids_ko": 31310,
-    "date_document": "2026-05-28",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "logement"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-intelligence-artificielle",
-    "candidat_id": "bruno-retailleau",
-    "titre": "L'IA au service des Français",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 56,
-    "poids_ko": 7082,
-    "date_document": "2026-07-07",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "defense",
-      "institutions"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
-    "id": "retailleau-ecole",
-    "candidat_id": "bruno-retailleau",
-    "titre": "Pour une école de la transmission, de l'égalité des chances, de l'autorité et de la liberté",
-    "nature": "livret-thematique",
-    "publie_par": "parti",
-    "editeur": "Les Républicains",
-    "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
-    "page_source": "https://republicains.fr/nos-propositions/",
-    "pages": 36,
-    "poids_ko": 5948,
-    "date_document": "2026-08-31",
-    "origine_date": "metadonnees-pdf",
-    "themes": [
-      "education"
-    ],
-    "derniere_verification": "2026-10-11",
-    "format": "pdf"
-  },
-  {
     "id": "roussel-plan-jeunesse",
     "candidat_id": "fabien-roussel",
     "titre": "Plan Jeunesse 2027-2032",
@@ -318,7 +146,7 @@
   {
     "id": "dupont-aignan-projet",
     "candidat_id": "nicolas-dupont-aignan",
-    "titre": "Le projet de Debout la France, par thèmes",
+    "titre": "Le projet de Nicolas Dupont-Aignan, par thèmes",
     "nature": "programme",
     "format": "page",
     "publie_par": "parti",
@@ -690,5 +518,22 @@
     ],
     "derniere_verification": "2026-12-30",
     "format": "pdf"
+  },
+  {
+    "id": "retailleau-projet",
+    "candidat_id": "bruno-retailleau",
+    "titre": "Le projet de Bruno Retailleau, par thèmes",
+    "nature": "programme",
+    "format": "page",
+    "publie_par": "candidat",
+    "editeur": "Site de campagne de Bruno Retailleau",
+    "url": "https://www.avecretailleau.fr/projet",
+    "page_source": null,
+    "pages": null,
+    "poids_ko": null,
+    "date_document": null,
+    "origine_date": null,
+    "themes": [],
+    "derniere_verification": "2027-01-01"
   }
 ]

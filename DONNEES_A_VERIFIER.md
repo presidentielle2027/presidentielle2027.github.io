@@ -1410,8 +1410,7 @@ Riner (santé, Europe, défense), Platret, Legendre et Batho (pouvoir d'achat), 
   Seules celles utiles à un candidat en lice ont été ouvertes.
 - **Lecture** : 134 pages ouvertes. Les pages longues ont été lues par passages, pas
   toujours en entier. Chaque citation est vérifiée mot pour mot dans la source.
-- **Sources de parti** : plusieurs mesures viennent du parti du candidat (Place publique,
-  LR, RN, Génération Écologie, Équinoxe, Parti animaliste). À confirmer par le candidat.
+- **Sources de parti** : retirées ou remplacées le même jour, voir la section 15.
 - **Non utilisés** : Europe 1, JDD, melenchon2027.fr (lecture impossible), immomatin
   (page vide), programmes de 2022.
 - **Teddy Riner et l'Ukraine** : il critique l'envoi de soldats, pas l'aide en général.
@@ -1419,3 +1418,36 @@ Riner (santé, Europe, défense), Platret, Legendre et Batho (pouvoir d'achat), 
 - **Olivier Becht et les carburants** : il juge une baisse de taxe possible, mais coûteuse.
   Aucune réponse au questionnaire n'en est déduite.
 - **Serge Tinland** : suivi par Poliscope, toujours une seule rédaction. En attente.
+
+## 15. Mesures de parti retirées : 1er janvier 2027
+
+Règle : une mesure n'est gardée que si le candidat la dit, la signe, ou la présente
+dans son programme présidentiel de 2027. Les pages de parti encore citées sont listées
+dans `data/pages-verifiees.json`.
+
+- **Florian Philippot** : le livret « Grandes orientations » est celui des Patriotes.
+  Tout est repris de son discours d'Arras du 12 septembre 2026, lu dans les sous-titres
+  automatiques. Rien trouvé de sa part sur les retraites, le nucléaire civil et la
+  justice des mineurs. La partie lue au nom de Philippe de Villiers n'est pas utilisée.
+- **Mira Markovic** : tout est repris de son discours du 14 novembre 2026. Rien trouvé
+  de sa part sur l'Europe ni sur le Nutri-Score.
+- **Antoine Mikolajczak** : défense et sécurité retirées, absentes de son programme.
+- **Delphine Batho** : fiscalité, radiologues, Mercosur et aide à l'Ukraine retirés.
+- **Raphaël Glucksmann** : fiche santé retirée (texte de Place publique), et trois
+  mesures sur l'immigration. À compléter dès qu'il s'exprime sur la santé.
+- **Bruno Retailleau** : livrets LR retirés ; logement et pouvoir d'achat repris de son
+  site de campagne et de ses tribunes signées.
+- **Marine Le Pen** : mesures du contre-budget 2026 du RN retirées. Santé et école
+  reprises de ses propos dans la presse. Rien trouvé de sa part sur la suppression de
+  l'AME pour 2027.
+- **Fabien Roussel** : pôle public du médicament, traité sur les armes nucléaires et
+  revenu étudiant retirés.
+- **Anasse Kazib** : assemblée unique et bases militaires retirées (texte de rédaction).
+- **François Asselineau** : page « Le Frexit » retirée (non datée, 34 milliards d'euros).
+- **Nicolas Dupont-Aignan** : pages retraites (février 2024) et énergie (octobre 2025)
+  retirées, antérieures à son projet 2027. Les autres pages sont celles que son site de
+  campagne présente comme son projet.
+- **Gabriel Attal et l'OTAN** : la phrase venait d'un comparateur édité par Renaissance.
+  Réponse retirée, aucune phrase de sa part trouvée.
+- **Erwan Rohou** : le « Projet 2027 » est celui de son mouvement, présenté dans la
+  rubrique de sa candidature. Gardé comme programme présidentiel, à confirmer par lui.

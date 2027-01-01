@@ -578,19 +578,6 @@
         ]
       },
       {
-        "resume": "Les règles de calcul resteraient différentes : les 25 meilleures années dans le privé, les six derniers mois dans le public.",
-        "citation": null,
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://acteurspublics.fr/articles/reforme-des-retraites-le-rn-nenvisage-pas-de-convergence-entre-les-regles-de-calcul-du-prive-et-de-la-fonction-publique",
-            "titre": "Réforme des retraites : le RN n’envisage pas de convergence entre les règles de calcul du privé et de la fonction publique",
-            "type": "article-de-presse",
-            "date": "2026-11-17"
-          }
-        ]
-      },
-      {
         "resume": "La majoration de pension des mères de trois enfants ou plus passerait à 12 %. Le taux plein à 67 ans serait conservé.",
         "citation": null,
         "ancienne": false,
@@ -1004,8 +991,8 @@
     "id": "dupont-aignan-retraites",
     "candidat_id": "nicolas-dupont-aignan",
     "theme_id": "retraites",
-    "resume": "Maintien de l'âge de départ et de la durée de cotisation aux niveaux actuels, indexation des pensions au moins sur l'inflation, et capital public de 10 000 euros versé à chaque nouveau-né sur un livret d'épargne-retraite.",
-    "detail": "Son projet fixe l’âge de départ à 62 ans et 9 mois, son niveau actuel. Les pensions suivraient au moins les prix. L’État verserait 10 000 euros à chaque nouveau-né français, bloqués jusqu’à la retraite : il compte financer cette mesure avec les économies attendues d’une sortie de l’Union européenne. Les pensions de réversion seraient protégées. Les étrangers devraient avoir cotisé dix ans pour toucher le minimum vieillesse.",
+    "resume": "Garder l’âge de départ actuel, 62 ans et 9 mois, et verser 10 000 euros à chaque nouveau-né français pour sa retraite.",
+    "detail": "La somme serait bloquée jusqu’à la retraite. Il compte la financer avec les économies attendues d’une sortie de l’Union européenne. Les pensions suivraient les prix.",
     "citation": "Ces 15 milliards d'économie, je vais les redistribuer en réduisant la dette et en donnant un capital de 10 000 euros à tous les nouveau-nés français pour un livret d'épargne-retraite",
     "nature": "declaration_publique",
     "indicateurs": [
@@ -1030,12 +1017,6 @@
         "titre": "Économie et finances",
         "type": "programme-officiel",
         "date": "2026-12-15"
-      },
-      {
-        "url": "https://www.debout-la-france.fr/projet/retraites/",
-        "titre": "Retraites - Le projet de Debout la France",
-        "type": "site-de-parti",
-        "date": "2026-10-10"
       },
       {
         "url": "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html",
@@ -1754,47 +1735,7 @@
         "date": "2026-10-09"
       }
     ],
-    "mesures": [
-      {
-        "resume": "Son parti veut des voies légales pour venir travailler, avec des accords entre pays.",
-        "citation": "Créer des voies légales et sécurisées d’immigration de travail",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://place-publique.eu/posts/1PnqqJt9E3HINlmytLrCdh/immigration-cessons-de-mentir-aux-francais",
-            "titre": "Immigration : cessons de mentir aux Français",
-            "type": "site-de-parti",
-            "date": "2026-02-18"
-          }
-        ]
-      },
-      {
-        "resume": "Selon son parti, les ordres de quitter la France seraient appliqués, mais sans objectif chiffré.",
-        "citation": "Mettre fin au système de la politique du chiffre sur les OQTF, et appliquer celles délivrées",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://place-publique.eu/posts/1PnqqJt9E3HINlmytLrCdh/immigration-cessons-de-mentir-aux-francais",
-            "titre": "Immigration : cessons de mentir aux Français",
-            "type": "site-de-parti",
-            "date": "2026-02-18"
-          }
-        ]
-      },
-      {
-        "resume": "Son parti veut un seul lieu d’accueil pour informer les nouveaux arrivants de leurs droits.",
-        "citation": "Mettre en place des guichets uniques pour les primo-arrivants",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://place-publique.eu/posts/1PnqqJt9E3HINlmytLrCdh/immigration-cessons-de-mentir-aux-francais",
-            "titre": "Immigration : cessons de mentir aux Français",
-            "type": "site-de-parti",
-            "date": "2026-02-18"
-          }
-        ]
-      }
-    ]
+    "mesures": []
   },
   {
     "id": "tondelier-pouvoir-d-achat",
@@ -2453,7 +2394,7 @@
     "candidat_id": "marine-tondelier",
     "theme_id": "ecologie",
     "resume": "Préparation d'un « nouveau régime climatique » par une réunion des responsables politiques, et instauration d'un congé climatique.",
-    "detail": "Après l'été 2026, le plus chaud jamais enregistré en France, la candidate a exhorté le Premier ministre à réunir les responsables politiques pour préparer « le nouveau régime climatique », et proposé l'instauration d'un congé climatique. Son entourage indique n'avoir pas modifié le programme, « construit autour de l'urgence écologique bien avant l'été apocalyptique que nous venons de vivre ». Lors des journées d'été du parti à Grenoble, le 21 août 2026, elle a fait de l'écologie la « mère de toutes les batailles » et dénoncé un « surendettement climatique » qui fait vivre « à crédit sur la planète », en liant la question à l'endettement des ménages dépendants des énergies fossiles. Plusieurs figures du parti souhaitent déplacer l'accent vers l'adaptation plutôt que la seule atténuation, et revendiquent une écologie politique d'abord européenne.",
+    "detail": "Après l'été 2026, le plus chaud jamais enregistré en France, la candidate a exhorté le Premier ministre à réunir les responsables politiques pour préparer « le nouveau régime climatique », et proposé l'instauration d'un congé climatique. Son entourage indique n'avoir pas modifié le programme, « construit autour de l'urgence écologique bien avant l'été apocalyptique que nous venons de vivre ». Lors des journées d'été du parti à Grenoble, le 21 août 2026, elle a fait de l'écologie la « mère de toutes les batailles » et dénoncé un « surendettement climatique » qui fait vivre « à crédit sur la planète », en liant la question à l'endettement des ménages dépendants des énergies fossiles.",
     "citation": "Nous n'avons pas modifié notre programme car il a été construit autour de l'urgence écologique bien avant l'été apocalyptique que nous venons de vivre.",
     "nature": "declaration_publique",
     "indicateurs": [],
@@ -3147,8 +3088,8 @@
     "id": "le-pen-education",
     "candidat_id": "marine-le-pen",
     "theme_id": "education",
-    "resume": "Rétablissement de l'autorité, renfort de l'histoire et du « récit national », retour de l'uniforme au primaire et au collège, réforme du baccalauréat avec retour des séries, et revalorisation du salaire des professeurs de 3 % par an.",
-    "detail": "Le programme présidentiel de la candidate n'était pas encore publié dans son intégralité au 6 octobre 2026 ; les contours de sa politique éducative se dessinent à partir des propositions portées par son parti aux élections législatives de 2024 et de ses interventions télévisées. Le rétablissement de l'autorité est présenté comme le point d'orgue du programme, avec le renfort de la place de l'histoire et du « récit national », une réforme du baccalauréat avec le retour des séries, le retour de l'uniforme au primaire et au collège, un recentrage du primaire autour d'un tronc commun avec une hausse du volume horaire, la valorisation des filières professionnelles via un collège modulaire, un plan d'urgence éducative pour l'Outre-mer et la généralisation de la vidéoprotection. L'abrogation du Pacte enseignant et le remplacement obligatoire des professeurs absents avaient également été promis.",
+    "resume": "Rétablir l’uniforme au primaire et au collège, et augmenter le salaire des professeurs de 3 % par an.",
+    "detail": "Elle propose aussi plus d’heures de cours au primaire, un collège qui valorise les métiers manuels et un plan pour l’Outre-mer. Son programme complet sur l’école n’était pas publié en octobre 2026.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -3165,6 +3106,12 @@
       "annee": 2024
     },
     "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-06/blocus-des-lycees-que-proposent-les-principaux-candidats-la-presidentielle-en",
+        "titre": "Blocus des lycées : que proposent les principaux candidats à la présidentielle en matière d’éducation ?",
+        "type": "article-de-presse",
+        "date": "2026-10-06"
+      },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole",
         "titre": "Présidentielle 2027 : que proposent les candidats pour l’école ?",
@@ -3183,19 +3130,6 @@
             "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
             "type": "article-de-presse",
             "date": "2026-11-17"
-          }
-        ]
-      },
-      {
-        "resume": "Les étudiants étrangers paieraient des frais plus élevés, sauf accord entre pays.",
-        "citation": "Hausse des frais de scolarité des étudiants étrangers",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
-            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
-            "type": "programme-officiel",
-            "date": "2025-10-23"
           }
         ]
       }
@@ -3705,15 +3639,15 @@
         ]
       },
       {
-        "resume": "Son parti propose un apprentissage possible dès 14 ans.",
-        "citation": "l’apprentissage dès quatorze ans",
+        "resume": "Le pré-apprentissage reviendrait, pour les jeunes en difficulté.",
+        "citation": "ne laisser aucun jeune hors radar",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
-            "titre": "Refonder l’école - livret des Républicains",
-            "type": "site-de-parti",
-            "date": "2026-09-03"
+            "url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+            "titre": "Projet de Bruno Retailleau, industrie et entreprises",
+            "type": "programme-officiel",
+            "date": "2026-10-15"
           }
         ]
       }
@@ -4290,19 +4224,6 @@
             "titre": "Rapport du Haut conseil pour le climat : un indispensable électrochoc",
             "type": "article-de-presse",
             "date": "2026-07-09"
-          }
-        ]
-      },
-      {
-        "resume": "La France saisirait la justice européenne contre l’accord commercial avec le Mercosur.",
-        "citation": null,
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.generationecologie.fr/2026/01/09/accord-avec-le-mercosur-la-france-doit-saisir-la-cour-de-justice-de-lunion-europeenne/",
-            "titre": "Accord avec le Mercosur : la France doit saisir la Cour de justice de l’Union européenne",
-            "type": "article-de-presse",
-            "date": "2026-01-09"
           }
         ]
       },
@@ -6439,28 +6360,15 @@
     ],
     "mesures": [
       {
-        "resume": "L’État n’achèterait plus l’électricité éolienne et solaire à un tarif garanti.",
-        "citation": "Suppression des tarifs préférentiels de rachat d'électricité",
+        "resume": "Les écoles, les Ehpad et les hôpitaux seraient climatisés.",
+        "citation": "climatiser toutes les écoles, ainsi que les Ehpad et les hôpitaux",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
-            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
-            "type": "programme-officiel",
-            "date": "2025-10-23"
-          }
-        ]
-      },
-      {
-        "resume": "Son parti prévoit de climatiser les écoles, les crèches, les hôpitaux et les Ehpad en cinq ans.",
-        "citation": "installer des climatiseurs dans l’ensemble des écoles, des crèches, des hôpitaux, et des Ehpad",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.publicsenat.fr/actualites/politique/plan-clim-le-rassemblement-national-detaille-son-projet-a-40-milliards",
-            "titre": "Plan clim : le Rassemblement national détaille son projet à 40 milliards",
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
             "type": "article-de-presse",
-            "date": "2026-06-30"
+            "date": "2026-11-15"
           }
         ]
       }
@@ -7619,7 +7527,7 @@
     "candidat_id": "nicolas-dupont-aignan",
     "theme_id": "ecologie",
     "resume": "Supprimer les aides aux éoliennes et aux panneaux solaires et relancer le nucléaire.",
-    "detail": "Le projet veut conserver un actionnariat public d'EDF, lancer un grand programme d'isolation des bâtiments et protéger 30 % des eaux françaises.",
+    "detail": "Il veut accélérer la construction de grands réacteurs nucléaires et de petits réacteurs français. Les barrages resteraient à EDF.",
     "citation": "Supprimer les aides de l'État à l'installation des éoliennes et des panneaux solaires",
     "nature": "programme_officiel",
     "indicateurs": [],
@@ -7629,12 +7537,6 @@
       {
         "url": "https://www.debout-la-france.fr/projet/economie-travail/",
         "titre": "Économie et finances - Debout La France",
-        "type": "programme-officiel",
-        "date": "2026-12-29"
-      },
-      {
-        "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
-        "titre": "Environnement et Énergie - Debout La France",
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
@@ -8016,21 +7918,7 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": [
-      {
-        "resume": "Un service public produirait et distribuerait des médicaments et du matériel médical.",
-        "citation": "un pôle public de la santé, incluant le médicament",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf",
-            "titre": "Cahier « La Sécurité sociale, une ambition communiste »",
-            "type": "programme-officiel",
-            "date": "2027-01-01"
-          }
-        ]
-      }
-    ]
+    "mesures": []
   },
   {
     "id": "roussel-logement",
@@ -8090,12 +7978,6 @@
         "titre": "Fabien Roussel 2027 - les 20 mesures",
         "type": "programme-officiel",
         "date": "2026-12-29"
-      },
-      {
-        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
-        "titre": "Plan Climat Empreinte 2050 - résumé",
-        "type": "programme-officiel",
-        "date": "2026-12-14"
       }
     ],
     "mesures": [
@@ -8217,19 +8099,6 @@
             "date": "2026-10-06"
           }
         ]
-      },
-      {
-        "resume": "Les étudiants toucheraient un revenu. Le document ne donne pas de montant.",
-        "citation": "mettre en place un revenu étudiant",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://assets.nationbuilder.com/pcf/pages/44586/attachments/original/1791210673/tract_moblycee_6oct.pdf",
-            "titre": "6 octobre aux côtés de la jeunesse, pour l'école publique (tract)",
-            "type": "programme-officiel",
-            "date": "2026-10-05"
-          }
-        ]
       }
     ]
   },
@@ -8307,19 +8176,6 @@
     ],
     "mesures": [
       {
-        "resume": "La France signerait le traité de l’ONU qui interdit les armes nucléaires, sans désarmer seule.",
-        "citation": "La France doit signer le traité TIAN de l’ONU",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf",
-            "titre": "Cahier « Paix et défense nationale »",
-            "type": "programme-officiel",
-            "date": "2027-01-01"
-          }
-        ]
-      },
-      {
         "resume": "Les produits venus des colonies israéliennes seraient interdits.",
         "citation": "interdit tout produit importé provenant de",
         "ancienne": false,
@@ -8333,15 +8189,15 @@
         ]
       },
       {
-        "resume": "L’Ukraine serait neutre, avec des garanties internationales.",
-        "citation": "la neutralité de l’Ukraine",
+        "resume": "En août 2025, il défendait la neutralité de l’Ukraine, hors de l’Otan.",
+        "citation": "défendu la neutralité de l’Ukraine",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf",
-            "titre": "Cahier « Paix et défense nationale »",
-            "type": "programme-officiel",
-            "date": "2027-01-01"
+            "url": "https://www.economiematin.fr/pcf-plan-500-milliards-euros-salaire-retraite-nucleaire",
+            "titre": "Salaires, retraites, nucléaire… le PCF propose 500 milliards pour relancer la France",
+            "type": "article-de-presse",
+            "date": "2025-08-25"
           }
         ]
       }
@@ -9388,19 +9244,13 @@
     "candidat_id": "bruno-retailleau",
     "theme_id": "logement",
     "resume": "Supprimer l'encadrement des loyers et les interdictions de louer liées à la performance énergétique.",
-    "detail": "Le livret prévoit de suspendre les nouvelles normes de construction pendant dix ans, de vendre 10 % d'une partie du parc social et de remplacer les quotas de la loi SRU par des contrats avec les territoires.",
-    "citation": "Nous supprimerons l’encadrement des loyers",
+    "detail": "Les règles de construction n’augmenteraient plus pendant dix ans.",
+    "citation": "Supprimer l’encadrement des loyers",
     "nature": "programme_officiel",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
-      {
-        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
-        "titre": "Se loger mieux et moins cher",
-        "type": "programme-officiel",
-        "date": "2026-05-28"
-      },
       {
         "url": "https://www.avecretailleau.fr/projet/theme/logement",
         "titre": "Projet de Bruno Retailleau, logement",
@@ -9455,18 +9305,24 @@
     "candidat_id": "bruno-retailleau",
     "theme_id": "pouvoir-d-achat",
     "resume": "Supprimer les cotisations sociales sur les heures travaillées au-delà de 1 623 heures par an.",
-    "detail": "Le livret prévoit aussi un compte social unique pour regrouper les aides et une réforme de l'assurance chômage. Il date de décembre 2025, avant l'investiture du candidat.",
-    "citation": "supprimant toutes les cotisations sociales au-delà de 1 623 heures par an",
+    "detail": "Au-delà, ni l’employeur ni le salarié ne paieraient de cotisations. La durée du travail se déciderait dans chaque entreprise ou chaque branche, sans la référence aux 35 heures.",
+    "citation": "je souhaite que toute heure supplémentaire travaillée ne donne plus lieu à des cotisations sociales",
     "nature": "programme_officiel",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
-        "titre": "Compétitivité et pouvoir d'achat",
+        "url": "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+        "titre": "Priorité travail, 35 heures, salaires, retraites",
+        "type": "site-de-parti",
+        "date": "2026-05-02"
+      },
+      {
+        "url": "https://www.avecretailleau.fr/projet/theme/travail",
+        "titre": "Projet de Bruno Retailleau, travail et famille",
         "type": "programme-officiel",
-        "date": "2026-01-09"
+        "date": "2026-10-15"
       }
     ],
     "mesures": [
@@ -9822,58 +9678,58 @@
     "id": "philippot-europe",
     "candidat_id": "florian-philippot",
     "theme_id": "europe",
-    "resume": "Quitter l'Union européenne, l'euro et l'espace Schengen.",
-    "detail": "Le projet fait du « Frexit » sa mesure centrale et prévoit le retour à une monnaie nationale.",
-    "citation": "en quittant toutes les instances supranationales",
-    "nature": "programme_officiel",
+    "resume": "Quitter l'Union européenne, l'euro et l'espace Schengen dès la première semaine.",
+    "detail": "Il l’annonce pour la première des onze semaines de son plan. Le franc reviendrait.",
+    "citation": "La France battra à nouveau monnaie et cette monnaie s'appellera le franc",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1253s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
     "mesures": [
       {
-        "resume": "La France activerait l’article 50 du traité, qui permet à un pays de partir.",
-        "citation": "Par l’activation de l’Article 50 du TUE",
+        "resume": "La France quitterait aussi la Cour européenne des droits de l’homme et l’Organisation mondiale de la santé.",
+        "citation": "la CEDH, l'OMS et l'OTAN",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1259s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       },
       {
-        "resume": "La fin de la contribution française rapporterait, selon lui, plusieurs milliards d’euros au budget.",
-        "citation": "la fin de la contribution française à l’UE",
+        "resume": "Elle annulerait l’accord commercial avec le Mercosur.",
+        "citation": "elle abrogera immédiatement l'accord Mercosur",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2028s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       },
       {
-        "resume": "Les aides agricoles européennes seraient remplacées par une politique agricole française.",
-        "citation": "Remplacer la PAC par la PAF",
+        "resume": "Selon lui, la sortie de l’Union rapporterait 15 milliards d’euros par an, puis 20.",
+        "citation": "15 et bientôt 20 milliards d'euros",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2715s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       }
@@ -9883,85 +9739,93 @@
     "id": "philippot-defense",
     "candidat_id": "florian-philippot",
     "theme_id": "defense",
-    "resume": "Quitter l'OTAN, cesser l'aide à l'Ukraine et garder une dissuasion nucléaire strictement nationale.",
-    "detail": "Le projet refuse une armée européenne et tout partage de la dissuasion avec l'Union européenne. Il demande une initiative diplomatique pour la paix en Ukraine et au Moyen-Orient.",
-    "citation": "Quitter l’OTAN est l’une des conditions de notre indépendance sur la scène internationale.",
-    "nature": "programme_officiel",
+    "resume": "Quitter l'OTAN, cesser d'aider l'Ukraine et renouer avec la Russie.",
+    "detail": "Les soldats français quitteraient l’est de l’Europe. Il demande des négociations de paix. L’armée et l’arme nucléaire resteraient seulement françaises.",
+    "citation": "la France se désengagera de toutes les guerres qui ne sont pas les siennes",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
-      },
-      {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-        "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-        "type": "programme-officiel",
-        "date": "2026-09-15"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1836s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La France reprendrait des relations normales avec la Russie, y compris pour l’énergie.",
+        "citation": "la France reprendra immédiatement langue avec la Russie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1857s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "L’armée surveillerait davantage les mers françaises.",
+        "citation": "pour faire respecter la souveraineté française",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=3149s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "philippot-ecologie",
     "candidat_id": "florian-philippot",
     "theme_id": "ecologie",
-    "resume": "Investir massivement dans le nucléaire et arrêter les éoliennes sur terre et en mer.",
-    "detail": "Le projet défend aussi l'hydroélectricité et le maintien des voitures thermiques après 2035.",
-    "citation": "Investir massivement dans le nucléaire",
-    "nature": "programme_officiel",
+    "resume": "Arrêter l'éolien et les grands champs de panneaux solaires, et exploiter le pétrole au large de la Guyane.",
+    "detail": "Il veut aussi exploiter l’hydrogène naturel du sous-sol lorrain.",
+    "citation": null,
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2571s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
     "mesures": [
       {
-        "resume": "La vente de voitures à essence et diesel continuerait après 2035.",
-        "citation": "Préserver la voiture thermique au-delà de 2035",
+        "resume": "Une loi empêcherait les grandes firmes agrochimiques de s’approprier le vivant.",
+        "citation": "privatisation du vivant par quelques grandes firmes de l'agrochimie",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2090s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       },
       {
-        "resume": "Les agriculteurs seraient aidés à passer au bio.",
-        "citation": "accompagner la transition des exploitations agricoles vers la permaculture",
+        "resume": "L’Ademe, l’agence de la transition écologique, serait supprimée.",
+        "citation": null,
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
-          }
-        ]
-      },
-      {
-        "resume": "Un plan national protégerait les animaux et les plantes sauvages.",
-        "citation": "replanter les haies bocagères",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2758s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       }
@@ -9990,12 +9854,6 @@
         "titre": "François Asselineau invité de Nicolas Stoquer sur GP-TV",
         "type": "site-de-parti",
         "date": "2026-10-01"
-      },
-      {
-        "url": "https://upr.fr/",
-        "titre": "Union Populaire Républicaine",
-        "type": "programme-officiel",
-        "date": "2026-12-29"
       }
     ],
     "mesures": [
@@ -10255,45 +10113,6 @@
       }
     ],
     "mesures": [
-      {
-        "resume": "Il faudrait cinq ans de travail à temps plein en France pour toucher les aides de solidarité.",
-        "citation": "Réserver le bénéfice des prestations de solidarités aux étrangers ayant au moins 5 ans ETP travaillés en France",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
-            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
-            "type": "programme-officiel",
-            "date": "2025-10-23"
-          }
-        ]
-      },
-      {
-        "resume": "Un étranger sans emploi pendant un an et sans ressources devrait repartir.",
-        "citation": "Renvoyer les étrangers qui n’ont pas eu d’emploi pendant 1 an",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
-            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
-            "type": "programme-officiel",
-            "date": "2025-10-23"
-          }
-        ]
-      },
-      {
-        "resume": "La France mettrait fin à l’accord de 1968, qui donne aux Algériens des règles de séjour particulières.",
-        "citation": "Fin de l'accord de 1968 avec l'Algérie",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
-            "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
-            "type": "programme-officiel",
-            "date": "2025-10-23"
-          }
-        ]
-      },
       {
         "resume": "En novembre 2026, elle dit ne plus vouloir interdire la double nationalité, contrairement à avant.",
         "citation": "revient sur son ancienne proposition d’interdire la double nationalité",
@@ -10966,47 +10785,7 @@
         "date": "2026-11-05"
       }
     ],
-    "mesures": [
-      {
-        "resume": "Les accompagnants d’élèves handicapés auraient un meilleur statut et un meilleur salaire.",
-        "citation": "Revoir le statut des AESH",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://parti-equinoxe.fr/pour-une-ecole-plus-inclusive-plus-adaptee-plus-humaine/",
-            "titre": "Pour une école plus inclusive, plus adaptée, plus humaine",
-            "type": "site-de-parti",
-            "date": "2026-09-08"
-          }
-        ]
-      },
-      {
-        "resume": "Il y aurait moins d’élèves par classe.",
-        "citation": "Diminuer le nombre d’élèves par classe",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://parti-equinoxe.fr/pour-une-ecole-plus-inclusive-plus-adaptee-plus-humaine/",
-            "titre": "Pour une école plus inclusive, plus adaptée, plus humaine",
-            "type": "site-de-parti",
-            "date": "2026-09-08"
-          }
-        ]
-      },
-      {
-        "resume": "Les élus des lycéens pourraient bloquer certaines décisions de leur lycée.",
-        "citation": "Donner un pouvoir décisionnel à ces instances",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://parti-equinoxe.fr/notre-plan-pour-sortir-de-la-violence/",
-            "titre": "Notre plan pour sortir de la violence",
-            "type": "site-de-parti",
-            "date": "2026-10-15"
-          }
-        ]
-      }
-    ]
+    "mesures": []
   },
   {
     "id": "mikolajczak-sante",
@@ -11115,19 +10894,6 @@
             "titre": "La pleine santé : santé environnementale | Delphine Batho",
             "type": "programme-officiel",
             "date": "2026-10-08"
-          }
-        ]
-      },
-      {
-        "resume": "Son mouvement demande de recruter des radiologues pour faciliter le dépistage des cancers.",
-        "citation": "l’embauche et l'installation de radiologues et de manipulateurs radio",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.generationecologie.fr/2026/10/26/octobre-rose-sensibiliser-cest-bien-prevenir-et-pouvoir-se-soigner-cest-mieux/",
-            "titre": "Octobre rose : sensibiliser c’est bien, prévenir et pouvoir se soigner c’est mieux",
-            "type": "site-de-parti",
-            "date": "2026-10-26"
           }
         ]
       }
@@ -11624,19 +11390,6 @@
     ],
     "mesures": [
       {
-        "resume": "Une seule assemblée exercerait le pouvoir. Le Conseil constitutionnel disparaîtrait.",
-        "citation": "la mise en place d’une assemblée unique",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere",
-            "titre": "Présidentielle 2027 : Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière",
-            "type": "site-de-parti",
-            "date": "2026-06-01"
-          }
-        ]
-      },
-      {
         "resume": "Il soutient le droit de la Kanaky, la Nouvelle-Calédonie, à décider de son avenir.",
         "citation": "l’auto-détermination de tous les peuples opprimés",
         "ancienne": false,
@@ -11671,19 +11424,6 @@
       }
     ],
     "mesures": [
-      {
-        "resume": "La France fermerait ses bases militaires à l’étranger.",
-        "citation": "la fermeture de l’ensemble des bases militaires",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere",
-            "titre": "Présidentielle 2027 : Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière",
-            "type": "site-de-parti",
-            "date": "2026-06-01"
-          }
-        ]
-      },
       {
         "resume": "L’industrie française de l’armement serait démantelée.",
         "citation": "démantèlement de la machine de guerre française",
@@ -11799,12 +11539,6 @@
         "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
-      },
-      {
-        "url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere",
-        "titre": "Présidentielle 2027 : Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière",
-        "type": "site-de-parti",
-        "date": "2026-06-01"
       }
     ],
     "mesures": []
@@ -13684,45 +13418,51 @@
     "id": "markovic-ecologie",
     "candidat_id": "mira-markovic",
     "theme_id": "ecologie",
-    "resume": "Sortir de l'élevage intensif et mettre fin à la chasse et à la corrida.",
-    "detail": "Ces mesures figurent dans le communiqué qui annonce sa candidature. Les animaux seraient aussi pris en compte dans les plans de secours en cas de catastrophe. Aucun calendrier n'est donné.",
-    "citation": "la fin des pratiques cruelles comme la chasse et la corrida",
+    "resume": "Sortir de l'élevage intensif et mettre fin à la chasse, à la corrida et aux cirques avec animaux.",
+    "detail": "Les éleveurs seraient aidés à changer d’activité. Elle veut aussi la fin des delphinariums.",
+    "citation": "Stop à la corrida, stop à la chasse",
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
-        "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
-        "type": "communique",
-        "date": "2026-10-02"
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1419s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1324s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
       }
     ],
     "mesures": [
       {
-        "resume": "Un ministère serait consacré à la condition animale.",
-        "citation": "la création d’un ministère indépendant de la Condition animale",
+        "resume": "Les animaux pourraient circuler entre les espaces naturels.",
+        "citation": "Il faut rétablir les continuités territoriales",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
-            "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
-            "type": "site-de-parti",
-            "date": "2026-10-02"
+            "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1676s",
+            "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+            "type": "discours",
+            "date": "2026-11-14"
           }
         ]
       },
       {
-        "resume": "Son parti veut interdire de nouveau deux pesticides, dont l’acétamipride, et les importations des pays qui les utilisent.",
-        "citation": "le rétablissement de l’interdiction de l’acétamipride et du flupyradifurone",
+        "resume": "La recherche se passerait des animaux chaque fois que c’est possible.",
+        "citation": "Nous devons accélérer la validation des méthodes alternatives",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://savoir-animal.fr/loi-urgence-agricole-urgence-nest-pas-de-reautoriser-pesticides-mais-preparer-agriculture-de-demain/",
-            "titre": "Loi d’urgence agricole : préparer l’agriculture de demain",
-            "type": "site-de-parti",
-            "date": "2026-07-22"
+            "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1446s",
+            "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+            "type": "discours",
+            "date": "2026-11-14"
           }
         ]
       }
@@ -13732,19 +13472,25 @@
     "id": "markovic-institutions",
     "candidat_id": "mira-markovic",
     "theme_id": "institutions",
-    "resume": "Créer un ministère de la Condition animale, indépendant des autres ministères.",
-    "detail": "Le communiqué ne détaille ni ses missions, ni ses moyens. Il n'aborde pas les autres sujets institutionnels.",
-    "citation": "la création d’un ministère indépendant de la Condition animale",
+    "resume": "Créer un ministère de la Condition animale, indépendant des autres ministères, et protéger les animaux dans la Constitution.",
+    "detail": "Ce ministère aurait ses propres moyens. Le statut des animaux dans la loi changerait aussi.",
+    "citation": "créer un ministère indépendant de la condition animale",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
-        "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
-        "type": "communique",
-        "date": "2026-10-02"
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1171s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1158s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
       }
     ],
     "mesures": []
@@ -15020,45 +14766,45 @@
     "id": "philippot-education",
     "candidat_id": "florian-philippot",
     "theme_id": "education",
-    "resume": "Consacrer la moitié du temps scolaire en primaire au français et mettre fin au collège unique.",
-    "detail": "Des parcours différents seraient proposés dès 14 ans, y compris l'apprentissage. Le projet prévoit aussi de mieux payer les enseignants, de lever les restrictions sur l'instruction en famille et de garder l'école sans intelligence artificielle.",
-    "citation": "Revaloriser la voie professionnelle et en finir avec le collège unique.",
-    "nature": "programme_officiel",
+    "resume": "Recentrer l'école primaire sur le français et le calcul, sans écran ni intelligence artificielle jusqu'à la fin du collège.",
+    "detail": "Les méthodes classiques reviendraient : dictées, récitation, grammaire. Le programme d’éducation à la sexualité, appelé Evars, serait retiré. Les exigences monteraient peu à peu jusqu’au baccalauréat.",
+    "citation": "l'école et le collège seront des sanctuaires sans écran",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2886s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
     "mesures": [
       {
-        "resume": "L’éducation civique serait enseignée à tous les niveaux du collège et du lycée.",
-        "citation": "Une éducation civique exigeante",
+        "resume": "Le drapeau et l’hymne français auraient leur place à l’école.",
+        "citation": "drapeau français et hymne national",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=3004s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       },
       {
-        "resume": "Les enseignants seraient mieux payés. Aucun montant n’est donné.",
-        "citation": "leur carrière revalorisée, notamment sur le plan salarial",
+        "resume": "La France formerait plus d’ingénieurs. Les métiers manuels seraient mieux considérés.",
+        "citation": "former chaque année beaucoup plus d'ingénieurs",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=3019s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       }
@@ -15068,52 +14814,45 @@
     "id": "philippot-fiscalite",
     "candidat_id": "florian-philippot",
     "theme_id": "fiscalite",
-    "resume": "Redresser les comptes sans augmenter les impôts, par 60 milliards d'euros d'économies par an.",
-    "detail": "Les économies viseraient la contribution à l'Union européenne, les doublons des collectivités, l'immigration et les aides à l'énergie. Le projet annonce aussi un allègement pour les indépendants et les petites entreprises et une moindre taxation des petits héritages.",
-    "citation": null,
-    "nature": "programme_officiel",
-    "indicateurs": [
-      {
-        "libelle": "Économies annuelles visées",
-        "valeur": 60,
-        "unite": "milliards d'euros",
-        "valeur_comparable": 60
-      }
-    ],
+    "resume": "Baisser fortement les impôts des petites entreprises et faire payer davantage les très grandes.",
+    "detail": "L’Urssaf, qui collecte les cotisations, serait dissoute. Il compte aussi sur des économies : 10 milliards d’euros par an contre la fraude, et 8 milliards en arrêtant l’aide à l’Ukraine.",
+    "citation": "Il faudra baisser massivement l'imposition et la taxation des petites entreprises",
+    "nature": "declaration_publique",
+    "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2513s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
     "mesures": [
       {
-        "resume": "L’État pourrait emprunter directement à la Banque de France.",
-        "citation": null,
+        "resume": "Après la sortie de l’euro, l’État gèlerait la dette que détient la banque centrale.",
+        "citation": "sera mise au congélateur",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2657s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       },
       {
-        "resume": "L’État dépenserait moins dans plusieurs ministères.",
-        "citation": "une réduction du train de vie de l’Etat",
+        "resume": "Les conseils régionaux et les intercommunalités seraient supprimés pour faire des économies.",
+        "citation": "Suppression des baronnies locales des conseils régionaux intercommunalités",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2741s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       }
@@ -15123,58 +14862,32 @@
     "id": "philippot-immigration",
     "candidat_id": "florian-philippot",
     "theme_id": "immigration",
-    "resume": "Rétablir les frontières nationales, quitter la Cour européenne des droits de l'homme et mettre fin à l'immigration de travail.",
-    "detail": "Le projet prévoit de quitter l'espace Schengen, d'appliquer les obligations de quitter le territoire et de refuser le pacte migratoire européen. La nationalité dépendrait de la maîtrise du français et de l'adhésion aux valeurs du pays.",
-    "citation": "Retrouver des frontières nationales en quittant l’espace Schengen et l’UE.",
-    "nature": "programme_officiel",
+    "resume": "Rétablir les frontières nationales, faire baisser fortement l'immigration et augmenter les expulsions.",
+    "detail": "Il faudrait pour cela, selon lui, quitter l’Union européenne, l’espace Schengen et la Cour européenne des droits de l’homme. Il ne donne pas d’objectif chiffré.",
+    "citation": "nous ferons massivement baisser l'immigration et massivement monter les expulsions",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2194s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
     "mesures": [
       {
-        "resume": "Pour devenir français, il faudrait maîtriser la langue, connaître l’histoire et adhérer aux valeurs du pays.",
-        "citation": "conditionnée à la maîtrise du français",
+        "resume": "La France déciderait seule qui peut entrer et qui doit partir.",
+        "citation": "de qui entre ou pas en France et qui doit la quitter",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
-          }
-        ]
-      },
-      {
-        "resume": "La France sortirait du pacte européen sur les migrations et voudrait dissoudre Frontex, l’agence des frontières.",
-        "citation": "Échapper au Pacte migratoire imposé par l’UE",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
-          }
-        ]
-      },
-      {
-        "resume": "Les étrangers qui ont reçu l’ordre de quitter la France seraient renvoyés.",
-        "citation": "Renvoyer les clandestins chez eux et appliquer les OQTF",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2204s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       }
@@ -15185,93 +14898,120 @@
     "candidat_id": "florian-philippot",
     "theme_id": "institutions",
     "resume": "Créer un référendum d'initiative citoyenne sur tout sujet et réserver au référendum toute révision de la Constitution.",
-    "detail": "La révision par le Congrès serait supprimée. Les élus et responsables publics condamnés définitivement pour corruption seraient inéligibles à vie.",
-    "citation": "Ne permettre la révision de la Constitution que par référendum",
-    "nature": "programme_officiel",
+    "detail": "Le Parlement ne pourrait plus modifier la Constitution. Il compte aussi limiter le pouvoir des lobbys par une loi.",
+    "citation": "Seul un référendum pourra le faire",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
-      },
-      {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-        "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-        "type": "programme-officiel",
-        "date": "2026-09-15"
-      }
-    ],
-    "mesures": []
-  },
-  {
-    "id": "philippot-pouvoir-d-achat",
-    "candidat_id": "florian-philippot",
-    "theme_id": "pouvoir-d-achat",
-    "resume": "Baisser les tarifs de l'électricité en quittant le marché européen et en rétablissant le monopole public d'EDF.",
-    "detail": "Le projet prévoit aussi de renationaliser les autoroutes, de rétablir des prix planchers pour les agriculteurs et de mieux encadrer les prix des produits de première nécessité outre-mer.",
-    "citation": "Quitter le marché européen de l’électricité.",
-    "nature": "programme_officiel",
-    "indicateurs": [],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": null,
-    "sources": [
-      {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1717s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
     "mesures": [
       {
-        "resume": "Les réformes récentes de l’assurance chômage seraient annulées.",
-        "citation": null,
+        "resume": "Le Sénat serait supprimé, et il y aurait deux fois moins de députés.",
+        "citation": "il n'y aura plus de Sénat et il y aura deux fois moins de députés",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1769s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       },
       {
-        "resume": "Les artisans et les petites entreprises auraient moins d’impôts et de démarches.",
-        "citation": "une politique sociale et fiscale très avantageuse",
+        "resume": "Des citoyens pourraient parrainer un candidat à l’élection présidentielle.",
+        "citation": "Nous mettrons en place le parrainage citoyen pour l'élection présidentielle",
         "ancienne": false,
         "sources": [
           {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1728s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "L’Arcom, qui surveille la télévision et la radio, serait supprimée.",
+        "citation": "Nous libérerons les médias en supprimant l'ARCOM",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1518s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
           }
         ]
       }
     ]
   },
   {
-    "id": "philippot-retraites",
+    "id": "philippot-pouvoir-d-achat",
     "candidat_id": "florian-philippot",
-    "theme_id": "retraites",
-    "resume": "Baisser l'âge de départ à la retraite si les Français le souhaitent, une fois la France sortie de l'Union européenne.",
-    "detail": "Le projet ne fixe ni âge ni durée de cotisation.",
-    "citation": "Baisser l’âge de départ à la retraite.",
-    "nature": "programme_officiel",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Baisser le prix de l'électricité en quittant le marché européen, et les taxes sur les carburants de 30 centimes par litre.",
+    "detail": "Il veut aussi augmenter les salaires, sans donner de montant.",
+    "citation": "les taxes sur les carburants seront immédiatement baissées",
+    "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2624s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les achats publics iraient d’abord aux entreprises françaises.",
+        "citation": "réservera prioritairement la commande publique aux entreprises françaises",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2404s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les entreprises des secteurs les plus stratégiques et menacés seraient nationalisées.",
+        "citation": "les secteurs ultra stratégiques qui doivent être protégés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2441s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
+          }
+        ]
+      },
+      {
+        "resume": "Une banque publique financerait en priorité l’industrie et l’emploi.",
+        "citation": "un pôle public bancaire redonnera la priorité à l'économie réelle",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2464s",
+            "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+            "type": "discours",
+            "date": "2026-09-12"
+          }
+        ]
       }
     ]
   },
@@ -15279,96 +15019,43 @@
     "id": "philippot-sante",
     "candidat_id": "florian-philippot",
     "theme_id": "sante",
-    "resume": "Supprimer les agences régionales de santé et créer des centres de santé locaux pour désengorger l'hôpital.",
-    "detail": "Les effectifs hospitaliers iraient en priorité aux postes soignants. Le projet prévoit aussi de supprimer le Conseil de l'Ordre, de garantir la liberté vaccinale et de quitter l'Organisation mondiale de la santé.",
-    "citation": "Il faut supprimer les ARS (Agences régionales de santé).",
-    "nature": "programme_officiel",
+    "resume": "Laisser chacun libre de se faire vacciner et renégocier le prix des médicaments.",
+    "detail": "Les maladies longues, comme les cancers, resteraient remboursées à 100 %. Il demande une commission d’enquête sur la gestion du Covid.",
+    "citation": "nous rétablirons le principe de liberté vaccinale",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
-      },
-      {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-        "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-        "type": "programme-officiel",
-        "date": "2026-09-15"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=1628s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
-    "mesures": [
-      {
-        "resume": "Les hôpitaux se concentreraient sur les maladies graves, et recruteraient en priorité des soignants.",
-        "citation": null,
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
-          }
-        ]
-      },
-      {
-        "resume": "Aucun vaccin ne serait imposé, y compris aux soignants.",
-        "citation": "Assurer une liberté vaccinale pour tous les citoyens et les soignants",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
-          }
-        ]
-      }
-    ]
+    "mesures": []
   },
   {
     "id": "philippot-securite",
     "candidat_id": "florian-philippot",
     "theme_id": "securite",
-    "resume": "Rétablir les peines planchers, une police de proximité et construire des dizaines de milliers de places de prison.",
-    "detail": "L'excuse de minorité ne s'appliquerait plus que sur décision motivée du juge. Les aides pourraient être suspendues pour les parents de mineurs récidivistes, et les prisonniers étrangers seraient expulsés.",
-    "citation": "Recréer une police de proximité visible et permanente.",
-    "nature": "programme_officiel",
+    "resume": "Punir sévèrement les violences, les trafics et les pillages, et lutter davantage contre la corruption.",
+    "detail": "Dans ce discours, il ne précise ni les peines ni les moyens.",
+    "citation": null,
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
-        "type": "programme-officiel",
-        "date": "2026-09-24"
-      },
-      {
-        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-        "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-        "type": "programme-officiel",
-        "date": "2026-09-15"
+        "url": "https://www.youtube.com/watch?v=Uk8QMrp7xoM&t=2145s",
+        "titre": "Discours de Florian Philippot aux Assises de la souveraineté, Arras (vidéo)",
+        "type": "discours",
+        "date": "2026-09-12"
       }
     ],
-    "mesures": [
-      {
-        "resume": "Le juge devrait justifier toute réduction de peine accordée à un mineur en raison de son âge.",
-        "citation": "l’excuse de minorité ne doit s’appliquer qu’à la condition que le juge la motive spécialement",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
-            "titre": "Grandes orientations pour un projet patriote — Projet pour la France, édition 2026-2027 (première version)",
-            "type": "programme-officiel",
-            "date": "2026-09-15"
-          }
-        ]
-      }
-    ]
+    "mesures": []
   },
   {
     "id": "arthaud-defense",
@@ -15798,19 +15485,6 @@
       }
     ],
     "mesures": [
-      {
-        "resume": "Il attend de la sortie de l’Union européenne 34 milliards d’euros d’économies par an.",
-        "citation": "économiser chaque année 34 milliards d’euros",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.upr.fr/le-frexit",
-            "titre": "Le Frexit",
-            "type": "site-de-parti",
-            "date": "2027-01-01"
-          }
-        ]
-      },
       {
         "resume": "L’État et les mairies achèteraient d’abord à des entreprises françaises.",
         "citation": "priorité nationale dans la commande publique",
@@ -16391,8 +16065,8 @@
     "id": "roussel-europe",
     "candidat_id": "fabien-roussel",
     "theme_id": "europe",
-    "resume": "Refuser une Europe fédérale et construire des coopérations choisies entre peuples souverains.",
-    "detail": "Le candidat estime que la voix de la France se perdrait dans une Europe fédérale. Un cahier de son parti défend des coopérations différentes d’un projet à l’autre, entre pays qui restent souverains.",
+    "resume": "Refuser une Europe fédérale.",
+    "detail": "Le candidat estime que la voix de la France se perdrait dans une Europe fédérale.",
     "citation": "nous ne partageons pas le choix d'une Europe fédérale",
     "nature": "declaration_publique",
     "indicateurs": [],
@@ -16404,12 +16078,6 @@
         "titre": "Université d’été 2026 - Discours de Fabien Roussel",
         "type": "discours",
         "date": "2026-08-26"
-      },
-      {
-        "url": "https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf",
-        "titre": "Cahier « Paix et défense nationale »",
-        "type": "programme-officiel",
-        "date": "2027-01-01"
       }
     ],
     "mesures": [
@@ -16486,19 +16154,19 @@
     "id": "le-pen-sante",
     "candidat_id": "marine-le-pen",
     "theme_id": "sante",
-    "resume": "Remplacer l’aide médicale d’État par une aide limitée à l’urgence, et supprimer le visa pour soins.",
-    "detail": "Ces mesures figurent dans le contre-budget de son parti publié en octobre 2025. Il prévoit aussi de délivrer les médicaments à l’unité.",
-    "citation": "Suppression du visa pour soins",
-    "nature": "programme_officiel",
+    "resume": "Dépenser plus pour les soins dentaires et les proches aidants.",
+    "detail": "Elle annonce 1,4 milliard d’euros de plus pour rembourser les soins dentaires et 2 milliards pour les proches aidants.",
+    "citation": "augmenter les budget pour les proches aidants",
+    "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
-        "titre": "Contre-budget 2026 (base PLF 2026), conférence de presse du 23 octobre 2025",
-        "type": "programme-officiel",
-        "date": "2025-10-23"
+        "url": "https://www.cnews.fr/france/2026-10-06/baisse-de-la-tva-preference-nationale-simplification-administrative-que-contient",
+        "titre": "Ce que contient le contre-budget du Rassemblement national",
+        "type": "article-de-presse",
+        "date": "2026-10-06"
       }
     ],
     "mesures": [
@@ -16512,19 +16180,6 @@
             "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
             "type": "article-de-presse",
             "date": "2026-11-15"
-          }
-        ]
-      },
-      {
-        "resume": "L’État dépenserait 1,4 milliard d’euros de plus pour les soins dentaires et 2 milliards pour les proches aidants.",
-        "citation": "augmenter les budget pour les proches aidants",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.cnews.fr/france/2026-10-06/baisse-de-la-tva-preference-nationale-simplification-administrative-que-contient",
-            "titre": "Ce que contient le contre-budget du Rassemblement national",
-            "type": "article-de-presse",
-            "date": "2026-10-06"
           }
         ]
       }
@@ -16977,8 +16632,8 @@
     "id": "batho-defense",
     "candidat_id": "delphine-batho",
     "theme_id": "defense",
-    "resume": "Augmenter le budget de la défense et continuer d’aider l’Ukraine, y compris avec du matériel militaire.",
-    "detail": "En décembre 2025, elle disait « oui » à cette hausse dans un texte de son mouvement. Son mouvement veut utiliser l’argent russe bloqué en Europe pour reconstruire l’Ukraine.",
+    "resume": "Augmenter le budget de la défense.",
+    "detail": "En décembre 2025, elle signait un texte qui dit « oui » à cette hausse. Elle l’a répété en juin 2026. Elle ne donne pas de montant.",
     "citation": "nous répondrons oui, sans la moindre hésitation",
     "nature": "declaration_publique",
     "indicateurs": [],
@@ -16992,10 +16647,10 @@
         "date": "2025-12-10"
       },
       {
-        "url": "https://www.generationecologie.fr/2026/02/24/soutien-indefectible-a-la-resistance-de-lukraine/",
-        "titre": "Слава Україні ! Soutien indéfectible à la résistance de l’Ukraine",
+        "url": "https://www.tf1info.fr/politique/apporter-un-air-frais-et-des-idees-nouvelles-candidate-pour-2027-delphine-batho-defend-dans-un-livre-une-politique-de-la-beaute-2448174.html",
+        "titre": "Candidate pour 2027, Delphine Batho défend dans un livre une politique de la beauté",
         "type": "article-de-presse",
-        "date": "2026-02-24"
+        "date": "2026-06-19"
       }
     ],
     "mesures": []
@@ -17040,7 +16695,7 @@
     "candidat_id": "fabien-roussel",
     "theme_id": "institutions",
     "resume": "Obliger tous les partis à présenter la moitié d’ouvriers et d’employés aux élections législatives.",
-    "detail": "Il l’a annoncé à la fête de l’Humanité en septembre 2026. Un document de campagne prévoit aussi plus de pouvoirs pour les agents et les usagers dans les services publics.",
+    "detail": "Il l’a annoncé à la fête de l’Humanité en septembre 2026.",
     "citation": "50 % d'ouvriers, d'employés aux élections législatives",
     "nature": "declaration_publique",
     "indicateurs": [],
@@ -17052,12 +16707,6 @@
         "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
         "type": "discours",
         "date": "2026-09-15"
-      },
-      {
-        "url": "https://assets.nationbuilder.com/pcf/pages/44585/attachments/original/1791210591/tract_service_public.pdf",
-        "titre": "Services publics : notre richesse, notre avenir (tract)",
-        "type": "programme-officiel",
-        "date": "2026-10-05"
       }
     ],
     "mesures": []
@@ -17352,132 +17001,25 @@
     ]
   },
   {
-    "id": "glucksmann-sante",
-    "candidat_id": "raphael-glucksmann",
-    "theme_id": "sante",
-    "resume": "Créer 1 000 places de soins psychiatriques pour les jeunes en crise.",
-    "detail": "Son parti, Place publique, prévoit 100 unités de crise, d’abord là où les soins manquent. Cent équipes mobiles iraient vers les jeunes éloignés de l’école et des soins.",
-    "citation": "Nous créerons 1000 places supplémentaires en pédopsychiatrie dans 100 unités de crise",
-    "nature": "declaration_publique",
-    "indicateurs": [],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": null,
-    "sources": [
-      {
-        "url": "https://place-publique.eu/posts/6scPVW8LcT8qAGe64wBXMc/faire-de-la-sante-mentale-des-jeunes-une-priorite-nationale",
-        "titre": "Faire de la santé mentale des jeunes une priorité nationale",
-        "type": "site-de-parti",
-        "date": "2026-04-05"
-      }
-    ],
-    "mesures": [
-      {
-        "resume": "Selon son parti, une consultation gratuite à 16 ans et à 20 ans repérerait les troubles psychiques.",
-        "citation": "consultations gratuites à 16 et 20 ans",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://place-publique.eu/posts/6scPVW8LcT8qAGe64wBXMc/faire-de-la-sante-mentale-des-jeunes-une-priorite-nationale",
-            "titre": "Faire de la santé mentale des jeunes une priorité nationale",
-            "type": "site-de-parti",
-            "date": "2026-04-05"
-          }
-        ]
-      },
-      {
-        "resume": "Son parti veut parler de santé mentale à l’école, du CP au lycée.",
-        "citation": "des contenus dédiés à la santé mentale",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://place-publique.eu/posts/6scPVW8LcT8qAGe64wBXMc/faire-de-la-sante-mentale-des-jeunes-une-priorite-nationale",
-            "titre": "Faire de la santé mentale des jeunes une priorité nationale",
-            "type": "site-de-parti",
-            "date": "2026-04-05"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "batho-fiscalite",
-    "candidat_id": "delphine-batho",
-    "theme_id": "fiscalite",
-    "resume": "Taxer davantage les très hauts patrimoines et revoir les aides publiques aux entreprises.",
-    "detail": "Son mouvement, Génération Écologie, citait ces deux pistes en juillet 2025, dans sa critique du budget. Il ne donne ni taux ni montant.",
-    "citation": "“Taxe Zucman” sur les très hauts patrimoines, refonte des aides publiques aux entreprises",
-    "nature": "declaration_publique",
-    "indicateurs": [],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": null,
-    "sources": [
-      {
-        "url": "https://www.generationecologie.fr/2025/07/16/budget-le-moment-de-cecite/",
-        "titre": "Budget : le moment de cécité",
-        "type": "site-de-parti",
-        "date": "2025-07-16"
-      }
-    ]
-  },
-  {
-    "id": "mikolajczak-defense",
-    "candidat_id": "antoine-mikolajczak",
-    "theme_id": "defense",
-    "resume": "Soutenir pleinement l’Ukraine et renforcer la défense commune des pays européens.",
-    "detail": "Son parti, Équinoxe, veut un bouclier européen contre les missiles et les drones. Il veut aussi une force européenne qui sépare les armées en conflit. Elle pourrait aller en Ukraine.",
-    "citation": "Équinoxe propose un soutien maximal à l'Ukraine pour protéger son territoire et ses civils",
-    "nature": "declaration_publique",
-    "indicateurs": [],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": null,
-    "sources": [
-      {
-        "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
-        "titre": "Positionnement Russie-Ukraine",
-        "type": "site-de-parti",
-        "date": "2026-03-31"
-      }
-    ]
-  },
-  {
-    "id": "mikolajczak-securite",
-    "candidat_id": "antoine-mikolajczak",
-    "theme_id": "securite",
-    "resume": "Créer une police de proximité et revoir les règles du maintien de l’ordre.",
-    "detail": "Son parti, Équinoxe, l’a proposé après les violences d’octobre 2026. Les casseurs feraient des travaux d’intérêt général. L’inspection qui enquête sur la police deviendrait indépendante.",
-    "citation": "Révision de notre doctrine du maintien de l’ordre",
-    "nature": "declaration_publique",
-    "indicateurs": [],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": null,
-    "sources": [
-      {
-        "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
-        "titre": "Rompre avec la spirale de la violence",
-        "type": "site-de-parti",
-        "date": "2026-10-19"
-      }
-    ]
-  },
-  {
     "id": "mikolajczak-europe",
     "candidat_id": "antoine-mikolajczak",
     "theme_id": "europe",
-    "resume": "Acheter davantage d’armes en commun entre pays européens.",
-    "detail": "Son parti, Équinoxe, soutient l’objectif européen de 40 % d’achats d’armes en commun d’ici 2030. La moitié de ces équipements serait fabriquée en Europe.",
-    "citation": "40 % d'achats d'armements en commun d'ici 2030",
-    "nature": "declaration_publique",
+    "resume": "Choisir d’abord des fournisseurs français et européens pour les achats publics.",
+    "detail": "Son programme cite surtout la défense, l’énergie et le numérique.",
+    "citation": "La commande publique française et européenne privilégie la souveraineté",
+    "nature": "programme_officiel",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
-        "titre": "Positionnement Russie-Ukraine",
-        "type": "site-de-parti",
-        "date": "2026-03-31"
+        "url": "https://parti-equinoxe.fr/programme-2027",
+        "titre": "Parti Équinoxe - Programme 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-05"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "zemmour-defense",
@@ -17503,80 +17045,69 @@
     "id": "markovic-fiscalite",
     "candidat_id": "mira-markovic",
     "theme_id": "fiscalite",
-    "resume": "Supprimer les aides publiques à l’élevage, à la pêche et à la chasse.",
-    "detail": "Son parti estimait en septembre 2025 que cette mesure dégagerait plus de 9 milliards d’euros par an. L’argent irait à l’agriculture végétale et à la protection des animaux.",
-    "citation": "La suppression des subventions à l’élevage, à la pêche et à la chasse",
+    "resume": "Orienter les aides publiques agricoles vers les cultures destinées directement à l’alimentation humaine.",
+    "detail": "Elle cite les légumes secs, les fruits et les légumes. Elle ne donne pas de montant.",
+    "citation": "les aides publiques vers les productions végétales destinées directement à l'alimentation humaine",
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://savoir-animal.fr/propositions-budgetaires-francois-bayrou-regression-pour-animaux-et-habitat/",
-        "titre": "Propositions budgétaires de François Bayrou : le Parti animaliste réagit",
-        "type": "site-de-parti",
-        "date": "2025-09-08"
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1334s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "markovic-sante",
     "candidat_id": "mira-markovic",
     "theme_id": "sante",
-    "resume": "Afficher le Nutri-Score, la note nutritionnelle, sur tous les aliments emballés.",
-    "detail": "Son parti l’a demandé en novembre 2025. Il refuse une exception pour les produits d’appellation, comme certains fromages.",
-    "citation": "rétablir une transparence complète pour tous",
+    "resume": "Rendre une alimentation végétale de qualité accessible au plus grand nombre.",
+    "detail": "Selon elle, cela aiderait à prévenir certaines maladies et à réduire les pesticides.",
+    "citation": "rendre l'alimentation végétale de qualité accessible au plus grand nombre",
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://savoir-animal.fr/nutri-score-transparence-a-deux-vitesses/",
-        "titre": "Nutri-Score : une transparence à deux vitesses",
-        "type": "site-de-parti",
-        "date": "2025-11-12"
-      }
-    ]
-  },
-  {
-    "id": "markovic-europe",
-    "candidat_id": "mira-markovic",
-    "theme_id": "europe",
-    "resume": "Interdire peu à peu les importations liées à la destruction de forêts.",
-    "detail": "Son parti l’a demandé en novembre 2025. La mesure viserait notamment l’huile de palme et le soja destiné aux animaux d’élevage.",
-    "citation": "interdiction des importations de produits issus de nouvelles déforestations",
-    "nature": "declaration_publique",
-    "indicateurs": [],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": null,
-    "sources": [
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1366s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
+      },
       {
-        "url": "https://savoir-animal.fr/la-france-complice-de-la-deforestation-a-la-cop30/",
-        "titre": "La France, complice de la déforestation à la COP30",
-        "type": "site-de-parti",
-        "date": "2025-11-13"
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1778s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
       }
-    ]
+    ],
+    "mesures": []
   },
   {
     "id": "markovic-securite",
     "candidat_id": "mira-markovic",
     "theme_id": "securite",
     "resume": "Prévoir la protection des animaux dans les plans de secours en cas de catastrophe.",
-    "detail": "Son parti l’a demandé au gouvernement en juillet 2026. Un fonds d’urgence aiderait les refuges, les vétérinaires et les associations.",
-    "citation": "la création d’un fonds national d’urgence",
+    "detail": "Elle cite les incendies et les inondations. Sont concernés les animaux de compagnie, d’élevage et sauvages.",
+    "citation": "les animaux soient intégrés au plan de secours",
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://savoir-animal.fr/lettre-ouverte-pour-un-dispositif-national-de-protection-des-animaux-en-cas-de-catastrophe/",
-        "titre": "Lettre ouverte pour protéger les animaux en cas de catastrophe",
-        "type": "site-de-parti",
-        "date": "2026-07-28"
+        "url": "https://www.youtube.com/watch?v=pkZPCApK-wc&t=1700s",
+        "titre": "Discours de campagne de Mira Markovic, Paris (vidéo)",
+        "type": "discours",
+        "date": "2026-11-14"
       }
-    ]
+    ],
+    "mesures": []
   }
 ]
