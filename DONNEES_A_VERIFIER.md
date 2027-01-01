@@ -1489,3 +1489,20 @@ dans `data/pages-verifiees.json`.
 - **Le Monde, liste des candidats** : l'article a changé d'adresse et de contenu le 21 novembre
   2026. Adresse corrigée, mais la nouvelle version, payante, n'a pas été relue. Elle sert pour
   trois candidatures retirées : Autain, Lucas-Lundy, Massard.
+
+## Le Monde, lecture abonné du 2 janvier 2027
+
+Onze articles lus (immigration, justice, police, fiscalité, grand âge, programmes de
+Lisnard, Le Maire et Retailleau). Le Monde reste une source de complément. Ces points n'y
+ont pas de deuxième source ouverte : ils **ne sont pas dans les fiches**.
+
+- Gabriel Attal : accès immédiat au travail pour certains demandeurs d'asile, titre de
+  séjour unique pour le travail, moins d'obligations de quitter le territoire mais mieux
+  exécutées (9 décembre 2026).
+- Raphaël Glucksmann : régularisation après un an de travail, 250 000 personnes
+  (9 décembre). Notre fiche dit six mois et 300 000, d'après le texte du PS. Écart à lever.
+- Jean-Luc Mélenchon : formation des policiers en deux ans, remplacement de l'IGPN,
+  statut de détresse environnementale (9 et 22 décembre). Son site demande une
+  vérification anti-robot : à relire à la main dans le programme.
+- Gabriel Attal et Raphaël Glucksmann : positions sur le grand âge (17 septembre).
+- Bruno Le Maire : 50 propositions (12 novembre), non reprises car il est classé retiré.

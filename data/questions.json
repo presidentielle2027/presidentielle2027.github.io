@@ -825,6 +825,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "la suppression de l'AME",
+        "source": {
+          "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+          "titre": "Réduire les aides sociales accessibles aux étrangers",
+          "type": "programme-officiel",
+          "date": "2026-11-30"
+        }
       }
     ]
   },

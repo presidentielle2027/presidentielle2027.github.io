@@ -193,10 +193,16 @@
         ]
       },
       {
-        "resume": "Il y aurait moins d’étudiants étrangers et moins de regroupements familiaux.",
-        "citation": "Réduire l'immigration étudiante",
+        "resume": "Le nombre d’étudiants étrangers serait divisé par deux. Ils devraient verser une caution. Il y aurait aussi moins de regroupements familiaux.",
+        "citation": "Diviser le flux par deux",
         "ancienne": false,
         "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin",
+            "titre": "Réduire l’immigration étudiante",
+            "type": "programme-officiel",
+            "date": "2026-11-30"
+          },
           {
             "url": "https://www.avecretailleau.fr/projet/theme/immigration",
             "titre": "Immigration - Le programme",
@@ -208,6 +214,12 @@
             "titre": "Présidentielle 2027 : Bruno Retailleau s’engage sur un plan d’économies de près de 200 milliards d’euros, s’il est élu",
             "type": "article-de-presse",
             "date": "2026-10-12"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/13/presidentielle-2027-bruno-retailleau-devoile-son-programme-toujours-plus-dur-pour-lutter-contre-l-immigration_6809292_823448.html",
+            "titre": "Présidentielle 2027 : Bruno Retailleau et le droit du sol (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-11-13"
           }
         ]
       },
@@ -238,15 +250,27 @@
         ]
       },
       {
-        "resume": "Naître en France ne suffirait plus pour devenir français.",
-        "citation": "la suppression du droit du sol simple",
+        "resume": "Naître en France ne suffirait plus pour devenir français. Il faudrait le demander, après dix ans en France et avec un casier vierge.",
+        "citation": "dix ans de vie en France, casier vierge, autonomie financière, assimilation vérifiée",
         "ancienne": false,
         "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+            "titre": "Supprimer le droit du sol",
+            "type": "programme-officiel",
+            "date": "2026-11-30"
+          },
           {
             "url": "https://www.avecretailleau.fr/projet/mesure/charte-republicaine",
             "titre": "Supprimer le droit du sol et revenir à l’assimilation",
             "type": "programme-officiel",
             "date": "2026-09-11"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/13/presidentielle-2027-bruno-retailleau-devoile-son-programme-toujours-plus-dur-pour-lutter-contre-l-immigration_6809292_823448.html",
+            "titre": "Présidentielle 2027 : Bruno Retailleau et le droit du sol (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-11-13"
           }
         ]
       }
@@ -655,6 +679,50 @@
             "titre": "Ce que contient le contre-budget du Rassemblement national",
             "type": "article-de-presse",
             "date": "2026-10-06"
+          }
+        ]
+      },
+      {
+        "resume": "L’impôt sur les bénéfices des entreprises aurait cinq taux : moins pour les petites, plus pour les grandes. Les taux ne sont pas dans son annonce.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.legifiscal.fr/actualites-fiscales/4748-proposition-rn-bareme-progressif-is-5-tranches-favorable-pme.html",
+            "titre": "Proposition du RN : un barème progressif d’IS de 5 tranches favorable aux PME",
+            "type": "article-de-presse",
+            "date": "2026-11-27"
+          },
+          {
+            "url": "https://www.france-epargne.fr/news/impot-sur-les-societes-marine-le-pen-promet-un-bareme-a-cinq-tranches-si-elle-est-elue",
+            "titre": "Impôt sur les sociétés : Marine Le Pen promet un barème à cinq tranches si elle est élue",
+            "type": "article-de-presse",
+            "date": "2026-11-26"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/26/presidentielle-2027-marine-le-pen-courtise-les-pme-avec-un-nouveau-projet-de-reforme-fiscale_6815572_823448.html",
+            "titre": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-11-26"
+          }
+        ]
+      },
+      {
+        "resume": "L’impôt supplémentaire sur les très grandes entreprises serait supprimé.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.france-epargne.fr/news/impot-sur-les-societes-marine-le-pen-promet-un-bareme-a-cinq-tranches-si-elle-est-elue",
+            "titre": "Impôt sur les sociétés : Marine Le Pen promet un barème à cinq tranches si elle est élue",
+            "type": "article-de-presse",
+            "date": "2026-11-26"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/26/presidentielle-2027-marine-le-pen-courtise-les-pme-avec-un-nouveau-projet-de-reforme-fiscale_6815572_823448.html",
+            "titre": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-11-26"
           }
         ]
       }
@@ -1615,6 +1683,44 @@
             "titre": "Après l’afflux de migrants à Ceuta, Édouard Philippe propose des mesures",
             "type": "article-de-presse",
             "date": "2026-08-10"
+          }
+        ]
+      },
+      {
+        "resume": "L’asile ne serait plus accordé à vie.",
+        "citation": "l’asile à vie serait supprimé",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "titre": "Immigration - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html",
+            "titre": "Présidentielle 2027 : l’immigration, un marqueur politique essentiel (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "resume": "Les étudiants étrangers devraient prouver qu’ils peuvent payer leurs études.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/immigration",
+            "titre": "Immigration - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html",
+            "titre": "Présidentielle 2027 : l’immigration, un marqueur politique essentiel (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-09"
           }
         ]
       }
@@ -3730,6 +3836,44 @@
             "titre": "Le plan d’Édouard Philippe contre le narcotrafic",
             "type": "site-de-parti",
             "date": "2026-05-21"
+          }
+        ]
+      },
+      {
+        "resume": "Le ministre de la Justice pourrait donner des ordres écrits aux procureurs sur des affaires précises.",
+        "citation": "adresser des instructions individuelles aux procureurs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/justice",
+            "titre": "Justice - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://www.lemonde.fr/idees/article/2026/12/11/presidentielle-2027-la-derive-illiberale-de-la-droite-en-matiere-de-justice_6820673_3232.html",
+            "titre": "Présidentielle 2027 : les programmes de la droite sur la justice (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "resume": "Les juges et les procureurs n’auraient plus le droit de se syndiquer.",
+        "citation": "Interdire aux magistrats de se syndiquer",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/justice",
+            "titre": "Justice - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://www.lemonde.fr/idees/article/2026/12/11/presidentielle-2027-la-derive-illiberale-de-la-droite-en-matiere-de-justice_6820673_3232.html",
+            "titre": "Présidentielle 2027 : les programmes de la droite sur la justice (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-11"
           }
         ]
       }
@@ -6609,6 +6753,12 @@
         "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
         "type": "article-de-presse",
         "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html",
+        "titre": "Présidentielle 2027 : l’immigration, un marqueur politique essentiel (abonnés)",
+        "type": "article-de-presse",
+        "date": "2026-12-09"
       }
     ],
     "mesures": [
@@ -6667,6 +6817,31 @@
             "titre": "Immigration : le projet de David Lisnard",
             "type": "programme-officiel",
             "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Une personne devenue française depuis peu, et qui a une autre nationalité, pourrait perdre la nationalité française après des délits graves et répétés.",
+        "citation": "des actes délictuels graves et répétés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+            "titre": "David Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance",
+            "type": "article-de-presse",
+            "date": "2026-12-11"
+          },
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
+            "titre": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
+            "type": "article-de-presse",
+            "date": "2026-12-16"
+          },
+          {
+            "url": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html",
+            "titre": "Éditorial sur le programme de David Lisnard (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-12"
           }
         ]
       }
@@ -9528,6 +9703,25 @@
             "date": "2026-11-12"
           }
         ]
+      },
+      {
+        "resume": "L’aide médicale d’État, qui paie les soins des étrangers sans papiers, serait supprimée. Seules les urgences vitales resteraient prises en charge.",
+        "citation": "la suppression de l'AME",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+            "titre": "Réduire les aides sociales accessibles aux étrangers",
+            "type": "programme-officiel",
+            "date": "2026-11-30"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/13/presidentielle-2027-bruno-retailleau-devoile-son-programme-toujours-plus-dur-pour-lutter-contre-l-immigration_6809292_823448.html",
+            "titre": "Présidentielle 2027 : Bruno Retailleau et le droit du sol (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-11-13"
+          }
+        ]
       }
     ]
   },
@@ -10054,6 +10248,25 @@
             "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
             "type": "article-de-presse",
             "date": "2026-11-15"
+          }
+        ]
+      },
+      {
+        "resume": "Une entreprise qui embauche une personne venue d’un pays hors d’Europe paierait une taxe de 1 000 euros par an.",
+        "citation": "Taxe de 1 000 euros par an à l’embauche d’un extra-européen",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/preference-nationale-la-proposition-du-rn-de-taxer-lembauche-de-travailleurs-etrangers-inquiete-les-entrepreneurs",
+            "titre": "Préférence nationale : la proposition du RN de taxer l’embauche de travailleurs étrangers inquiète les entrepreneurs",
+            "type": "article-de-presse",
+            "date": "2026-10-09"
+          },
+          {
+            "url": "https://www.lemonde.fr/economie/article/2026/10/08/budget-comment-marine-le-pen-veut-instaurer-la-preference-nationale-dans-le-secteur-prive_6789892_3234.html",
+            "titre": "Comment Marine Le Pen veut instaurer la préférence nationale dans le secteur privé (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-10-08"
           }
         ]
       }
@@ -16333,6 +16546,12 @@
         "titre": "Mélenchon backs regularisation migrant scheme",
         "type": "article-de-presse",
         "date": "2026-06-25"
+      },
+      {
+        "url": "https://www.lemonde.fr/societe/article/2026/12/09/presidentielle-2027-de-la-suppression-du-droit-du-sol-aux-plans-de-regularisation-l-immigration-s-impose-comme-un-marqueur-politique-essentiel_6819761_3224.html",
+        "titre": "Présidentielle 2027 : l’immigration, un marqueur politique essentiel (abonnés)",
+        "type": "article-de-presse",
+        "date": "2026-12-09"
       }
     ],
     "mesures": []
