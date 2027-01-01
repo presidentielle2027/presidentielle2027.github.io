@@ -1,6 +1,16 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Ajout de 84 mesures et de 10 positions nouvelles, avec leurs sources, dans onze thèmes",
+    "fichiers": [
+      "data/propositions.json",
+      "data/themes.json",
+      "data/questions.json"
+    ],
+    "commit": "457db93db6"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "88 mesures ajoutées pour seize candidats et onze positions nouvelles ; synthèses et questionnaire relus.",
     "fichiers": [
       "data/propositions.json",
