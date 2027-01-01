@@ -2491,6 +2491,28 @@
           "type": "article-de-presse",
           "date": "2026-10-14"
         }
+      },
+      {
+        "candidat_id": "delphine-batho",
+        "avis": "oppose",
+        "extrait": "Nous appelons à maintenir et à renforcer le soutien à l’Ukraine",
+        "source": {
+          "url": "https://www.generationecologie.fr/2026/02/24/soutien-indefectible-a-la-resistance-de-lukraine/",
+          "titre": "Слава Україні ! Soutien indéfectible à la résistance de l’Ukraine",
+          "type": "article-de-presse",
+          "date": "2026-02-24"
+        }
+      },
+      {
+        "candidat_id": "juan-branco",
+        "avis": "nuance",
+        "extrait": "Arrêt des livraisons d’armes à l’Ukraine",
+        "source": {
+          "url": "https://ruches.org/le-projet",
+          "titre": "La Voie - Programme de Juan Branco pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-07-16"
+        }
       }
     ]
   },

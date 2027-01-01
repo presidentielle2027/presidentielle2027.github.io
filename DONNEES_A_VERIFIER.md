@@ -1354,3 +1354,28 @@ l'écologie, Riner sur le pouvoir d'achat.
   - Éducation : Barbet, Batho, Billetdoux, Chevé, Durif, Lassalle, Markovic,
     Mathieu, Mlekuz, Petit, Rohou.
   - Écologie : Barbet, Chevé, Durif, Labib, Lalanne, Lassalle, Mathieu, Mlekuz.
+
+## 12. Défense, fiscalité, pouvoir d'achat, institutions : 1er janvier 2027
+
+Mesures ajoutées et quatre positions nouvelles : Batho sur la défense, Riner sur la
+fiscalité, Roussel et Zemmour sur les institutions.
+
+- **Gabriel Attal**, économies d'urgence : 15 milliards d'euros le 4 octobre, 20 le
+  15 octobre, sur son propre site. Les deux sont affichés.
+- **Marine Le Pen**, électricité à −30 % et salaires à +10 % sans cotisations : chiffres
+  du livret de 2022. Non repris.
+- **Delphine Batho**, Ukraine et budget de l'armée : textes de son mouvement, dont un
+  signé par la candidate.
+- **Juan Branco**, Ukraine : le programme ne parle que des livraisons d'armes. Classé
+  « entre les deux » dans le questionnaire.
+- **Philippe Petit**, SMIC : aucune citation directe trouvée. Absent de la question.
+- **Éric Zemmour**, plan de 280 milliards d'euros : le détail entre économies et baisses
+  d'impôts n'est pas donné par la source.
+- **Candidats sans position trouvée** dans les sources ouvertes :
+  - Défense : Barbet, Billetdoux, Chevé, Durif, Lassalle, Markovic, Mathieu,
+    Mikolajczak, Mlekuz, Riner, Rohou, Zemmour.
+  - Fiscalité : Batho, Billetdoux, Chevé, Durif, Lassalle, Markovic, Mathieu,
+    Mlekuz, Petit.
+  - Pouvoir d'achat : Barbet, Batho, Billetdoux, Chevé, Durif, Egger, Legendre,
+    Markovic, Mathieu, Mlekuz, Platret, Rohou.
+  - Institutions : Billetdoux, Labib, Lassalle, Riner.

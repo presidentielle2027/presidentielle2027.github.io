@@ -17,7 +17,8 @@
           "texte": [
             "Le budget. Attal vise 3 % du PIB en 2032 et 3,5 % en 2035, Villepin 3,5 % selon la croissance. Faut-il augmenter les dépenses ? Pour : {favorable:budget-defense}. Contre : {oppose:budget-defense}.",
             "L’OTAN. Le Pen et Dupont-Aignan quitteraient le commandement intégré en restant dans l’Alliance. Mélenchon en sortirait par étapes. Faut-il quitter l’OTAN ? Pour : {favorable:otan}. Contre : {oppose:otan}. Entre les deux : {nuance:otan}.",
-            "L’Ukraine. Faut-il arrêter l’aide de la France ? Pour : {favorable:aide-ukraine}. Contre : {oppose:aide-ukraine}. Entre les deux : {nuance:aide-ukraine}."
+            "L’Ukraine. Faut-il arrêter l’aide de la France ? Pour : {favorable:aide-ukraine}. Contre : {oppose:aide-ukraine}. Entre les deux : {nuance:aide-ukraine}.",
+            "Le service des jeunes. Philippe le rendrait obligatoire, militaire ou civil. Glucksmann prévoit dix mois de service civique obligatoire. Mélenchon prévoit un service obligatoire tourné vers le climat, payé au Smic."
           ]
         }
       ],
@@ -165,7 +166,8 @@
         {
           "titre": "Ce qui sépare les candidats",
           "texte": [
-            "Le déficit. Le Pen le ramènerait sous 3 % dès 2030, avec 140 milliards d’euros d’économies d’ici 2032. Attal et Polony visent ce seuil d’ici 2032, avec 150 milliards d’économies pour Attal. Philippe vise moins de 2,5 %. Pendant cinq ans, Attal exclut toute hausse d’impôt et Philippe tout nouvel impôt.",
+            "Le déficit. Le Pen le ramènerait sous 3 % dès 2030, Villepin en 2031, Attal et Polony d’ici 2032. Philippe vise moins de 2,5 %. Pendant cinq ans, Attal exclut toute hausse d’impôt et Philippe tout nouvel impôt.",
+            "Les économies. Lisnard en prévoit 200 milliards d’euros, Attal 150 milliards et Le Pen 140 milliards d’ici 2032. Retailleau annonce 197 milliards d’efforts, dont 146 pour réduire le déficit.",
             "La fortune. Faut-il rétablir un impôt sur l’ensemble du patrimoine ? Pour : {favorable:impot-fortune}. Contre : {oppose:impot-fortune}. Entre les deux : {nuance:impot-fortune}.",
             "L’héritage. Mélenchon le plafonnerait à 12 millions d’euros. Lisnard et Zemmour supprimeraient l’impôt entre parents et enfants. Faut-il taxer davantage les très gros héritages ? Pour : {favorable:gros-heritages}. Contre : {oppose:gros-heritages}.",
             "Les carburants. Faut-il baisser les taxes ? Pour : {favorable:taxes-carburants}. Contre : {oppose:taxes-carburants}. Entre les deux : {nuance:taxes-carburants}."
@@ -245,6 +247,7 @@
             "Changer de République. Faut-il passer à une VIe République ? Pour : {favorable:sixieme-republique}. Contre : {oppose:sixieme-republique}. Entre les deux : {nuance:sixieme-republique}.",
             "Le référendum à la demande des citoyens. Il faudrait 500 000 signatures pour Polony, 700 000 pour Egger et 2 millions pour Le Pen. Asselineau, Becht, Branco, Dupont-Aignan, Lalanne, Legendre, Lisnard, Mélenchon, Philippot, Rohou et Villepin y sont aussi favorables. Attal et Philippe organiseraient des consultations chaque année.",
             "Le mandat du président. Le Pen et Lisnard reviendraient à sept ans, renouvelables une fois pour Lisnard. Bertrand le limiterait à un seul mandat.",
+            "Les régions. Asselineau, Branco et Dupont-Aignan les supprimeraient. Lisnard les réunirait avec les départements en une cinquantaine de provinces.",
             "L’administration. Faut-il réduire le nombre d’agents publics ? Pour : {favorable:postes-publics}. Contre : {oppose:postes-publics}. Entre les deux : {nuance:postes-publics}."
           ]
         }
@@ -318,7 +321,7 @@
           "texte": [
             "Le montant du SMIC. Par mois et en net, Arthaud propose 2 200 euros, Kazib et Labib 2 000, Mélenchon 1 700 et Dupont-Aignan 1 600. Roussel propose 2 200 euros brut.",
             "Faut-il augmenter le SMIC plus vite que les prix ? Pour : {favorable:smic}. Contre : {oppose:smic}. Entre les deux : {nuance:smic}.",
-            "Le salaire net. Glucksmann et Lisnard baisseraient la CSG des actifs, et Zemmour la supprimerait. Polony et Villepin remplaceraient une partie des cotisations par la CSG. Philippe compte sur des économies sur les retraites, le chômage et les arrêts maladie.",
+            "Le salaire net. Glucksmann et Lisnard baisseraient la CSG des actifs. Attal et Zemmour la supprimeraient. Retailleau baisserait les cotisations. Polony et Villepin en remplaceraient une partie par la CSG. Philippe compte sur des économies sur les retraites, le chômage et les arrêts maladie.",
             "Le temps de travail. Faut-il supprimer la durée légale de 35 heures ? Pour : {favorable:temps-travail}. Contre : {oppose:temps-travail}. Entre les deux : {nuance:temps-travail}."
           ]
         }
