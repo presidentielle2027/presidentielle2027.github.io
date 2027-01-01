@@ -145,7 +145,7 @@ export default function PageAPropos() {
           Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis). L’hébergeur peut tenir des journaux de connexion.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Les portraits viennent de Wikimedia Commons, avec leur auteur et leur licence. Pour une demande de retrait, passez par le dépôt.
+          Les portraits viennent de Wikimedia Commons, sauf un tiré d’une vidéo YouTube sous licence libre. Leur auteur et leur licence sont indiqués. Pour une demande de retrait, passez par le dépôt.
         </p>
       </section>
     </div>

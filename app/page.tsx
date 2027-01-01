@@ -3,7 +3,15 @@ import BadgeAvis from '@/components/BadgeAvis';
 import CalendrierScrutin from '@/components/CalendrierScrutin';
 import IconeTheme from '@/components/IconeTheme';
 import PortraitCandidat from '@/components/PortraitCandidat';
-import { candidats, documents, getCandidat, getParti, nombrePropositions, statistiques, themes } from '@/lib/data';
+import {
+  candidats,
+  documents,
+  getCandidat,
+  getParti,
+  nombrePropositions,
+  statistiques,
+  themes,
+} from '@/lib/data';
 import { nomComplet, nomListe, pluriel } from '@/lib/format';
 import { enLice, type Avis } from '@/lib/schemas';
 import { questionnaireActif, questionsActives, type QuestionPositions } from '@/lib/test';
@@ -33,7 +41,11 @@ function Camp({ question, avis }: { question: QuestionPositions; avis: Avis }) {
       <BadgeAvis avis={avis} nombre={membres.length} />
       <span className="mt-2 flex flex-wrap gap-1.5">
         {membres.map((p) => (
-          <span key={p.candidat_id} title={nomComplet(getCandidat(p.candidat_id)!)}>
+          <span
+            key={p.candidat_id}
+            data-nom={nomComplet(getCandidat(p.candidat_id)!)}
+            className="nom-rapide"
+          >
             <PortraitCandidat candidat={getCandidat(p.candidat_id)!} taille={36} />
           </span>
         ))}
@@ -77,20 +89,32 @@ export default function Accueil() {
           )}
         </div>
         {/* Tous les candidats, même taille, ordre alphabétique : aucun n'est mis en avant. */}
-        <ul className="grid grid-cols-6 gap-2 sm:grid-cols-9 lg:grid-cols-6 lg:gap-3">
-          {engages.map((candidat) => (
-            <li key={candidat.id}>
-              <Link
-                href={`/candidats/${candidat.id}/`}
-                title={nomComplet(candidat)}
-                className="mosaique block rounded-full"
-              >
-                <PortraitCandidat candidat={candidat} taille={72} prioritaire />
-                {candidat.photo === null && <span className="sr-only">{nomComplet(candidat)}</span>}
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <div>
+          <ul className="portraits grid grid-cols-6 gap-2 sm:grid-cols-9 lg:grid-cols-6 lg:gap-3">
+            {engages.map((candidat) => (
+              <li key={candidat.id}>
+                <Link
+                  href={`/candidats/${candidat.id}/`}
+                  data-nom={nomComplet(candidat)}
+                  className="mosaique nom-rapide block rounded-full"
+                >
+                  <PortraitCandidat candidat={candidat} taille={72} prioritaire />
+                  {candidat.photo === null && (
+                    <span className="sr-only">{nomComplet(candidat)}</span>
+                  )}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm text-white/75">
+            <span className="si-souris">
+              Passez sur un portrait pour voir son nom, cliquez pour ouvrir sa fiche.
+            </span>
+            <span className="si-tactile">
+              Touchez un portrait pour voir son nom et ses positions.
+            </span>
+          </p>
+        </div>
       </section>
 
       <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
