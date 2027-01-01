@@ -9,6 +9,7 @@ import {
   lirePlan,
   ouverts,
   pageIntrouvable,
+  deplacee,
   passages,
   trancher,
   type File,
@@ -71,6 +72,15 @@ describe('pages', () => {
       `<script>${n}</script><p id="${n}">La retraite à <b>60 ans</b> pour tous les salariés</p>`;
     expect(passages(page(1))).toEqual(passages(page(2)));
     expect(passages(page(1))).toEqual(['La retraite à 60 ans pour tous les salariés']);
+  });
+
+  it('ignore l’année des mentions de bas de page', () => {
+    expect(passages('<p>© 2027 Site édité dans le cadre de la campagne</p>')).toEqual([]);
+  });
+
+  it('repère une page déplacée, sans se tromper sur une barre ou un « www. »', () => {
+    expect(deplacee('https://www.a.fr/programme/ecole', 'https://a.fr/programme/ecole/')).toBe(false);
+    expect(deplacee('https://a.fr/priorites/ecole', 'https://a.fr/programme')).toBe(true);
   });
 
   it('ignore un compteur qui bouge, jamais un chiffre de programme', () => {

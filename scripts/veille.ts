@@ -29,6 +29,7 @@ import {
   JOURS_AVANT_RETARD,
   JOURS_SANS_DONNEE,
   LIBELLES_GENRE,
+  deplacee,
   GENRES,
   ajouterArticle,
   ajouterConstat,
@@ -370,6 +371,10 @@ async function verifierLesSources(): Promise<void> {
     if (pageIntrouvable(reponse.html) || accueil) {
       constater(`lien ${source.url}`, 'source', source.url, 'La page n’existe plus, bien qu’elle réponde.', jour);
       return;
+    }
+    if (deplacee(source.url, reponse.adresse)) {
+      const detail = `Page déplacée vers ${reponse.adresse} : vérifier que le texte cité y est, puis corriger l’adresse.`;
+      constater(`deplacee ${source.url}`, 'source', source.url, detail, jour);
     }
     if (TYPES_PAGE_VIVANTE.includes(source.type)) await comparer(source.url, hoteDe(source.url));
   });

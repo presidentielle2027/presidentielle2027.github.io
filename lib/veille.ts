@@ -198,6 +198,21 @@ const COMPTEUR =
 /** Nombre d'adhérents, avec la date du décompte : le reste de la phrase compte. */
 const ADHERENTS = /\d[\d ]* adhérents(?: au \d{1,2}(?:er)? \p{L}+ \d{4})?/giu;
 
+/** Mention légale du bas de page : son année change seule, chaque 1er janvier. */
+const DROITS = /^(?:©|copyright\b)/i;
+
+/**
+ * La page a-t-elle changé d'adresse ? Un site refait renvoie souvent l'ancienne
+ * vers une page générale, où la phrase citée n'est plus.
+ */
+export function deplacee(demandee: string, obtenue: string): boolean {
+  const chemin = (url: string) => {
+    const u = new URL(url);
+    return u.hostname.replace(/^www\./, '') + u.pathname.replace(/\/+$/, '');
+  };
+  return chemin(demandee) !== chemin(obtenue);
+}
+
 /** Passages lisibles d'une page : ce qui se compare d'un passage à l'autre. */
 export function passages(html: string): string[] {
   const texte = html
@@ -212,7 +227,7 @@ export function passages(html: string): string[] {
       texte
         .split('\n')
         .map((l) => l.replace(/\s+/g, ' ').trim())
-        .filter((l) => l.length >= 25 && !COMPTEUR.test(l))
+        .filter((l) => l.length >= 25 && !COMPTEUR.test(l) && !DROITS.test(l))
         .map((l) => l.replace(ADHERENTS, '… adhérents')),
     ),
   ];
