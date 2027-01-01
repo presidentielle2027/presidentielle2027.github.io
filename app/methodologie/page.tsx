@@ -278,7 +278,7 @@ export default function PageMethodologie() {
           <li>Même structure, même ton et même niveau de détail pour tous.</li>
           <li>Ordre alphabétique partout, sauf dans votre résultat au questionnaire.</li>
           <li>Aucune couleur ne porte seule une information. La couleur d’un parti n’est qu’un repère à côté de son nom.</li>
-          <li>Le portrait est l’image de l’article Wikipédia en français. Sans article, c’est un portrait libre publié sur Wikimedia Commons. Il est seulement recadré.</li>
+          <li>Le portrait est l’image de l’article Wikipédia en français. Sans article, c’est un portrait libre ou une photo publiée avec autorisation. Il est recadré, et parfois éclairci.</li>
         </ul>
       </section>
 
@@ -306,9 +306,9 @@ export default function PageMethodologie() {
         </h2>
         <p className="max-w-2xl text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Les portraits viennent de Wikimedia Commons, qui n’héberge que des fichiers librement
-          réutilisables, sauf deux : l’un vient d’une vidéo YouTube sous licence Creative Commons, l’autre du site du candidat, qui autorise la reproduction. Chacun est repris avec son auteur et sa licence, comme toute autre
-          source du site. Les {statistiques.candidats - candidats.filter((c) => c.photo !== null).length}{' '}
-          candidats pour lesquels aucune image libre n’existe conservent un monogramme.
+          réutilisables, sauf huit : une image de vidéo YouTube sous licence Creative Commons, une photo d’un
+          site de campagne qui permet la reproduction, et six photos publiées avec autorisation. Chacune est
+          créditée ci-dessous. Pour faire retirer une photo, signalez-la depuis la page À propos.
         </p>
         <ul className="grid gap-x-6 gap-y-1.5 text-xs text-encre-600 sm:grid-cols-2 dark:text-encre-400">
           {candidats
