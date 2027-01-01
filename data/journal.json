@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "9 portraits libres ajoutés (Branco, Egger, Mathieu, Mikolajczak, Mlekuz, Platret, Polony, Riner, Rohou)",
+    "fichiers": [
+      "candidats.json"
+    ],
+    "commit": "d22ddf5572"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "2 positions mises à jour (Philippe, Retailleau : écologie) · 1 position revérifiée (Mélenchon : Europe) · 5 sources ajoutées · 1 réponse ajoutée au questionnaire (Villepin : taxes sur les carburants)",
     "fichiers": [
       "propositions.json",
