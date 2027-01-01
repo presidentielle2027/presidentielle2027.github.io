@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Portrait de Jean-François Legendre ajouté, depuis son site de campagne.",
+    "fichiers": [
+      "data/candidats.json"
+    ],
+    "commit": "6c16d95e0e"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Portraits : Augustin Billetdoux ajouté, Sylvain Durif et Olivier Becht remplacés par des images libres de droits.",
     "fichiers": [
       "data/candidats.json"
