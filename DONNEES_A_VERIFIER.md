@@ -1178,12 +1178,18 @@ exprimées ainsi : le SMIC (brut contre net) et la revalorisation des enseignant
 (horizons différents).
 
 ### Portraits
-49 candidats sur 55 ont un portrait libre, repris de Wikimedia Commons avec son
-auteur et sa licence. Six n'en ont aucun et gardent un monogramme : **Selma
-Labib, Mira Markovic, Jean-François Legendre, Augustin Billetdoux, Joël Chevé,
-Christian Collovati**.
+50 candidats sur 57 ont un portrait libre, avec son auteur et sa licence. Sept n'en
+ont aucun et gardent un monogramme : **Selma Labib, Mira Markovic, Jean-François
+Legendre, Joël Chevé, Christian Collovati, Didier Barbet, Philippe Petit**.
 
-Recherche du 1er janvier 2027 pour ces six noms : Commons, Wikidata, Openverse,
+Contrôle du 2 janvier 2027 : deux fichiers avaient été supprimés de Commons, faute
+d'autorisation (Sylvain Durif à la flûte, Olivier Becht en 2026). Les deux portraits
+sont remplacés. Celui de Sylvain Durif date de 2013 ; une demande de suppression a été
+faite en octobre 2026 par un compte qui dit être Sylvain Durif et juge l'image
+mauvaise : à surveiller. Celui d'Augustin Billetdoux vient d'une vidéo de 2014 de la
+librairie Mollat sur son roman « Les Joueuses ».
+
+Recherche des 1er et 2 janvier 2027 pour les sept noms restants : Commons, Wikidata, Openverse,
 vidéos YouTube sous licence libre et site officiel. Leurs sites réservent leurs
 photos ou ne donnent aucune autorisation. Il faut donc leur accord écrit, ou
 qu'ils déposent une photo sur Commons. « À titre d'information » ou « droit de
@@ -1199,8 +1205,7 @@ Trois points à garder en tête :
   Wikipédia en français, sans la regarder. C'est délibéré - choisir
   soi-même reviendrait à décider quelle photographie avantage ou dessert qui.
 - **La qualité est donc inégale.** Plusieurs portraits sont des prises de vue
-  en tribune, micro à la bouche ou de profil ; celui de Sylvain Durif le montre
-  en train de jouer d'une flûte. C'est ce que Commons propose.
+  en tribune, micro à la bouche ou de profil. C'est ce que Commons propose.
 - **Le recadrage est automatique** : carré pris au ras du haut de l'image. Le
   résultat est correct dans l'ensemble, quelques cadrages restent perfectibles.
 

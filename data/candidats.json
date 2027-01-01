@@ -1050,10 +1050,10 @@
     "derniere_verification": "2026-10-09",
     "photo": {
       "fichier": "olivier-becht.webp",
-      "auteur": "Dominique Giannelli",
-      "licence": "CC BY 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by/4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_en_2026_(cropped).png",
+      "auteur": "Palácio do Planalto",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_(cropped).jpg",
       "description": "Portrait d’Olivier Becht"
     },
     "biographie": {
@@ -2011,10 +2011,10 @@
     "derniere_verification": "2026-10-09",
     "photo": {
       "fichier": "sylvain-durif.webp",
-      "auteur": "ThimGui",
-      "licence": "CC0",
-      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif.jpg",
+      "auteur": "chatzefratz, image tirée d’une vidéo, recadrée et éclaircie",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png",
       "description": "Portrait de Sylvain Durif"
     },
     "biographie": {
@@ -8392,7 +8392,14 @@
       }
     ],
     "derniere_verification": "2026-12-29",
-    "photo": null,
+    "photo": {
+      "fichier": "augustin-billetdoux.webp",
+      "auteur": "Librairie Mollat, image tirée d’une vidéo de 2014, recadrée",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://www.youtube.com/watch?v=F5j7uefzqh8",
+      "description": "Portrait d’Augustin Billetdoux"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
