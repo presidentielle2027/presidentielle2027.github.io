@@ -90,7 +90,7 @@
           "texte": [
             "Les salaires des enseignants. Philippe promet 20 % de plus sur le quinquennat, Polony au moins 20 %, Mélenchon environ 15 %, Glucksmann 10 à 25 % et Villepin au moins 10 %. Dupont-Aignan prévoit 15 % en quatre ans. Lisnard prévoit 20 % en cinq ans, avec plus de présence et d’évaluations. Le Pen prévoit 3 % par an. Attal ajouterait 200 euros par mois, et Retailleau 135 à 300 euros net selon la carrière.",
             "La taille des classes. Mélenchon vise 19 élèves en moyenne et 160 000 recrutements. Roussel recruterait 90 000 enseignants, pour 2 à 4 élèves de moins par classe. Attal passerait sous 20 élèves en primaire.",
-            "Les examens. Dupont-Aignan et Retailleau créeraient un examen d’entrée au collège, et Lisnard un examen de fin de primaire. Zemmour en placerait un à chaque étape et, comme Philippot, mettrait fin au collège unique.",
+            "Les examens. Dupont-Aignan et Retailleau créeraient un examen d’entrée au collège, et Becht et Lisnard un examen de fin de primaire. Zemmour en placerait un à chaque étape et, comme Philippot, mettrait fin au collège unique.",
             "L’autonomie des écoles. Philippe laisserait les établissements choisir leurs horaires et leurs méthodes. Retailleau créerait mille écoles autonomes volontaires. Becht et Lisnard laisseraient les directions recruter leur équipe. Branco intégrerait les écoles privées au service public.",
             "Parcoursup. Faut-il conserver la plateforme ? Pour : {favorable:parcoursup}. Contre : {oppose:parcoursup}. Entre les deux : {nuance:parcoursup}.",
             "L’uniforme. Faut-il le rendre obligatoire ? Pour : {favorable:uniforme}. Contre : {oppose:uniforme}. Entre les deux : {nuance:uniforme}."
@@ -133,7 +133,7 @@
             "Rester ou partir. Branco et Egger laisseraient les électeurs décider par un vote. Dupont-Aignan veut la sortie, mais la soumettrait à un référendum. La France doit-elle quitter l’Union européenne ? Pour : {favorable:sortie-ue}. Contre : {oppose:sortie-ue}.",
             "Le partage des pouvoirs. Faut-il en donner davantage à l’Union ? Pour : {favorable:pouvoirs-ue}. Contre : {oppose:pouvoirs-ue}.",
             "Changer les règles. Mélenchon désobéirait aux décisions qu’il juge contraires aux intérêts des Français. Retailleau écarterait le droit européen quand il contredit la Constitution. Le Pen réduirait la contribution française. Attal créerait des « États-Unis d’Europe » avec quelques pays volontaires, et Becht une confédération de 6 à 10 pays. Glucksmann supprimerait le droit de veto. Roussel refuse une Europe fédérale.",
-            "Le commerce. Barbet taxerait les importations. Mélenchon suspendrait les règles de libre-échange par un vote du Parlement, et Branco bloquerait les négociations. Philippe veut protéger le marché européen face à la Chine. Polony et Villepin taxeraient davantage le carbone des produits importés."
+            "Le commerce. Asselineau rétablirait des droits de douane français. Barbet taxerait les importations. Mélenchon suspendrait les règles de libre-échange par un vote du Parlement, et Branco bloquerait les négociations. Philippe veut protéger le marché européen face à la Chine. Polony et Villepin taxeraient davantage le carbone des produits importés."
           ]
         }
       ],
@@ -166,7 +166,7 @@
         {
           "titre": "Ce qui sépare les candidats",
           "texte": [
-            "Le déficit. Le Pen le ramènerait sous 3 % dès 2030, Villepin en 2031, Attal et Polony d’ici 2032. Philippe vise moins de 2,5 %. Pendant cinq ans, Attal exclut toute hausse d’impôt et Philippe tout nouvel impôt.",
+            "Le déficit. Le Pen le ramènerait sous 3 % dès 2030, Villepin en 2031, Attal et Polony d’ici 2032. Philippe vise moins de 2,5 %. Pendant cinq ans, Attal exclut toute hausse d’impôt et Philippe tout nouvel impôt. Becht baisserait toutes les dépenses de 3 %, sans toucher aux taux d’impôt.",
             "Les économies. Lisnard en prévoit 200 milliards d’euros, Attal 150 milliards et Le Pen 140 milliards d’ici 2032. Retailleau annonce 197 milliards d’efforts, dont 146 pour réduire le déficit.",
             "La fortune. Faut-il rétablir un impôt sur l’ensemble du patrimoine ? Pour : {favorable:impot-fortune}. Contre : {oppose:impot-fortune}. Entre les deux : {nuance:impot-fortune}.",
             "L’héritage. Mélenchon le plafonnerait à 12 millions d’euros. Lisnard et Zemmour supprimeraient l’impôt entre parents et enfants. Faut-il taxer davantage les très gros héritages ? Pour : {favorable:gros-heritages}. Contre : {oppose:gros-heritages}.",
@@ -207,7 +207,7 @@
             "Les travailleurs sans papiers. Glucksmann en régulariserait environ 300 000. Roussel donnerait la priorité à ceux qui travaillent déjà en France. Faut-il régulariser largement ? Pour : {favorable:regularisation}. Contre : {oppose:regularisation}.",
             "Le droit du sol. Faut-il le supprimer ? Pour : {favorable:droit-du-sol}. Contre : {oppose:droit-du-sol}. Entre les deux : {nuance:droit-du-sol}.",
             "Le référendum. Le Pen, Lisnard, Retailleau et Zemmour en organiseraient un sur l’immigration, et Dupont-Aignan sur le droit du sol. Glucksmann réunirait plutôt une convention citoyenne.",
-            "L’asile. Branco, Lisnard, Polony et Retailleau feraient examiner les demandes hors de France. Collovati supprimerait le droit d’asile."
+            "L’asile. Becht, Branco, Lisnard, Polony et Retailleau feraient examiner les demandes hors de France. Collovati supprimerait le droit d’asile."
           ]
         }
       ],
@@ -409,7 +409,7 @@
             "Les déserts médicaux. Batho, Mélenchon et Mikolajczak encadreraient l’installation des médecins. Polony imposerait trois ans de service aux nouveaux médecins de certaines spécialités, et Philippe une semaine par an à chaque médecin. Il encadrerait leur installation si aucun accord n’est trouvé en un an. Attal et Lisnard garderaient la liberté d’installation. Retailleau et Zemmour feraient appel aux médecins retraités.",
             "La formation. Attal veut former 20 000 médecins par an, et Philippe 14 000. Dupont-Aignan en formerait 50 % de plus. Lisnard doublerait le nombre d’étudiants d’ici 2030, et Polony ouvrirait 4 000 places de plus par an.",
             "Le financement. Roussel rembourserait les soins à 100 %, et Branco créerait une Sécurité sociale unique à la place des mutuelles. Villepin plafonnerait ce qui reste à payer selon le revenu. Lisnard mettrait l’assurance maladie en concurrence. Legendre réduirait les remboursements.",
-            "L’aide médicale d’État, qui couvre les soins d’étrangers sans papiers. Faut-il la supprimer ? Pour : {favorable:aide-medicale-etat}. Contre : {oppose:aide-medicale-etat}.",
+            "L’aide médicale d’État, qui couvre les soins d’étrangers sans papiers. Faut-il la supprimer ? Pour : {favorable:aide-medicale-etat}. Contre : {oppose:aide-medicale-etat}. Entre les deux : {nuance:aide-medicale-etat}.",
             "L’aide à mourir. Faut-il conserver la loi adoptée en juillet 2026 ? Pour : {favorable:aide-a-mourir}. Contre : {oppose:aide-a-mourir}. Entre les deux : {nuance:aide-a-mourir}."
           ]
         }

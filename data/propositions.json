@@ -4070,6 +4070,19 @@
             "date": "2026-01-09"
           }
         ]
+      },
+      {
+        "resume": "Réparer, réutiliser et recycler créeraient un million d’emplois, selon elle.",
+        "citation": "peut créer 1 million d’emplois durables et non délocalisables",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+            "titre": "Sécurité climatique : transition énergétique et paix | Delphine Batho",
+            "type": "programme-officiel",
+            "date": "2026-10-08"
+          }
+        ]
       }
     ]
   },
@@ -7876,6 +7889,19 @@
             "date": "2026-09-18"
           }
         ]
+      },
+      {
+        "resume": "Les allocations familiales seraient réservées aux Français.",
+        "citation": "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/priorites",
+            "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -7921,6 +7947,32 @@
             "titre": "Zemmour confirme qu’il sera candidat à l’élection présidentielle en France et durcit encore son discours sur l’immigration",
             "type": "article-de-presse",
             "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les mineurs n’auraient plus droit à une peine réduite en raison de leur âge.",
+        "citation": "l’excuse de minorité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/priorites",
+            "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Une nouvelle loi viserait les casseurs.",
+        "citation": "loi anti-casseurs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/priorites",
+            "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
           }
         ]
       }
@@ -7988,7 +8040,7 @@
     "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -7998,7 +8050,34 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les taxes sur l’électricité baisseraient aussi.",
+        "citation": "la baisse des taxes sur l’électricité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/simulateur",
+            "titre": "Simulateur de pouvoir d’achat - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les retraités gagneraient seulement sur le carburant et l’électricité, pas sur la CSG.",
+        "citation": "Pour un retraité, le calcul porte sur le carburant et l’électricité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/simulateur",
+            "titre": "Simulateur de pouvoir d’achat - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "zemmour-logement",
@@ -8065,6 +8144,32 @@
             "date": "2026-09-13"
           }
         ]
+      },
+      {
+        "resume": "L’école donnerait plus de place à l’histoire et à la culture françaises.",
+        "citation": "la transmission de notre histoire et de notre culture",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/priorites",
+            "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les formations à l’intelligence artificielle seraient renforcées.",
+        "citation": "renforcer la formation à l’intelligence artificielle",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+            "titre": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027",
+            "type": "article-de-presse",
+            "date": "2026-09-13"
+          }
+        ]
       }
     ]
   },
@@ -8093,7 +8198,34 @@
         "date": "2026-11-12"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les soignants auraient plus de pouvoir dans les hôpitaux.",
+        "citation": "rendre le pouvoir aux soignants à l’hôpital",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/priorites",
+            "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Il agirait contre le manque de médecins dans certains territoires. La méthode n’est pas précisée.",
+        "citation": "Agir contre les déserts médicaux",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ericzemmour.fr/priorites",
+            "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "melenchon-sante",
@@ -9172,6 +9304,32 @@
             "date": "2026-07-07"
           }
         ]
+      },
+      {
+        "resume": "La France quitterait aussi la Cour européenne des droits de l’homme.",
+        "citation": "Cour européenne des droits de l'homme",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/voeux-pour-2027-de-francois-asselineau",
+            "titre": "Vœux pour 2027 de François Asselineau",
+            "type": "site-de-parti",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Elle fixerait de nouveau ses droits de douane, surtout pour l’agriculture.",
+        "citation": "rétablissement de droits de douane modulables",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/voeux-pour-2027-de-francois-asselineau",
+            "titre": "Vœux pour 2027 de François Asselineau",
+            "type": "site-de-parti",
+            "date": "2026-12-31"
+          }
+        ]
       }
     ]
   },
@@ -9429,7 +9587,21 @@
         "date": "2026-09-26"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Total devrait vendre son carburant sans faire de bénéfice.",
+        "citation": "obliger Total à vendre son carburant à prix coûtant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+            "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+            "type": "site-de-parti",
+            "date": "2026-09-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "polony-immigration",
@@ -9801,7 +9973,7 @@
     "citation": "L’exercice des mandats électifs sera limité dans le temps, à deux mandats pour une même fonction",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9811,7 +9983,34 @@
         "date": "2026-11-05"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les procureurs ne dépendraient plus du ministère de la Justice.",
+        "citation": "parquet indépendant du ministère de la Justice",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "titre": "programme-2027",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "resume": "Un seul organisme gérerait les aides sociales.",
+        "citation": "aides sociales gérées par un organisme unique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "titre": "programme-2027",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "mikolajczak-ecologie",
@@ -9917,7 +10116,7 @@
     "citation": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9927,7 +10126,21 @@
         "date": "2026-11-18"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les aides aux entreprises seraient versées sous conditions.",
+        "citation": "aides aux entreprises sous conditions",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "titre": "programme-2027",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "mikolajczak-education",
@@ -9965,7 +10178,7 @@
     "citation": "les installations de médecins libéraux sont conditionnées aux besoins prioritaires",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9975,7 +10188,21 @@
         "date": "2026-11-05"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La publicité pour les produits ultra-transformés serait interdite.",
+        "citation": "interdiction de la publicité pour les produits ultra-transformés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/programme-2027/",
+            "titre": "programme-2027",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "mikolajczak-logement",
@@ -10028,7 +10255,7 @@
     "citation": "Une proposition de loi détaillée est prête, pour réguler l’installation des médecins et créer des centres de santé",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10038,7 +10265,21 @@
         "date": "2026-10-08"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Un Défenseur de la santé pourrait enquêter. Les citoyens pourraient le saisir.",
+        "citation": "doté de pouvoirs d’enquête, qui pourra être saisi par les citoyennes et citoyens",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+            "titre": "La pleine santé : santé environnementale | Delphine Batho",
+            "type": "programme-officiel",
+            "date": "2026-10-08"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "batho-institutions",
@@ -10049,7 +10290,7 @@
     "citation": "Le Parlement sera saisi d’une loi de séparation des lobbies et de l’État",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10059,7 +10300,21 @@
         "date": "2026-11-02"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les règles changeraient moins souvent et seraient plus simples.",
+        "citation": "pour que les normes ne changent pas en permanence",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+            "titre": "République terrestre et écologie | Delphine Batho 2027",
+            "type": "programme-officiel",
+            "date": "2026-11-02"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "batho-securite",
@@ -10132,7 +10387,7 @@
     "citation": "la loi de finances adoptée par le Parlement sera soumise à référendum",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10142,7 +10397,21 @@
         "date": "2026-11-04"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les citoyens pourraient proposer leur propre budget, soumis au vote.",
+        "citation": "eux-mêmes un budget",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+            "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+            "type": "programme-officiel",
+            "date": "2026-11-04"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "egger-retraites",
@@ -10335,6 +10604,19 @@
             "date": "2027-01-01"
           }
         ]
+      },
+      {
+        "resume": "Tous les travailleurs auraient un CDI. La sous-traitance serait supprimée.",
+        "citation": "Fin de la sous-traitance et CDI pour tous",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://anasse2027.fr/programme",
+            "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -10487,6 +10769,19 @@
             "date": "2026-06-01"
           }
         ]
+      },
+      {
+        "resume": "Il soutient le droit de la Kanaky, la Nouvelle-Calédonie, à décider de son avenir.",
+        "citation": "l’auto-détermination de tous les peuples opprimés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://anasse2027.fr/programme",
+            "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -10547,7 +10842,7 @@
     "citation": "Revenu étudiant à hauteur du SMIC, financé par le patronat.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10557,7 +10852,34 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Parcoursup serait supprimé.",
+        "citation": "Abrogation de Parcoursup",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://anasse2027.fr/programme",
+            "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Les journées de 8 heures à 18 heures et les classes surchargées prendraient fin.",
+        "citation": "En finir avec les journées de 8h-18h et les classes surchargées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://anasse2027.fr/programme",
+            "titre": "Programme d'Anasse Kazib pour la présidentielle 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "kazib-ecologie",
@@ -10739,7 +11061,7 @@
     "citation": "L'augmentation des impôts concernera uniquement les hauts revenus",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10755,7 +11077,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La finance internationale serait taxée.",
+        "citation": "la finance internationale. Il faut donc la taxer",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+            "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "legendre-logement",
@@ -10793,7 +11129,7 @@
     "citation": "Nous sommes résolument en faveur du nucléaire",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10803,7 +11139,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les petits agriculteurs seraient aidés en priorité, avec un numéro d’urgence.",
+        "citation": "L'aide aux petits agriculteurs sera une priorité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+            "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "legendre-europe",
@@ -10947,7 +11297,7 @@
     "citation": "un mix associant nucléaire, énergies renouvelables et nouvelles technologies de stockage",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10963,7 +11313,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Un plan de 30 milliards d’euros protégerait le pays des effets du changement climatique.",
+        "citation": "plan national de 30 milliards d’euros",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-8/",
+            "titre": "Un nouveau modèle d'organisation de la République et des Libertés - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "becht-pouvoir-d-achat",
@@ -10974,7 +11338,7 @@
     "citation": "un revenu permanent jamais en deçà du salaire minimum",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10990,7 +11354,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’accueil des enfants avant et après l’école serait presque gratuit, hors repas.",
+        "citation": "nous rendrons le périscolaire quasi gratuit, hors prix du repas",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "becht-retraites",
@@ -11037,6 +11415,19 @@
             "date": "2026-12-29"
           }
         ]
+      },
+      {
+        "resume": "Chacun pourrait prendre douze mois de pause payée au cours de sa vie.",
+        "citation": "12 mois sabbatiques rémunérés tout au long de la vie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -11049,7 +11440,7 @@
     "citation": "rénover l’existant pour faire disparaître l’insalubre, et construire du neuf",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11059,7 +11450,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les demandeurs seraient orientés vers les communes où des logements sont vides.",
+        "citation": "en orientant les demandeurs vers les communes où l’offre est excédentaire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "becht-sante",
@@ -11077,7 +11482,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11087,7 +11492,47 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La consultation passerait peu à peu à 40 euros.",
+        "citation": "La consultation sera progressivement portée à 40 euros",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-6/",
+            "titre": "Un nouveau modèle de santé - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les médicaments seraient vendus à la dose, et non plus à la boîte.",
+        "citation": "les médicaments seront enfin délivrés à la dose",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-6/",
+            "titre": "Un nouveau modèle de santé - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Presque chaque département aurait une faculté de médecine.",
+        "citation": "une faculté de médecine dans presque chaque département",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-6/",
+            "titre": "Un nouveau modèle de santé - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "becht-securite",
@@ -11128,6 +11573,45 @@
             "date": "2026-10-08"
           }
         ]
+      },
+      {
+        "resume": "Des peines de trois jours de prison seraient créées.",
+        "citation": "trois jours de cellule dans des lieux dédiés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "titre": "Un nouveau modèle de sécurité - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les mineurs les plus difficiles iraient dans des écoles « de la dernière chance ».",
+        "citation": "des écoles de la dernière chance pour les mineurs les plus difficiles",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "titre": "Un nouveau modèle de sécurité - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les grandes villes pourraient créer une police armée des transports.",
+        "citation": "pourront créer une police intercommunale des transports",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "titre": "Un nouveau modèle de sécurité - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
       }
     ]
   },
@@ -11140,7 +11624,7 @@
     "citation": "une politique migratoire fondée sur le mérite et les projets",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11150,7 +11634,47 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’asile serait accordé pour un temps limité, avant un retour au pays.",
+        "citation": "L’asile, enfin, sera limité dans le temps",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "titre": "Un nouveau modèle de sécurité - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les demandes d’asile seraient faites à l’étranger. Sur place, elles seraient étudiées dans des centres fermés.",
+        "citation": "Toute demande devra d’abord être déposée dans un centre à l’étranger",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "titre": "Un nouveau modèle de sécurité - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Le titre de séjour pour se faire soigner serait supprimé, sauf cas humanitaire.",
+        "citation": "y compris le titre étranger malade",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-7/",
+            "titre": "Un nouveau modèle de sécurité - projet d’Olivier Becht",
+            "type": "programme-officiel",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "becht-institutions",
@@ -11195,6 +11719,19 @@
             "titre": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\"",
             "type": "article-de-presse",
             "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Cinquante citoyens tirés au sort contrôleraient les dépenses publiques.",
+        "citation": "animée par 50 citoyens tirés au sort pour deux ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-8/",
+            "titre": "Un nouveau modèle d'organisation de la République et des Libertés - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
           }
         ]
       }
@@ -11244,6 +11781,19 @@
             "date": "2026-10-11"
           }
         ]
+      },
+      {
+        "resume": "Après le CM2, une année de plus aiderait les élèves en difficulté avant le collège.",
+        "citation": "Une classe passerelle, après le CM2",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "titre": "Un nouveau modèle économique - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -11277,6 +11827,32 @@
             "titre": "Olivier Becht : \"Je suis candidat à l’élection présidentielle\"",
             "type": "article-de-presse",
             "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Une police européenne lutterait contre les mafias et le trafic de drogue.",
+        "citation": "FBI européen contre les mafias et le narcotrafic",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-9/",
+            "titre": "Un nouveau modèle de rayonnement - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Une taxe aux frontières viserait les produits moins respectueux de l’environnement et des salariés.",
+        "citation": "taxe environnementale et sociale aux frontières",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-9/",
+            "titre": "Un nouveau modèle de rayonnement - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
           }
         ]
       }
@@ -11325,7 +11901,7 @@
         "valeur_comparable": 50
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11335,7 +11911,34 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La moitié des normes et des démarches serait supprimée en deux ans.",
+        "citation": "La moitié de ces normes et des procédures sera supprimée en 2 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "titre": "Un nouveau modèle économique - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Un fonds public placerait l’épargne des Français dans des entreprises en France.",
+        "citation": "nous créerons un fonds souverain français",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-4/",
+            "titre": "Un nouveau modèle économique - Olivier Becht Président 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bertrand-sante",
@@ -11346,7 +11949,7 @@
     "citation": "Ce n’est pas à Bercy de définir les priorités de notre politique de santé.",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11356,7 +11959,21 @@
         "date": "2026-12-10"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les soignants partageraient mieux les données médicales, pour éviter les examens en double.",
+        "citation": "l’insuffisance du partage des données médicales",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+            "titre": "Santé : « On ne redressera pas la France en renonçant à soigner les Français »",
+            "type": "site-de-campagne",
+            "date": "2026-12-10"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bertrand-fiscalite",
@@ -11448,6 +12065,38 @@
             "titre": "Rencontres économiques d'Aix : « Il faut une République des territoires et un mandat unique », pour Xavier Bertrand (entretien à La Provence repris par Nous Fra",
             "type": "site-de-parti",
             "date": "2026-07-04"
+          }
+        ]
+      },
+      {
+        "resume": "Les préfets et les élus locaux pourraient adapter les règles à leur territoire.",
+        "citation": "donner aux préfets et aux élus locaux la possibilité d’adapter les règles",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
+            "titre": "Congrès des maires de l’Aisne : simplifier l’organisation territoriale",
+            "type": "site-de-campagne",
+            "date": "2026-11-13"
+          }
+        ]
+      },
+      {
+        "resume": "En juillet 2026, il parlait d’un mandat unique de cinq ans. En août, il parlait d’un retour au mandat de sept ans.",
+        "citation": "un mandat unique de cinq ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/07/rencontres-economiques-daix-il-faut-une-republique-des-territoires-et-un-mandat-unique-pour-xavier-bertrand-la-provence/",
+            "titre": "Rencontres économiques d’Aix : « Il faut une République des territoires et un mandat unique » (La Provence, repris par Nous France)",
+            "type": "article-de-presse",
+            "date": "2026-07-05"
+          },
+          {
+            "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+            "titre": "Présidentielle 2027 : Xavier Bertrand, un non candidat en campagne (L’Opinion, repris par Nous France)",
+            "type": "article-de-presse",
+            "date": "2026-08-19"
           }
         ]
       }
@@ -11673,6 +12322,19 @@
             "date": "2026-10-10"
           }
         ]
+      },
+      {
+        "resume": "La France serait beaucoup plus ferme face au pouvoir algérien.",
+        "citation": "menant ouvertement un bras de fer contre le régime dictatorial algérien",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+            "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+            "type": "article-de-presse",
+            "date": "2026-10-10"
+          }
+        ]
       }
     ]
   },
@@ -11832,7 +12494,7 @@
     "citation": "Retour au Franc et reprise en main de la Banque de France.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11842,7 +12504,21 @@
         "date": "2026-07-26"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La France se rapprocherait de la Russie et des BRICS, un groupe de grands pays émergents.",
+        "citation": "restauration de l’amitié franco-russe via les BRICS",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://dieudolalanne2027.com/programme/",
+            "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+            "type": "programme-officiel",
+            "date": "2026-07-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "lalanne-defense",
@@ -11874,7 +12550,7 @@
     "citation": "Inscription du RIC en toutes matières dans la Constitution.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11884,7 +12560,21 @@
         "date": "2026-07-26"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les lois jugées contraires à la liberté d’expression seraient supprimées.",
+        "citation": "Abrogation des lois liberticides",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://dieudolalanne2027.com/programme/",
+            "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+            "type": "programme-officiel",
+            "date": "2026-07-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "lalanne-fiscalite",
@@ -11895,7 +12585,7 @@
     "citation": "Baisse radicale des impôts et surtout des taxes sur les carburants.",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11905,7 +12595,34 @@
         "date": "2026-07-26"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’État reprendrait des biens publics vendus à des entreprises privées.",
+        "citation": "récupération du Patrimoine National cédé à des entreprises privées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://dieudolalanne2027.com/programme/",
+            "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+            "type": "programme-officiel",
+            "date": "2026-07-26"
+          }
+        ]
+      },
+      {
+        "resume": "Les hauts fonctionnaires seraient moins payés.",
+        "citation": "réduction du salaire annuel des hauts fonctionnaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://dieudolalanne2027.com/programme/",
+            "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+            "type": "programme-officiel",
+            "date": "2026-07-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "lalanne-pouvoir-d-achat",
@@ -12063,7 +12780,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12073,7 +12790,34 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les casseurs perdraient leurs aides sociales et rembourseraient les dégâts.",
+        "citation": "devront rembourser les dégâts jusqu'au dernier centime",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Les signes religieux seraient interdits dans l’espace public.",
+        "citation": "Interdiction du port de signes d'appartenance religieuse dans l'espace public",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "collovati-immigration",
@@ -12084,7 +12828,7 @@
     "citation": "Fin du regroupement familial",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12094,7 +12838,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les détenus étrangers purgeraient leur peine dans leur pays d’origine.",
+        "citation": "pour qu'ils purgent leur peine dans leur pays d'origine",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "collovati-retraites",
@@ -12179,7 +12937,7 @@
     "citation": "travailler plus pour gagner plus",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12189,7 +12947,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les achats faits à l’étranger seraient taxés à 100 %.",
+        "citation": "Taxation à 100% pour toutes les commandes effectuées à l'extérieur du territoire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "collovati-fiscalite",
@@ -12200,7 +12972,7 @@
     "citation": "Tout le monde sera imposé à la hauteur de ses rentrées d'argent",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12210,7 +12982,34 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les hauts fonctionnaires gagneraient au plus 10 000 euros.",
+        "citation": "Révision de toutes les grilles salariales des hauts fonctionnaires (max 10 000€)",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Les journaux et le Medef ne recevraient plus d’argent public.",
+        "citation": "Suppression des subventions publiques pour la presse écrite, pour le MEDEF",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "collovati-institutions",
@@ -12221,7 +13020,7 @@
     "citation": "nouvelle définition des circonscriptions",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12231,7 +13030,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Le Conseil d’État et le Conseil constitutionnel seraient suspendus.",
+        "citation": "après avoir mis en sommeil le Conseil d'état, le Conseil constitutionnel",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "collovati-europe",
@@ -12312,7 +13125,7 @@
     "citation": "contraints de rembourser la totalité de la scolarité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12322,7 +13135,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’aide médicale d’État, qui soigne des étrangers sans papiers, serait réduite.",
+        "citation": "Réduire l'AME",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "collovati-defense",
@@ -12416,7 +13243,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12432,7 +13259,34 @@
         "date": "2026-10-22"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les trains régionaux seraient renforcés et certaines lignes rouvertes.",
+        "citation": "rouvrir certaines dessertes ferroviaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "titre": "Projet politique du MEI pour 2027",
+            "type": "programme-officiel",
+            "date": "2026-10-22"
+          }
+        ]
+      },
+      {
+        "resume": "Les panneaux solaires iraient sur les bâtiments et les terrains déjà construits.",
+        "citation": "le solaire installé sur les bâtiments et les surfaces déjà artificialisées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "titre": "Projet politique du MEI pour 2027",
+            "type": "programme-officiel",
+            "date": "2026-10-22"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "rohou-fiscalite",
@@ -12443,7 +13297,7 @@
     "citation": "Arrêter progressivement les aides d’État aux entreprises",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12453,7 +13307,21 @@
         "date": "2026-12-09"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les petites et moyennes entreprises seraient mieux soutenues.",
+        "citation": "Les politiques économiques doivent mieux répondre à leurs besoins",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+            "titre": "Projet politique du MEI pour 2027",
+            "type": "programme-officiel",
+            "date": "2026-10-22"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "rohou-institutions",
@@ -13526,7 +14394,7 @@
     "citation": "les milliards pour les hôpitaux, les écoles, pas pour la guerre !",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -13536,7 +14404,21 @@
         "date": "2026-06-26"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Elle dénonce l’envoi d’armes françaises en Ukraine. Selon elle, il sert surtout les fabricants d’armes.",
+        "citation": "C’est pour aider Dassault, Thales, Safran et MBDA",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+            "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+            "type": "site-de-parti",
+            "date": "2026-09-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "arthaud-ecologie",
@@ -13657,7 +14539,7 @@
     "citation": null,
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -13673,7 +14555,21 @@
         "date": "2026-08-03"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Elle refuse la préférence nationale et l’interdiction du voile dans l’espace public.",
+        "citation": "Préférence nationale, interdiction du voile dans l’espace public",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+            "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
+            "type": "site-de-parti",
+            "date": "2026-09-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "arthaud-institutions",
@@ -13765,7 +14661,7 @@
     "citation": "notification immédiate au Département d'État américain",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -13781,7 +14677,21 @@
         "date": "2026-10-01"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Au Proche-Orient, la France défendrait deux États, israélien et palestinien.",
+        "citation": "solution à deux États",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+            "titre": "François Asselineau invité de F. Lissak et J. Delamorte sur TV Finance",
+            "type": "site-de-parti",
+            "date": "2026-11-30"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "asselineau-ecologie",
@@ -13792,7 +14702,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -13802,7 +14712,34 @@
         "date": "2026-01-05"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La France quitterait le marché européen de l’électricité.",
+        "citation": "retrait du marché européen de l'électricité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/voeux-pour-2027-de-francois-asselineau",
+            "titre": "Vœux pour 2027 de François Asselineau",
+            "type": "site-de-parti",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Elle achèterait de nouveau de l’énergie à la Russie.",
+        "citation": "reprise de relations énergétiques avec la Russie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/voeux-pour-2027-de-francois-asselineau",
+            "titre": "Vœux pour 2027 de François Asselineau",
+            "type": "site-de-parti",
+            "date": "2026-12-31"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "asselineau-education",
@@ -13875,6 +14812,32 @@
             "date": "2027-01-01"
           }
         ]
+      },
+      {
+        "resume": "L’État et les mairies achèteraient d’abord à des entreprises françaises.",
+        "citation": "priorité nationale dans la commande publique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/voeux-pour-2027-de-francois-asselineau",
+            "titre": "Vœux pour 2027 de François Asselineau",
+            "type": "site-de-parti",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Les subventions locales seraient contrôlées. Celles jugées inutiles à l’intérêt public seraient supprimées.",
+        "citation": "audit systématique et suppression des subventions",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+            "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie",
+            "type": "site-de-parti",
+            "date": "2026-12-09"
+          }
+        ]
       }
     ]
   },
@@ -13914,7 +14877,7 @@
     "citation": "instauration du Référendum d'Initiative Citoyenne (RIC).",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -13930,7 +14893,47 @@
         "date": "2026-12-09"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les communes ne seraient plus obligées de se regrouper.",
+        "citation": "rendre aux communes leur liberté d’association",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026",
+            "titre": "François Asselineau invité de Richard de Seze sur Radio Courtoisie",
+            "type": "site-de-parti",
+            "date": "2026-12-09"
+          }
+        ]
+      },
+      {
+        "resume": "Les grands services publics ne pourraient plus être vendus au privé. La Constitution l’interdirait.",
+        "citation": "l’interdiction de la privatisation des grands services publics",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+            "titre": "François Asselineau invité de Lucas del Castillo sur Radio VL",
+            "type": "site-de-parti",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "resume": "La Constitution protégerait davantage la liberté d’expression, sur le modèle américain.",
+        "citation": "sur le modèle du premier amendement américain",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+            "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
+            "type": "site-de-parti",
+            "date": "2026-09-30"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "asselineau-pouvoir-d-achat",
@@ -14009,7 +15012,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -14031,7 +15034,34 @@
         "date": "2026-11-30"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les violeurs d’enfants en série seraient condamnés à une perpétuité sans sortie possible.",
+        "citation": "perpétuité réelle incompressible pour les violeurs d'enfants en série",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/francois-asselineau-invite-de-marc-tellenne-sur-karl-zero-01-01-2027",
+            "titre": "François Asselineau invité de Karl Zéro",
+            "type": "site-de-parti",
+            "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "Les métiers en lien avec les enfants seraient contrôlés chaque année.",
+        "citation": "contrôle d'honorabilité automatique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/francois-asselineau-invite-de-marc-tellenne-sur-karl-zero-01-01-2027",
+            "titre": "François Asselineau invité de Karl Zéro",
+            "type": "site-de-parti",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bertrand-retraites",
@@ -14062,7 +15092,7 @@
     "citation": "Nous devons investir davantage dans notre défense",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -14072,7 +15102,21 @@
         "date": "2026-11-05"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Le réarmement servirait aussi à recréer des usines en France.",
+        "citation": "La réindustrialisation et le réarmement de notre pays doivent avancer ensemble",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-euronaval-puissance-maritime/",
+            "titre": "Euronaval 2026 : la France doit rester une grande puissance maritime",
+            "type": "site-de-campagne",
+            "date": "2026-11-05"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bertrand-ecologie",
@@ -14124,7 +15168,7 @@
     "citation": "il faut que la culture soit au cœur du socle éducatif français",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -14134,7 +15178,21 @@
         "date": "2026-08-03"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La prévention des violences commencerait dès le plus jeune âge.",
+        "citation": "travailler sur l’éducation et la prévention, dès le plus jeune âge",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-faites-aux-femmes-25-novembre/",
+            "titre": "Violences faites aux femmes : donner à chaque victime les moyens de partir",
+            "type": "site-de-campagne",
+            "date": "2026-11-25"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bertrand-europe",
@@ -14232,7 +15290,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -14242,7 +15300,34 @@
         "date": "2026-04-15"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les parents seuls seraient prioritaires pour faire garder leurs enfants.",
+        "citation": "L’accès prioritaire au logement et aux solutions de garde d’enfants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-faites-aux-femmes-25-novembre/",
+            "titre": "Violences faites aux femmes : donner à chaque victime les moyens de partir",
+            "type": "site-de-campagne",
+            "date": "2026-11-25"
+          }
+        ]
+      },
+      {
+        "resume": "Le versement des pensions alimentaires serait garanti.",
+        "citation": "la garantie du versement des pensions alimentaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-faites-aux-femmes-25-novembre/",
+            "titre": "Violences faites aux femmes : donner à chaque victime les moyens de partir",
+            "type": "site-de-campagne",
+            "date": "2026-11-25"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bertrand-securite",
@@ -14253,7 +15338,7 @@
     "citation": "Aucune femme ne devrait avoir à choisir entre sa sécurité et la précarité.",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -14275,7 +15360,21 @@
         "date": "2026-03-30"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Le pseudonyme resterait permis en ligne. Mais l’auteur de menaces devrait répondre de ses actes.",
+        "citation": "y compris sous pseudonyme, mais personne ne doit pouvoir se soustraire à ses responsabilités",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.nousfrance.fr/2026/10/xavier-bertrand-reseaux-sociaux-anonymat/",
+            "titre": "Réseaux sociaux : fin de l’anonymat et protection des mineurs",
+            "type": "site-de-campagne",
+            "date": "2026-10-23"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "roussel-europe",
@@ -14557,7 +15656,21 @@
         "date": "2026-12-28"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La justice recevrait plus de moyens.",
+        "citation": "donner à la justice les moyens de son efficacité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.riner2027.fr/",
+            "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+            "type": "site-de-campagne",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "melenchon-immigration",
@@ -14626,7 +15739,21 @@
         "date": "2026-09-12"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Elle dénonce des classes de 30 élèves au collège et de 35 au lycée.",
+        "citation": "30 par classe en primaire et au collège, 35 au lycée",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+            "titre": "Intervention de Selma Labib à la fête de l’Humanité 2026",
+            "type": "site-de-parti",
+            "date": "2026-09-12"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "riner-education",
@@ -14647,7 +15774,21 @@
         "date": "2026-12-28"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’école et ses bâtiments recevraient plus d’argent. Les professeurs seraient mieux reconnus.",
+        "citation": "Réinvestir dans l’Enseignement et ses infrastructures, valoriser les professeurs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.riner2027.fr/",
+            "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+            "type": "site-de-campagne",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "riner-ecologie",
@@ -14689,7 +15830,34 @@
         "date": "2026-12-28"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’écart entre salaire brut et salaire net serait réduit.",
+        "citation": "réduire l'écart entre le salaire net et le salaire brut",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+            "titre": "Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+            "type": "article-de-presse",
+            "date": "2026-11-10"
+          }
+        ]
+      },
+      {
+        "resume": "Ceux qui le veulent pourraient travailler plus de 35 heures. La règle des 35 heures resterait.",
+        "citation": "sortir du carcan figé des 35 heures, mais sans le remettre en question",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+            "titre": "Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+            "type": "article-de-presse",
+            "date": "2026-11-10"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "zemmour-ecologie",
@@ -14716,7 +15884,21 @@
         "date": "2026-10-07"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "L’électricité nucléaire en trop servirait d’abord aux centres informatiques de l’intelligence artificielle.",
+        "citation": "réserver le surplus nucléaire français aux infrastructures d’IA",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+            "titre": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027",
+            "type": "article-de-presse",
+            "date": "2026-09-13"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "platret-ecologie",
@@ -14785,7 +15967,21 @@
         "date": "2026-12-26"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La dette serait stabilisée, puis réduite.",
+        "citation": "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.riner2027.fr/",
+            "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+            "type": "site-de-campagne",
+            "date": "2027-01-01"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "roussel-institutions",
@@ -14840,5 +16036,237 @@
       }
     ],
     "mesures": []
+  },
+  {
+    "id": "zemmour-europe",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "europe",
+    "resume": "Négocier à Bruxelles des aides agricoles tournées vers la production.",
+    "detail": "Il critique aussi les règles européennes sur les réseaux sociaux, au nom de la liberté d’expression. Aucune position sur une sortie de l’Union n’a été trouvée dans les sources lues.",
+    "citation": "négocier fermement",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme",
+        "titre": "Éric Zemmour et la production",
+        "type": "article-de-presse",
+        "date": "2026-10-07"
+      },
+      {
+        "url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+        "titre": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027",
+        "type": "article-de-presse",
+        "date": "2026-09-13"
+      }
+    ]
+  },
+  {
+    "id": "riner-sante",
+    "candidat_id": "teddy-riner",
+    "theme_id": "sante",
+    "resume": "Donner plus de moyens aux hôpitaux et faciliter l’accès aux soins partout dans le pays.",
+    "detail": "Le candidat veut en finir avec les déserts médicaux, ces lieux qui manquent de médecins. Il ne dit pas encore comment, et ne donne pas de montant.",
+    "citation": "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.riner2027.fr/",
+        "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+        "type": "site-de-campagne",
+        "date": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "riner-europe",
+    "candidat_id": "teddy-riner",
+    "theme_id": "europe",
+    "resume": "Renforcer la voix de la France en Europe et réduire les normes européennes.",
+    "detail": "Le candidat défend une Europe « puissante et unie ». Il vise les normes qui freinent l’État et les entreprises, sans dire lesquelles.",
+    "citation": "Renforcer la voix de la France dans les institutions européennes",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.riner2027.fr/",
+        "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+        "type": "site-de-campagne",
+        "date": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "riner-defense",
+    "candidat_id": "teddy-riner",
+    "theme_id": "defense",
+    "resume": "Investir dans la défense et la cybersécurité, en empruntant surtout aux Français.",
+    "detail": "Le candidat veut que la France garde sa liberté de choix face aux grandes puissances. Il ne donne ni montant ni calendrier.",
+    "citation": "investir dans sa défense, son industrie, sa cybersécurité et son agriculture",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.riner2027.fr/",
+        "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+        "type": "site-de-campagne",
+        "date": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "platret-pouvoir-d-achat",
+    "candidat_id": "gilles-platret",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Soutenir le pouvoir d’achat des Français les plus modestes.",
+    "detail": "Le communiqué ne précise ni les mesures, ni leur financement.",
+    "citation": "mesures de soutien au pouvoir d'achat des Français les plus modestes",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      },
+      {
+        "url": "https://dijon-actualites.fr/2026/10/10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-sest-lance-dans-la-course-a-lelysee/",
+        "titre": "Présidentielle 2027 : le maire de Chalon-sur-Saône Gilles Platret s’est lancé dans la course à l’Élysée",
+        "type": "article-de-presse",
+        "date": "2026-10-10"
+      }
+    ]
+  },
+  {
+    "id": "rohou-sante",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "sante",
+    "resume": "Garder des soins accessibles à tous et partout, et améliorer la qualité de l’alimentation.",
+    "detail": "Le projet demande aussi un usage responsable du système de soins. Il ne donne pas de mesure chiffrée. Le projet est celui de son mouvement, qui le présente comme son candidat.",
+    "citation": "La santé doit rester accessible à tous et sur l’ensemble du territoire",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "rohou-education",
+    "candidat_id": "erwan-rohou",
+    "theme_id": "education",
+    "resume": "Faire de l’école un outil contre les inégalités sociales.",
+    "detail": "Des missions d’intérêt général pourraient aussi faire découvrir des métiers aux jeunes. Le projet ne détaille pas de mesure pour les enseignants ou les programmes. Le projet est celui de son mouvement, qui le présente comme son candidat.",
+    "citation": "L’école doit lutter contre la reproduction des inégalités sociales",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+        "titre": "Projet politique du MEI pour 2027",
+        "type": "programme-officiel",
+        "date": "2026-10-22"
+      }
+    ]
+  },
+  {
+    "id": "lalanne-ecologie",
+    "candidat_id": "francis-lalanne",
+    "theme_id": "ecologie",
+    "resume": "Permettre à la France de se nourrir elle-même, en partant des demandes des petits agriculteurs.",
+    "detail": "Chacun aurait le droit de cultiver et d’élever de quoi se nourrir. Aucune mesure sur l’énergie ou le climat n’a été trouvée dans le programme.",
+    "citation": "notre pays doit être capable de se nourrir lui-même",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://dieudolalanne2027.com/programme/",
+        "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
+        "type": "programme-officiel",
+        "date": "2026-07-26"
+      }
+    ]
+  },
+  {
+    "id": "legendre-pouvoir-d-achat",
+    "candidat_id": "jean-francois-legendre",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Faire revenir des usines et des métiers en France pour recréer des emplois.",
+    "detail": "Le manifeste critique le choix de fabriquer à l’étranger. Il se demande aussi s’il ne vaut pas mieux baisser les prix de l’énergie que verser des chèques, sans l’annoncer comme une mesure.",
+    "citation": "Une vraie politique de relocalisation est indispensable",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+        "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "egger-securite",
+    "candidat_id": "clara-egger",
+    "theme_id": "securite",
+    "resume": "Laisser la sécurité au gouvernement et rendre publiques les missions de la police.",
+    "detail": "Les citoyens pourraient décider des missions et des règles de la police par un vote. Le programme ne propose ni effectifs ni peines.",
+    "citation": "le président assurera la transparence des missions de l’État",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "batho-pouvoir-d-achat",
+    "candidat_id": "delphine-batho",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Réduire les factures en consommant moins de pétrole et de gaz.",
+    "detail": "La candidate veut rénover les logements et aider à moins dépendre de la voiture. Pour elle, les énergies importées sont une cause de la vie chère.",
+    "citation": "S’attaquer aux causes de l’inflation et de la vie chère",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "titre": "Sécurité climatique : transition énergétique et paix | Delphine Batho",
+        "type": "programme-officiel",
+        "date": "2026-10-08"
+      }
+    ]
   }
 ]

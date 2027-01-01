@@ -589,6 +589,28 @@
           "type": "article-de-presse",
           "date": "2026-06-27"
         }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "oppose",
+        "extrait": "Remigrer les étrangers en situation irrégulière",
+        "source": {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "titre": "Ses priorités - site de campagne d’Éric Zemmour",
+          "type": "programme-officiel",
+          "date": "2027-01-01"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "oppose",
+        "extrait": "Lancement du départ : de tous les étrangers en situation irrégulière",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -740,6 +762,17 @@
           "type": "article-de-presse",
           "date": "2026-08-30"
         }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "favorable",
+        "extrait": "Fin des visas accordés pour tous les pays non de l'UE pour une durée de 6 mois puis attribution au compte-goutte",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -789,6 +822,17 @@
         "source": {
           "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
           "titre": "L'Avenir en commun - Chapitre 1 : À chacun selon ses besoins",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "nuance",
+        "extrait": "Réduire l'AME (Aide Médicale d'Etat)",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
@@ -1341,6 +1385,17 @@
           "type": "programme-officiel",
           "date": "2027-01-01"
         }
+      },
+      {
+        "candidat_id": "antoine-mikolajczak",
+        "avis": "oppose",
+        "extrait": "Les énergies fossiles sont taxées selon leurs émissions de gaz à effet de serre",
+        "source": {
+          "url": "https://parti-equinoxe.fr/programme-2027",
+          "titre": "Parti Équinoxe - Programme 2027",
+          "type": "programme-officiel",
+          "date": "2026-11-05"
+        }
       }
     ]
   },
@@ -1610,6 +1665,17 @@
           "type": "article-de-presse",
           "date": "2026-09-09"
         }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "favorable",
+        "extrait": "Fin des 35h, retour au 39h",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -1750,6 +1816,17 @@
           "type": "programme-officiel",
           "date": "2026-09-01"
         }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "relancer massivement le nucléaire",
+        "source": {
+          "url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+          "titre": "« Nous sommes en train de manquer notre siècle » : Zemmour lance Reconquête vers 2027",
+          "type": "article-de-presse",
+          "date": "2026-09-13"
+        }
       }
     ]
   },
@@ -1878,6 +1955,17 @@
           "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
           "type": "programme-officiel",
           "date": "2026-09-24"
+        }
+      },
+      {
+        "candidat_id": "erwan-rohou",
+        "avis": "nuance",
+        "extrait": "Mieux encadrer les installations énergétiques industrielles",
+        "source": {
+          "url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+          "titre": "Projet politique du MEI pour 2027",
+          "type": "programme-officiel",
+          "date": "2026-10-22"
         }
       }
     ]
@@ -2059,6 +2147,17 @@
           "titre": "Programme - campagne présidentielle 2027 de Francis Lalanne",
           "type": "programme-officiel",
           "date": "2026-07-26"
+        }
+      },
+      {
+        "candidat_id": "christian-collovati",
+        "avis": "oppose",
+        "extrait": "Mettre en suspens tous les traités et les décisions de l'UE",
+        "source": {
+          "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+          "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
         }
       }
     ]
@@ -2664,6 +2763,17 @@
           "type": "article-de-presse",
           "date": "2026-06-19"
         }
+      },
+      {
+        "candidat_id": "teddy-riner",
+        "avis": "favorable",
+        "extrait": "investir dans sa défense, son industrie, sa cybersécurité et son agriculture",
+        "source": {
+          "url": "https://www.riner2027.fr/",
+          "titre": "La France qu’on veut - site de campagne de Teddy Riner",
+          "type": "site-de-campagne",
+          "date": "2027-01-01"
+        }
       }
     ]
   },
@@ -3248,6 +3358,17 @@
         "source": {
           "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
           "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "olivier-becht",
+        "avis": "nuance",
+        "extrait": "quitte à réviser les critères de la loi pour en laisser le temps aux communes",
+        "source": {
+          "url": "https://becht2027.fr/chapitre/partie-5/",
+          "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }

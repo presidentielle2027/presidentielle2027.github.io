@@ -1379,3 +1379,24 @@ fiscalité, Roussel et Zemmour sur les institutions.
   - Pouvoir d'achat : Barbet, Batho, Billetdoux, Chevé, Durif, Egger, Legendre,
     Markovic, Mathieu, Mlekuz, Platret, Rohou.
   - Institutions : Billetdoux, Labib, Lassalle, Riner.
+
+## 13. Candidats qui avaient le moins de mesures : 1er janvier 2027
+
+Mesures ajoutées pour seize candidats, et onze positions nouvelles : Zemmour (Europe),
+Riner (santé, Europe, défense), Platret, Legendre et Batho (pouvoir d'achat), Rohou
+(santé, éducation), Lalanne (écologie), Egger (sécurité). Elles complètent les listes
+« sans position trouvée » des parties 9 à 12.
+
+- **L'écart reste réel** : il suit ce que chaque candidat a publié. Arthaud et Labib
+  présentent des objectifs de lutte, pas un programme complet. Asselineau et Kazib
+  annoncent un programme à venir.
+- **Éric Zemmour** : budget2027.fr est présenté comme « le plan de Sarah Knafo ». Ses
+  vingt mesures ne sont pas attribuées au candidat.
+- **Xavier Bertrand**, mandat unique : cinq ans en juillet 2026 (La Provence), sept ans
+  en août (L'Opinion, Le Figaro). Les deux sont affichés avec leur date.
+- **François Asselineau** : les résumés d'entretiens viennent du site de son parti.
+  Les vidéos n'ont pas été contrôlées une par une.
+- **Erwan Rohou** : textes du projet de son mouvement, signalés comme tels.
+- **Programmes anciens écartés** : Kazib 2022, UPR 2012 à 2022, pages programme de
+  Nous France (2021 à 2024).
+- **Mira Markovic et les candidats peu couverts** : aucun document nouveau ouvert dans ce lot.
