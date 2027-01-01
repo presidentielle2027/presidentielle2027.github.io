@@ -1,6 +1,17 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Les mesures venant seulement d’un parti sont retirées. Plusieurs fiches reprennent maintenant les mots du candidat : discours, textes signés, site de campagne.",
+    "fichiers": [
+      "data/propositions.json",
+      "data/themes.json",
+      "data/questions.json",
+      "data/documents.json"
+    ],
+    "commit": "874213c418"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Ajout de 84 mesures et de 10 positions nouvelles, avec leurs sources, dans onze thèmes",
     "fichiers": [
       "data/propositions.json",
