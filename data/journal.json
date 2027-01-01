@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Nouvelles mesures vérifiées pour Le Pen, Lisnard, Philippe et Retailleau, sur l’immigration, la justice, les impôts et la santé.",
+    "fichiers": [
+      "data/propositions.json",
+      "data/questions.json"
+    ],
+    "commit": "643b0c4093"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Portraits de six candidats ajoutés : Barbet, Chevé, Collovati, Labib, Markovic et Petit.",
     "fichiers": [
       "data/candidats.json"
