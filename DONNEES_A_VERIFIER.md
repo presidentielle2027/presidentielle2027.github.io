@@ -1249,24 +1249,25 @@ Deux candidatures reposent sur des déclarations antérieures à 2026 :
 
 ---
 
-## 7. Vidéos : premier relevé du 1er janvier 2027
+## 7. Vidéos : contrôle du 1er janvier 2027
 
-Les 33 vidéos de `data/videos.json` ont été relevées dans des résultats de
-recherche, sans pouvoir ouvrir YouTube. À contrôler en les ouvrant :
+Chaque vidéo de `data/videos.json` a été contrôlée sur YouTube : elle existe,
+elle peut être affichée sur un autre site, et sa date est connue au jour près.
+41 vidéos, 33 candidats sur 36.
 
-- que chaque vidéo se lance, et que l'émission et la date sont exactes ;
-- `media: null` : le média n'a pas été identifié ;
-- `date_precision: mois` : date déduite de l'ancienneté de la vidéo, jour inconnu ;
-- `chaine_du_candidat`, déduit du texte de description. Celle de Francis
-  Lalanne est à vérifier : la description renvoie vers son site de campagne ;
-- **CNEWS** pour « Objectif Élysée 2027 » (Dupont-Aignan), déduit de l'animatrice ;
-- **LCP** pour « Face à la presse présidentielle », diffusé aussi par Public Sénat ;
-- **Erwan Rohou** : portrait, peut-être sans interview. **Antoine Mikolajczak** :
-  podcast de son parti, peut-être sans image.
+- **Juan Branco** : l'entretien Thinkerview est devenu privé, il est remplacé.
+- **Erwan Rohou** : le reportage de deux minutes est remplacé par un entretien.
+- **Antoine Mikolajczak** : podcast de son parti, 13 minutes, il se lit bien.
+- **Francis Lalanne** : TV-Transition est une chaîne tierce qui appelle à soutenir
+  sa campagne. Une seconde vidéo, indépendante, a été ajoutée.
+- **Teddy Riner** : extrait d'une minute du 20 heures de France 2, mis en ligne par
+  un particulier. Aucune version officielle trouvée : à remplacer dès que possible.
+- **Jean Lassalle** : extrait d'une minute. Il y officialiserait sa candidature ;
+  une seule source, `statut_date` reste donc vide.
+- **Jean-François Legendre** : présentation par son propre mouvement.
 
-Aucune vidéo récente et exploitable trouvée pour Xavier Bertrand, Augustin
-Billetdoux, Joël Chevé, Christian Collovati, Anasse Kazib, Jean Lassalle,
-Jean-François Legendre, Mira Markovic et Gilles Platret.
+Rien de récent et de fiable pour Augustin Billetdoux, Joël Chevé et Christian
+Collovati : leur fiche reste sans vidéo.
 
 ## 8. Synthèses des thèmes
 

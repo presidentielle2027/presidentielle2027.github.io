@@ -127,7 +127,7 @@
         {
           "titre": "Ce qui sépare les candidats",
           "texte": [
-            "Rester ou partir. Branco et Egger laisseraient les électeurs décider par un vote. La France doit-elle quitter l’Union européenne ? Pour : {favorable:sortie-ue}. Contre : {oppose:sortie-ue}.",
+            "Rester ou partir. Branco et Egger laisseraient les électeurs décider par un vote. Dupont-Aignan veut la sortie, mais la soumettrait à un référendum. La France doit-elle quitter l’Union européenne ? Pour : {favorable:sortie-ue}. Contre : {oppose:sortie-ue}.",
             "Le partage des pouvoirs. Faut-il en donner davantage à l’Union ? Pour : {favorable:pouvoirs-ue}. Contre : {oppose:pouvoirs-ue}.",
             "Changer les règles. Mélenchon désobéirait aux décisions qu’il juge contraires aux intérêts des Français. Retailleau écarterait le droit européen quand il contredit la Constitution. Le Pen réduirait la contribution française. Attal créerait des « États-Unis d’Europe » avec quelques pays volontaires, et Becht une confédération de 6 à 10 pays."
           ]

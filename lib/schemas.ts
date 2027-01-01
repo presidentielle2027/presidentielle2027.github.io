@@ -697,7 +697,7 @@ export const Video = z
     emission: z.string().min(3),
     /** null quand le média n'a pas été identifié. */
     media: z.string().min(2).nullable(),
-    /** Date de l'entretien, ou de mise en ligne quand seul le mois est établi. */
+    /** Date de l'entretien quand le média la donne, sinon de mise en ligne. */
     date: DateISO,
     /** « mois » : le jour n'est pas confirmé, il n'est donc pas affiché. */
     date_precision: z.enum(['jour', 'mois']),

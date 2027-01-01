@@ -128,8 +128,12 @@
   {
     "id": "edouard-philippe-lcp-2026-12-07",
     "candidat_ids": [
+      "gabriel-attal",
+      "raphael-glucksmann",
       "edouard-philippe",
-      "dominique-de-villepin"
+      "bruno-retailleau",
+      "dominique-de-villepin",
+      "eric-zemmour"
     ],
     "emission": "Face à la presse présidentielle",
     "media": "LCP",
@@ -232,7 +236,7 @@
     "emission": "Le 20 heures",
     "media": "TF1",
     "date": "2026-11-10",
-    "format": null,
+    "format": "extrait",
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=Rflw8O9CF_A",
     "derniere_verification": "2027-01-01",
@@ -286,7 +290,7 @@
       "benoit-mathieu"
     ],
     "emission": "Le Grand JT de l’éducation",
-    "media": null,
+    "media": "SQOOL TV",
     "date": "2026-10-19",
     "date_precision": "jour",
     "format": null,
@@ -300,7 +304,7 @@
       "manolo-mlekuz"
     ],
     "emission": "Le Grand JT de l’éducation",
-    "media": null,
+    "media": "SQOOL TV",
     "date": "2026-09-24",
     "date_precision": "jour",
     "format": null,
@@ -314,9 +318,9 @@
       "nathalie-arthaud"
     ],
     "emission": "Entretien avec Antoine Defives",
-    "media": null,
-    "date": "2026-10-07",
-    "date_precision": "mois",
+    "media": "Outre-mer La 1ère",
+    "date": "2026-10-06",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=dN_7S5vm5TU",
@@ -328,9 +332,9 @@
       "francois-asselineau"
     ],
     "emission": "Face aux jeunes 2027",
-    "media": null,
-    "date": "2026-12-19",
-    "date_precision": "mois",
+    "media": "VL Média",
+    "date": "2026-12-18",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=v_Mp5UgIxRs",
@@ -342,26 +346,12 @@
       "florian-philippot"
     ],
     "emission": "Entretien sans filtre",
-    "media": null,
-    "date": "2026-10-12",
-    "date_precision": "mois",
+    "media": "CharbOfficiel, chaîne YouTube",
+    "date": "2026-10-11",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=x9cxcBZ2fWM",
-    "derniere_verification": "2027-01-01"
-  },
-  {
-    "id": "juan-branco-thinkerview-2026-10-17",
-    "candidat_ids": [
-      "juan-branco"
-    ],
-    "emission": "Entretien",
-    "media": "Thinkerview",
-    "date": "2026-10-17",
-    "date_precision": "mois",
-    "format": null,
-    "chaine_du_candidat": false,
-    "url": "https://www.youtube.com/watch?v=px4ou61ScA8",
     "derniere_verification": "2027-01-01"
   },
   {
@@ -370,9 +360,9 @@
       "francis-lalanne"
     ],
     "emission": "Entretien sur son projet",
-    "media": null,
+    "media": "TV-Transition, chaîne YouTube",
     "date": "2026-09-09",
-    "date_precision": "mois",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=AHlizi89Ncg",
@@ -384,9 +374,9 @@
       "sylvain-durif"
     ],
     "emission": "Le grand entretien",
-    "media": null,
+    "media": "Face à Alex, chaîne YouTube",
     "date": "2026-10-30",
-    "date_precision": "mois",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=gtdoJ47eYsw",
@@ -399,8 +389,8 @@
     ],
     "emission": "Interviewée par Clara Egger, autre candidate",
     "media": "Solution démocratique",
-    "date": "2026-09-14",
-    "date_precision": "mois",
+    "date": "2026-09-13",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=ZlAmYQsKLSU",
@@ -414,9 +404,9 @@
     "emission": "Entretien sur sa candidature",
     "media": null,
     "date": "2026-09-24",
-    "date_precision": "mois",
+    "date_precision": "jour",
     "format": null,
-    "chaine_du_candidat": false,
+    "chaine_du_candidat": true,
     "url": "https://www.youtube.com/watch?v=tpavI42fWDE",
     "derniere_verification": "2027-01-01"
   },
@@ -426,9 +416,9 @@
       "clara-egger"
     ],
     "emission": "Entretien",
-    "media": "Ligne droite",
+    "media": "Ligne droite, Radio Courtoisie",
     "date": "2026-04-24",
-    "date_precision": "mois",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=AtPe13xCxl8",
@@ -442,24 +432,150 @@
     "emission": "Podcast de présentation",
     "media": "Équinoxe, son parti",
     "date": "2026-09-16",
-    "date_precision": "mois",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
     "url": "https://www.youtube.com/watch?v=DeBcRGKyPzQ",
     "derniere_verification": "2027-01-01"
   },
   {
-    "id": "erwan-rohou-lllj0oryum",
+    "id": "juan-branco-omerta-2026-12-03",
+    "candidat_ids": [
+      "juan-branco"
+    ],
+    "emission": "Grand entretien",
+    "media": "OMERTA",
+    "date": "2026-12-03",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=In4kc9f1G14",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "erwan-rohou-radio-courtoisie-2026-12-09",
     "candidat_ids": [
       "erwan-rohou"
     ],
-    "emission": "Portrait du candidat",
-    "media": null,
-    "date": "2026-12-05",
-    "date_precision": "mois",
+    "emission": "Entretien sur l’intelligence artificielle",
+    "media": "Ligne droite, Radio Courtoisie",
+    "date": "2026-12-09",
+    "date_precision": "jour",
     "format": null,
     "chaine_du_candidat": false,
-    "url": "https://www.youtube.com/watch?v=LlLJ0ORY_uM",
+    "url": "https://www.youtube.com/watch?v=lU1cqaAFumk",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "mira-markovic-sam-zirah-2026-12-14",
+    "candidat_ids": [
+      "mira-markovic"
+    ],
+    "emission": "Le meilleur candidat",
+    "media": "Sam Zirah, chaîne YouTube",
+    "date": "2026-12-14",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=CqHON_dSLNY",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "francis-lalanne-sam-zirah-2026-12-29",
+    "candidat_ids": [
+      "francis-lalanne"
+    ],
+    "emission": "Le meilleur candidat",
+    "media": "Sam Zirah, chaîne YouTube",
+    "date": "2026-12-29",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=lHCaHIQXeWw",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "jean-lassalle-paris-premiere-2026-12-09",
+    "candidat_ids": [
+      "jean-lassalle"
+    ],
+    "emission": "La revue de presse",
+    "media": "Paris Première",
+    "date": "2026-12-09",
+    "date_precision": "jour",
+    "format": "extrait",
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=J9vnhWio814",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "anasse-kazib-le-media-2026-06-23",
+    "candidat_ids": [
+      "anasse-kazib"
+    ],
+    "emission": "Entretien",
+    "media": "Le Média",
+    "date": "2026-06-23",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=WLWWq8e4Z5w",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "gilles-platret-europe-1-2026-09-24",
+    "candidat_ids": [
+      "gilles-platret"
+    ],
+    "emission": "Entretien avec Pierre de Vilno",
+    "media": "Europe 1",
+    "date": "2026-09-24",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=9jkHc5EIJuM",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "xavier-bertrand-bfmtv-2026-06-14",
+    "candidat_ids": [
+      "xavier-bertrand"
+    ],
+    "emission": "Interview du dimanche",
+    "media": "BFMTV",
+    "date": "2026-06-14",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=bBDkfoEYk1E",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "xavier-bertrand-fhp-2026-10-19",
+    "candidat_ids": [
+      "xavier-bertrand"
+    ],
+    "emission": "Rencontres de la Fédération de l’hospitalisation privée",
+    "media": "Fédération de l’hospitalisation privée",
+    "date": "2026-10-19",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=eh1C5cBRf28",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "jean-francois-legendre-a-nous-maintenant-2026-08-20",
+    "candidat_ids": [
+      "jean-francois-legendre"
+    ],
+    "emission": "Présentation du candidat et de son mouvement",
+    "media": "À nous maintenant, son mouvement",
+    "date": "2026-08-20",
+    "date_precision": "jour",
+    "format": null,
+    "chaine_du_candidat": true,
+    "url": "https://www.youtube.com/watch?v=_jwA3GmoqlI",
     "derniere_verification": "2027-01-01"
   }
 ]

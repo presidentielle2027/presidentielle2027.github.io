@@ -25,6 +25,7 @@ import {
   getParti,
   propositionsDuCandidat,
   themes,
+  derniereMiseAJour,
   videosDuCandidat,
 } from '@/lib/data';
 import { questionsActives } from '@/lib/test';
@@ -259,7 +260,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
         <h2 id="reperes" className="titre-section">
           Repères
         </h2>
-        <Reperes biographie={candidat.biographie} reference={candidat.derniere_verification} />
+        <Reperes biographie={candidat.biographie} reference={derniereMiseAJour} />
       </section>
 
       <section aria-labelledby="parcours" className="space-y-3">
