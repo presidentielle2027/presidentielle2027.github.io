@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Immigration, éducation, écologie : 108 mesures complémentaires et huit positions nouvelles · objectif climat de Mélenchon corrigé (2033) · synthèses relues",
+    "fichiers": [
+      "propositions.json",
+      "themes.json"
+    ],
+    "commit": "b1cfe96fda"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Europe, santé, sécurité, logement : 99 mesures complémentaires et cinq positions nouvelles · deux candidats ajoutés (Didier Barbet, Philippe Petit) · synthèses relues",
     "fichiers": [
       "propositions.json",
