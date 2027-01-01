@@ -133,7 +133,7 @@
             "Rester ou partir. Branco et Egger laisseraient les électeurs décider par un vote. Dupont-Aignan veut la sortie, mais la soumettrait à un référendum. La France doit-elle quitter l’Union européenne ? Pour : {favorable:sortie-ue}. Contre : {oppose:sortie-ue}.",
             "Le partage des pouvoirs. Faut-il en donner davantage à l’Union ? Pour : {favorable:pouvoirs-ue}. Contre : {oppose:pouvoirs-ue}.",
             "Changer les règles. Mélenchon désobéirait aux décisions qu’il juge contraires aux intérêts des Français. Retailleau écarterait le droit européen quand il contredit la Constitution. Le Pen réduirait la contribution française. Attal créerait des « États-Unis d’Europe » avec quelques pays volontaires, et Becht une confédération de 6 à 10 pays. Glucksmann supprimerait le droit de veto. Roussel refuse une Europe fédérale.",
-            "Le commerce. Asselineau rétablirait des droits de douane français. Barbet taxerait les importations. Mélenchon suspendrait les règles de libre-échange par un vote du Parlement, et Branco bloquerait les négociations. Philippe veut protéger le marché européen face à la Chine. Polony et Villepin taxeraient davantage le carbone des produits importés."
+            "Le commerce. Asselineau rétablirait des droits de douane français. Barbet taxerait les importations. Mélenchon suspendrait les règles de libre-échange par un vote du Parlement, et Branco bloquerait les négociations. Philippe veut protéger le marché européen face à la Chine. Attal refuse l’accord avec le Mercosur. Polony et Villepin taxeraient davantage le carbone des produits importés."
           ]
         }
       ],
@@ -207,7 +207,7 @@
             "Les travailleurs sans papiers. Glucksmann en régulariserait environ 300 000. Roussel donnerait la priorité à ceux qui travaillent déjà en France. Faut-il régulariser largement ? Pour : {favorable:regularisation}. Contre : {oppose:regularisation}.",
             "Le droit du sol. Faut-il le supprimer ? Pour : {favorable:droit-du-sol}. Contre : {oppose:droit-du-sol}. Entre les deux : {nuance:droit-du-sol}.",
             "Le référendum. Le Pen, Lisnard, Retailleau et Zemmour en organiseraient un sur l’immigration, et Dupont-Aignan sur le droit du sol. Glucksmann réunirait plutôt une convention citoyenne.",
-            "L’asile. Becht, Branco, Lisnard, Polony et Retailleau feraient examiner les demandes hors de France. Collovati supprimerait le droit d’asile."
+            "L’asile. Becht, Branco, Lisnard, Polony et Retailleau feraient examiner les demandes hors de France. Collovati supprimerait le droit d’asile. Philippe suspendrait les demandes pendant plusieurs années à Mayotte ou en Guyane."
           ]
         }
       ],
@@ -248,7 +248,8 @@
             "Le référendum à la demande des citoyens. Il faudrait 500 000 signatures pour Polony, 700 000 pour Egger et 2 millions pour Le Pen. Asselineau, Becht, Branco, Dupont-Aignan, Lalanne, Legendre, Lisnard, Mélenchon, Philippot, Rohou et Villepin y sont aussi favorables. Attal et Philippe organiseraient des consultations chaque année.",
             "Le mandat du président. Le Pen et Lisnard reviendraient à sept ans, renouvelables une fois pour Lisnard. Bertrand le limiterait à un seul mandat.",
             "Les régions. Asselineau, Branco et Dupont-Aignan les supprimeraient. Lisnard les réunirait avec les départements en une cinquantaine de provinces.",
-            "L’administration. Faut-il réduire le nombre d’agents publics ? Pour : {favorable:postes-publics}. Contre : {oppose:postes-publics}. Entre les deux : {nuance:postes-publics}."
+            "L’administration. Faut-il réduire le nombre d’agents publics ? Pour : {favorable:postes-publics}. Contre : {oppose:postes-publics}. Entre les deux : {nuance:postes-publics}.",
+            "La dissolution de l’Assemblée. Retailleau la prononcerait dès le 15 mai 2027. Glucksmann attendrait le vote de la proportionnelle. Mlekuz la prévoit aussi."
           ]
         }
       ],
@@ -286,7 +287,8 @@
             "Le logement social. Faut-il supprimer la part minimale imposée aux communes ? Pour : {favorable:quotas-hlm}. Contre : {oppose:quotas-hlm}. Entre les deux : {nuance:quotas-hlm}.",
             "Faut-il attribuer les logements sociaux en priorité aux Français ? Pour : {favorable:priorite-hlm}. Contre : {oppose:priorite-hlm}.",
             "L’énergie. Faut-il interdire la location des logements qui en consomment le plus ? Pour : {favorable:logements-energivores}. Contre : {oppose:logements-energivores}.",
-            "L’achat. Attal créerait une banque nationale qui financerait une partie du logement. Philippe supprimerait les « frais de notaire » du premier achat avant 35 ans. Retailleau rendrait les intérêts d’emprunt déductibles des impôts."
+            "L’achat. Attal créerait une banque nationale qui financerait une partie du logement. Philippe supprimerait les « frais de notaire » du premier achat avant 35 ans. Retailleau rendrait les intérêts d’emprunt déductibles des impôts.",
+            "Les personnes sans logement. Villepin créerait 30 000 places d’hébergement. Glucksmann logerait en trois semaines les enfants qui dorment dans la rue. Polony veut qu’aucun enfant ne dorme à la rue à la rentrée 2027."
           ]
         }
       ],
@@ -322,7 +324,8 @@
             "Le montant du SMIC. Par mois et en net, Arthaud propose 2 200 euros, Kazib et Labib 2 000, Mélenchon 1 700 et Dupont-Aignan 1 600. Roussel propose 2 200 euros brut.",
             "Faut-il augmenter le SMIC plus vite que les prix ? Pour : {favorable:smic}. Contre : {oppose:smic}. Entre les deux : {nuance:smic}.",
             "Le salaire net. Glucksmann et Lisnard baisseraient la CSG des actifs. Attal et Zemmour la supprimeraient. Retailleau baisserait les cotisations. Polony et Villepin en remplaceraient une partie par la CSG. Philippe compte sur des économies sur les retraites, le chômage et les arrêts maladie.",
-            "Le temps de travail. Faut-il supprimer la durée légale de 35 heures ? Pour : {favorable:temps-travail}. Contre : {oppose:temps-travail}. Entre les deux : {nuance:temps-travail}."
+            "Le temps de travail. Faut-il supprimer la durée légale de 35 heures ? Pour : {favorable:temps-travail}. Contre : {oppose:temps-travail}. Entre les deux : {nuance:temps-travail}.",
+            "Les aides aux familles. Dès le premier enfant, Philippe verserait jusqu’à 350 euros par mois, selon le revenu, et Retailleau 240 euros."
           ]
         }
       ],
@@ -408,9 +411,10 @@
           "texte": [
             "Les déserts médicaux. Batho, Mélenchon et Mikolajczak encadreraient l’installation des médecins. Polony imposerait trois ans de service aux nouveaux médecins de certaines spécialités, et Philippe une semaine par an à chaque médecin. Il encadrerait leur installation si aucun accord n’est trouvé en un an. Attal et Lisnard garderaient la liberté d’installation. Retailleau et Zemmour feraient appel aux médecins retraités.",
             "La formation. Attal veut former 20 000 médecins par an, et Philippe 14 000. Dupont-Aignan en formerait 50 % de plus. Lisnard doublerait le nombre d’étudiants d’ici 2030, et Polony ouvrirait 4 000 places de plus par an.",
-            "Le financement. Roussel rembourserait les soins à 100 %, et Branco créerait une Sécurité sociale unique à la place des mutuelles. Villepin plafonnerait ce qui reste à payer selon le revenu. Lisnard mettrait l’assurance maladie en concurrence. Legendre réduirait les remboursements.",
+            "Le financement. Mélenchon et Roussel rembourseraient les soins à 100 %, et Branco créerait une Sécurité sociale unique à la place des mutuelles. Villepin plafonnerait ce qui reste à payer selon le revenu. Lisnard mettrait l’assurance maladie en concurrence. Legendre réduirait les remboursements.",
             "L’aide médicale d’État, qui couvre les soins d’étrangers sans papiers. Faut-il la supprimer ? Pour : {favorable:aide-medicale-etat}. Contre : {oppose:aide-medicale-etat}. Entre les deux : {nuance:aide-medicale-etat}.",
-            "L’aide à mourir. Faut-il conserver la loi adoptée en juillet 2026 ? Pour : {favorable:aide-a-mourir}. Contre : {oppose:aide-a-mourir}. Entre les deux : {nuance:aide-a-mourir}."
+            "L’aide à mourir. Faut-il conserver la loi adoptée en juillet 2026 ? Pour : {favorable:aide-a-mourir}. Contre : {oppose:aide-a-mourir}. Entre les deux : {nuance:aide-a-mourir}.",
+            "La santé mentale. Glucksmann créerait 1 000 places de soins pour les jeunes en crise. Villepin prévoit un rendez-vous par an chez un psychologue, à certains âges. Mélenchon rembourserait les séances des moins de 26 ans. Attal y consacrerait un plan."
           ]
         }
       ],
@@ -445,8 +449,8 @@
           "texte": [
             "Les peines minimales. Dupont-Aignan, Le Pen, Lisnard, Philippe, Philippot, Polony, Retailleau et Zemmour veulent en créer ou en rétablir pour certaines infractions.",
             "Les prisons. Zemmour construirait 100 000 places, Dupont-Aignan 40 000, Le Pen et Philippe 30 000, et Lisnard 20 000. Villepin créerait 15 000 places éducatives fermées pour les primo-délinquants.",
-            "L’exécution des peines. Attal, Philippe et Retailleau supprimeraient le juge qui aménage les peines de prison. Zemmour supprimerait ces aménagements.",
-            "La police. Branco, Mélenchon, Philippot et Roussel veulent une police de proximité. Roussel recruterait 60 000 agents dans la police, la gendarmerie et les douanes. Kazib dissoudrait les corps spéciaux.",
+            "L’exécution des peines. Attal, Philippe et Retailleau supprimeraient le juge qui aménage les peines de prison. Zemmour supprimerait ces aménagements. Le Pen les exclurait au-delà de six mois de prison pour des violences.",
+            "La police. Branco, Mélenchon, Mikolajczak, Philippot et Roussel veulent une police de proximité. Roussel recruterait 60 000 agents dans la police, la gendarmerie et les douanes. Kazib dissoudrait les corps spéciaux.",
             "Les mineurs. Faut-il qu’ils puissent être punis plus souvent comme des adultes ? Pour : {favorable:justice-mineurs}. Contre : {oppose:justice-mineurs}. Entre les deux : {nuance:justice-mineurs}.",
             "Le cannabis. Faut-il le légaliser ? Pour : {favorable:cannabis}. Contre : {oppose:cannabis}."
           ]

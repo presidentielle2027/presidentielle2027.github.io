@@ -2612,6 +2612,17 @@
           "type": "programme-officiel",
           "date": "2026-07-16"
         }
+      },
+      {
+        "candidat_id": "antoine-mikolajczak",
+        "avis": "oppose",
+        "extrait": "Équinoxe propose un soutien maximal à l'Ukraine pour protéger son territoire et ses civils",
+        "source": {
+          "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+          "titre": "Positionnement Russie-Ukraine",
+          "type": "site-de-parti",
+          "date": "2026-03-31"
+        }
       }
     ]
   },

@@ -210,6 +210,45 @@
             "date": "2026-10-12"
           }
         ]
+      },
+      {
+        "resume": "Une loi fixerait un nombre maximal de visas et de titres de séjour.",
+        "citation": "Faire fixer par la loi des quotas de visas et de titres de séjour",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
+            "titre": "Faire fixer par la loi des quotas migratoires",
+            "type": "programme-officiel",
+            "date": "2026-09-11"
+          }
+        ]
+      },
+      {
+        "resume": "Les contrôles aux frontières avec les pays voisins n’auraient plus de limite de temps.",
+        "citation": "contrôles aux frontières intérieures sans limitation de temps",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
+            "titre": "Faire fixer par la loi des quotas migratoires",
+            "type": "programme-officiel",
+            "date": "2026-09-11"
+          }
+        ]
+      },
+      {
+        "resume": "Naître en France ne suffirait plus pour devenir français.",
+        "citation": "la suppression du droit du sol simple",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/charte-republicaine",
+            "titre": "Supprimer le droit du sol et revenir à l’assimilation",
+            "type": "programme-officiel",
+            "date": "2026-09-11"
+          }
+        ]
       }
     ]
   },
@@ -255,6 +294,32 @@
             "titre": "Projet de Bruno Retailleau, « Pour le peuple et par le peuple » (institutions)",
             "type": "programme-officiel",
             "date": "2026-10-15"
+          }
+        ]
+      },
+      {
+        "resume": "Il dissoudrait l’Assemblée le 15 mai 2027, juste après son arrivée.",
+        "citation": "je dissoudrai l'Assemblée le 15 mai",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+            "titre": "Entretien avec Bruno Retailleau",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "resume": "Le référendum sur la Constitution aurait lieu le 3 octobre 2027.",
+        "citation": "le référendum aura lieu le 3 octobre",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+            "titre": "Entretien avec Bruno Retailleau",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
           }
         ]
       }
@@ -600,6 +665,19 @@
           {
             "url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
             "titre": "140 milliards d’euros d’économies d’ici 2032 : « l’effort radical » proposé par Marine Le Pen pour « redresser » les finances publiques",
+            "type": "article-de-presse",
+            "date": "2026-10-06"
+          }
+        ]
+      },
+      {
+        "resume": "Plus de 120 taxes jugées inutiles seraient supprimées.",
+        "citation": "suppression de plus de 120 taxes",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.cnews.fr/france/2026-10-06/baisse-de-la-tva-preference-nationale-simplification-administrative-que-contient",
+            "titre": "Ce que contient le contre-budget du Rassemblement national",
             "type": "article-de-presse",
             "date": "2026-10-06"
           }
@@ -1569,6 +1647,19 @@
             "date": "2026-11-18"
           }
         ]
+      },
+      {
+        "resume": "Les demandes d’asile seraient suspendues pendant plusieurs années à Mayotte ou en Guyane.",
+        "citation": "la suspension de l'enregistrement des demandes d'asile pour plusieurs années",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/societe/immigration/apres-l-afflux-de-migrants-a-ceuta-edouard-philippe-propose-des-mesures-pour-limiter-l-immigration-et-les-regularisations-de-sans-papiers-dans-l-union-europeenne_8141837.html",
+            "titre": "Après l’afflux de migrants à Ceuta, Édouard Philippe propose des mesures",
+            "type": "article-de-presse",
+            "date": "2026-08-10"
+          }
+        ]
       }
     ]
   },
@@ -1635,7 +1726,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-31",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -1663,7 +1754,47 @@
         "date": "2026-10-09"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Son parti veut des voies légales pour venir travailler, avec des accords entre pays.",
+        "citation": "Créer des voies légales et sécurisées d’immigration de travail",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://place-publique.eu/posts/1PnqqJt9E3HINlmytLrCdh/immigration-cessons-de-mentir-aux-francais",
+            "titre": "Immigration : cessons de mentir aux Français",
+            "type": "site-de-parti",
+            "date": "2026-02-18"
+          }
+        ]
+      },
+      {
+        "resume": "Selon son parti, les ordres de quitter la France seraient appliqués, mais sans objectif chiffré.",
+        "citation": "Mettre fin au système de la politique du chiffre sur les OQTF, et appliquer celles délivrées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://place-publique.eu/posts/1PnqqJt9E3HINlmytLrCdh/immigration-cessons-de-mentir-aux-francais",
+            "titre": "Immigration : cessons de mentir aux Français",
+            "type": "site-de-parti",
+            "date": "2026-02-18"
+          }
+        ]
+      },
+      {
+        "resume": "Son parti veut un seul lieu d’accueil pour informer les nouveaux arrivants de leurs droits.",
+        "citation": "Mettre en place des guichets uniques pour les primo-arrivants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://place-publique.eu/posts/1PnqqJt9E3HINlmytLrCdh/immigration-cessons-de-mentir-aux-francais",
+            "titre": "Immigration : cessons de mentir aux Français",
+            "type": "site-de-parti",
+            "date": "2026-02-18"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "tondelier-pouvoir-d-achat",
@@ -2048,6 +2179,32 @@
             "titre": "Gabriel Attal présente ses mesures pour la jeunesse et l'avenir de la France.",
             "type": "site-de-campagne",
             "date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "resume": "Le parent qui reçoit une pension alimentaire ne paierait plus d’impôt dessus.",
+        "citation": "la défiscalisation des pensions alimentaires pour le parent qui les perçoit",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle",
+            "titre": "Politique familiale, allocations, crèches : que proposent les candidats ?",
+            "type": "article-de-presse",
+            "date": "2026-10-09"
+          }
+        ]
+      },
+      {
+        "resume": "Une carte donnerait des avantages aux familles d’un seul parent.",
+        "citation": "la création d’une « carte famille monoparentale »",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle",
+            "titre": "Politique familiale, allocations, crèches : que proposent les candidats ?",
+            "type": "article-de-presse",
+            "date": "2026-10-09"
           }
         ]
       }
@@ -2566,6 +2723,19 @@
             "date": "2026-09-12"
           }
         ]
+      },
+      {
+        "resume": "Les agriculteurs pourraient utiliser des drones et de nouvelles techniques de sélection des plantes.",
+        "citation": "Il faut avoir recours aux nouvelles techniques génomiques, aux drones agricoles",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/",
+            "titre": "Produire en France, la meilleure des solutions écologiques",
+            "type": "site-de-parti",
+            "date": "2026-09-16"
+          }
+        ]
       }
     ]
   },
@@ -2724,6 +2894,19 @@
             "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
             "type": "site-de-campagne",
             "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "La location de voitures électriques à bas prix serait ouverte aux voitures d’occasion.",
+        "citation": "son ouverture aux véhicules électriques d’occasion",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-rtl-je-suis-candidat-pour-gagner-cette-election-presidentielle",
+            "titre": "Gabriel Attal sur RTL",
+            "type": "site-de-campagne",
+            "date": "2026-09-25"
           }
         ]
       }
@@ -2942,6 +3125,19 @@
             "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
             "type": "article-de-presse",
             "date": "2026-12-07"
+          }
+        ]
+      },
+      {
+        "resume": "En mars 2025, il s’opposait à l’interdiction du voile dans le sport, au nom de la laïcité.",
+        "citation": "qu’une interdiction serait contraire à ce qu’est la laïcité en France",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.cnews.fr/france/2025-03-18/intransigeant-avec-alger-nuance-sur-le-port-du-voile-dans-le-sport-favorable",
+            "titre": "Ce qu’il faut retenir de l’interview d’Édouard Philippe sur CNews",
+            "type": "article-de-presse",
+            "date": "2025-03-18"
           }
         ]
       }
@@ -3507,6 +3703,19 @@
             "date": "2026-08-31"
           }
         ]
+      },
+      {
+        "resume": "Son parti propose un apprentissage possible dès 14 ans.",
+        "citation": "l’apprentissage dès quatorze ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+            "titre": "Refonder l’école - livret des Républicains",
+            "type": "site-de-parti",
+            "date": "2026-09-03"
+          }
+        ]
       }
     ]
   },
@@ -3624,6 +3833,32 @@
             "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
             "type": "article-de-presse",
             "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les polices municipales pourraient sanctionner l’usage de drogue, et les maires fermer certains commerces.",
+        "citation": "leur donner le pouvoir de sanctionner l’usage de stupéfiants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/",
+            "titre": "Le plan d’Édouard Philippe contre le narcotrafic",
+            "type": "site-de-parti",
+            "date": "2026-05-21"
+          }
+        ]
+      },
+      {
+        "resume": "Les banques surveilleraient de plus près les personnes condamnées pour trafic de drogue.",
+        "citation": "création d’un profil bancaire spécifique pour les personnes condamnées pour narcotrafic",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/",
+            "titre": "Le plan d’Édouard Philippe contre le narcotrafic",
+            "type": "site-de-parti",
+            "date": "2026-05-21"
           }
         ]
       }
@@ -4573,6 +4808,19 @@
             "date": "2026-12-31"
           }
         ]
+      },
+      {
+        "resume": "Le pays créerait 30 000 places d’hébergement pour les personnes sans logement.",
+        "citation": "Créer 30 000 places d’hébergement",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html",
+            "titre": "Chapitre 14 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
       }
     ]
   },
@@ -4585,7 +4833,7 @@
     "citation": "Plafonner le montant du reste à charge annuel des assurés",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4595,7 +4843,60 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Le pays construirait 100 000 places d’Ehpad et de logements adaptés au grand âge en dix ans.",
+        "citation": "Construire 100 000 places d’EHPAD et de logements intermédiaires pour le grand âge",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+            "titre": "Chapitre 15 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque département aurait au moins une unité de soins palliatifs d’ici 2030.",
+        "citation": "au moins une unité de soins palliatifs et une maison d’accompagnement dans chaque département d’ici 2030",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+            "titre": "Chapitre 15 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Les jeunes verraient un psychologue une fois par an, à certains âges.",
+        "citation": "un rendez-vous annuel à des âges clés chez un psychologue scolaire ou homologué",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+            "titre": "Chapitre 15 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "L’aide liée au handicap ne dépendrait plus de la limite des 60 ans.",
+        "citation": "supprimant notamment la barrière d’âge de 60 ans de la compensation du handicap",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html",
+            "titre": "Chapitre 14 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "villepin-fiscalite",
@@ -4700,6 +5001,32 @@
             "titre": "Le moment français (discours à la Sorbonne)",
             "type": "site-de-campagne",
             "date": "2026-03-27"
+          }
+        ]
+      },
+      {
+        "resume": "Les 18-25 ans ayant un projet pourraient recevoir 400 euros par mois. Ils rembourseraient plus tard, sans intérêts, selon leurs revenus.",
+        "citation": "bourses d’autonomie-jeunesse pluriannuelles de 400 euros mensuels",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+            "titre": "Chapitre 15 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Les jeunes sans emploi ni études auraient un emploi ou une formation garantis.",
+        "citation": "Garantir un emploi ou une formation à tous les jeunes qui ne sont ni en emploi, ni en formation",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html",
+            "titre": "Chapitre 15 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
           }
         ]
       }
@@ -4843,6 +5170,32 @@
             "date": "2026-11-20"
           }
         ]
+      },
+      {
+        "resume": "Des référendums auraient lieu régulièrement, après un an de débat.",
+        "citation": "Organiser des référendums réguliers pour renouer le lien entre la nation et ses institutions",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+            "titre": "Chapitre 2 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Un gouvernement provisoire serait nommé dès son arrivée à l’Élysée.",
+        "citation": "Nommer un gouvernement provisoire de la République dès la passation de pouvoir",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+            "titre": "Chapitre 2 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
       }
     ]
   },
@@ -4855,7 +5208,7 @@
     "citation": "créer 15 000 places",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4865,7 +5218,73 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Le nombre de magistrats par habitant rattraperait la moyenne européenne en dix ans.",
+        "citation": "viser en dix ans le rattrapage de la moyenne européenne de magistrats par nombre d’habitants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "titre": "Chapitre 3 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Les viols seraient de nouveau jugés aux assises, avec un jury de citoyens.",
+        "citation": "Réattribuer les affaires de viols aux cours d’assises comprenant des jurés populaires",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "titre": "Chapitre 3 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Un procureur général indépendant du gouvernement serait élu pour six ans.",
+        "citation": "élection d’un Procureur Général de la Nation au suffrage universel indirect pour un mandat de 6 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "titre": "Chapitre 3 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "L’aide pour payer un avocat serait ouverte à davantage de personnes.",
+        "citation": "élargissant l’accès à l’aide juridictionnelle",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "titre": "Chapitre 3 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Un parquet national serait chargé des violences faites aux femmes et aux enfants.",
+        "citation": "création d’un parquet national spécialisé dans la lutte contre les violences faites aux femmes et aux enfants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+            "titre": "Chapitre 3 - projet de Dominique de Villepin",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "villepin-immigration",
@@ -5332,7 +5751,7 @@
     "citation": "Porter le budget de la défense à 3 % du PIB d'ici 2032",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5348,7 +5767,34 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Des fonds aideraient les petites et moyennes entreprises de la défense à investir.",
+        "citation": "Gabriel Attal veut créer des fonds pour investir dans les entreprises de la défense",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense",
+            "titre": "Des fonds dédiés pour les PME et ETI de la défense",
+            "type": "programme-officiel",
+            "date": "2026-07-03"
+          }
+        ]
+      },
+      {
+        "resume": "L’argent russe bloqué en Europe financerait l’aide à l’Ukraine et sa reconstruction.",
+        "citation": "Nous devons faire payer à la Russie le coût de sa guerre contre l’Ukraine en saisissant les avoirs russes gelés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-rtl-je-suis-candidat-pour-gagner-cette-election-presidentielle",
+            "titre": "Gabriel Attal sur RTL",
+            "type": "site-de-campagne",
+            "date": "2026-09-25"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "attal-europe",
@@ -5418,6 +5864,19 @@
             "titre": "Gabriel Attal veut construire « les Etats-Unis d’Europe », proposition choc pour « relancer l’idéal européen »",
             "type": "article-de-presse",
             "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "resume": "Il refuse l’accord commercial avec le Mercosur. Les produits importés devraient suivre les mêmes règles que les nôtres.",
+        "citation": "il a réaffirmé son opposition ferme au traité Mercosur",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-dans-l-ain-et-la-saone-et-loire",
+            "titre": "Gabriel Attal dans l’Ain et la Saône-et-Loire",
+            "type": "site-de-campagne",
+            "date": "2026-06-04"
           }
         ]
       }
@@ -5675,6 +6134,19 @@
             "date": "2026-11-17"
           }
         ]
+      },
+      {
+        "resume": "Les 3 000 enfants qui dorment dans la rue seraient logés en trois semaines.",
+        "citation": "les 3 000 enfants qui dorment dans la rue",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/vous-allez-voir-qu-il-est-de-gauche-un-mois-apres-la-primaire-raphael-glucksmann-veut-donner-des-gages-a-son-camp_8288081.html",
+            "titre": "Un mois après la primaire, Raphaël Glucksmann veut donner des gages à son camp",
+            "type": "article-de-presse",
+            "date": "2026-11-18"
+          }
+        ]
       }
     ]
   },
@@ -5746,6 +6218,19 @@
             "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
             "type": "article-de-presse",
             "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les aides au logement iraient aux Français et aux étrangers ayant travaillé cinq ans en France.",
+        "citation": "les réserver aux Français et aux étrangers ayant travaillé cinq ans en équivalent temps plein en France",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
+            "type": "article-de-presse",
+            "date": "2026-11-15"
           }
         ]
       }
@@ -5842,6 +6327,19 @@
             "titre": "Programme et communication : que vaut la rentrée de Le Pen ?",
             "type": "article-de-presse",
             "date": "2026-09-14"
+          }
+        ]
+      },
+      {
+        "resume": "Au-delà de six mois de prison pour violences, la peine ne pourrait plus être aménagée.",
+        "citation": "empêcher les aménagements de peine au-delà de six mois de condamnation pour des atteintes à l’intégrité physique",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
+            "type": "article-de-presse",
+            "date": "2026-11-15"
           }
         ]
       }
@@ -5952,6 +6450,19 @@
             "date": "2025-10-23"
           }
         ]
+      },
+      {
+        "resume": "Son parti prévoit de climatiser les écoles, les crèches, les hôpitaux et les Ehpad en cinq ans.",
+        "citation": "installer des climatiseurs dans l’ensemble des écoles, des crèches, des hôpitaux, et des Ehpad",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/plan-clim-le-rassemblement-national-detaille-son-projet-a-40-milliards",
+            "titre": "Plan clim : le Rassemblement national détaille son projet à 40 milliards",
+            "type": "article-de-presse",
+            "date": "2026-06-30"
+          }
+        ]
       }
     ]
   },
@@ -5985,6 +6496,45 @@
             "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
             "type": "article-de-presse",
             "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Une entreprise qui augmente les salaires de 10 % ne paierait pas de cotisations sur cette hausse pendant cinq ans.",
+        "citation": "exonérer pendant cinq ans des cotisations patronales correspondantes les entreprises qui augmentent les salaires de 10%",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/societe/hausse-du-smic-cest-pas-lurss-retorque-melenchon-a-le-pen",
+            "titre": "Hausse du Smic : « c’est pas l’URSS », rétorque Mélenchon à Le Pen",
+            "type": "article-de-presse",
+            "date": "2026-11-16"
+          }
+        ]
+      },
+      {
+        "resume": "Le permis de conduire serait gratuit pour les jeunes sans casier judiciaire.",
+        "citation": "le rendre gratuit pour les jeunes \"qui n’ont pas de casier judiciaire\"",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
+            "type": "article-de-presse",
+            "date": "2026-11-15"
+          }
+        ]
+      },
+      {
+        "resume": "En mai 2026, elle voulait taxer les gains exceptionnels de TotalEnergies si le plafonnement des prix ne suffisait pas.",
+        "citation": "réclame une taxation des surprofits si le plafonnement des prix des carburants n'est pas suffisant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/front-national/benefices-de-totalenergies-marine-le-pen-reclame-une-taxation-des-surprofits-si-le-plafonnement-des-prix-n-est-pas-suffisant_7978733.html",
+            "titre": "Bénéfices de TotalEnergies : Marine Le Pen réclame une taxation si le plafonnement des prix ne suffit pas",
+            "type": "article-de-presse",
+            "date": "2026-05-02"
           }
         ]
       }
@@ -6873,6 +7423,19 @@
             "date": "2026-12-04"
           }
         ]
+      },
+      {
+        "resume": "Cinq référendums porteraient sur les grands choix du quinquennat.",
+        "citation": "Cinq référendums sur les principaux chantiers du quinquennat",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/",
+            "titre": "Discours d’annonce de candidature de Nicolas Dupont-Aignan",
+            "type": "site-de-parti",
+            "date": "2025-09-25"
+          }
+        ]
       }
     ]
   },
@@ -7289,6 +7852,19 @@
             "titre": "Projet économie et travail",
             "type": "programme-officiel",
             "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "resume": "Il s’oppose à l’entrée de l’Ukraine dans l’Union européenne, au nom des agriculteurs français.",
+        "citation": "faire entrer l'Ukraine dans l'Union européenne, ce qui va achever l'agriculture française",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron",
+            "titre": "Nicolas Dupont-Aignan invité de Sud Radio",
+            "type": "article-de-presse",
+            "date": "2026-12-21"
           }
         ]
       }
@@ -7902,6 +8478,19 @@
             "date": "2027-01-01"
           }
         ]
+      },
+      {
+        "resume": "En novembre 2025, il voulait bloquer les visas et le regroupement familial pour les Algériens.",
+        "citation": "bloquer tous les visas, bloquer le regroupement familial",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/linvite-politique/eric-zemmour-jordan-bardella-est-dans-cette-histoire-lidiot-utile-des-souverainistes-de-gauche",
+            "titre": "Éric Zemmour invité de Sud Radio",
+            "type": "article-de-presse",
+            "date": "2025-11-03"
+          }
+        ]
       }
     ]
   },
@@ -7973,6 +8562,32 @@
             "titre": "Ses priorités - site de campagne d’Éric Zemmour",
             "type": "programme-officiel",
             "date": "2027-01-01"
+          }
+        ]
+      },
+      {
+        "resume": "L’État recruterait 40 000 gardiens de prison.",
+        "citation": "Je vais recruter 40 000 gardiens de prison",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "titre": "Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
+          }
+        ]
+      },
+      {
+        "resume": "Les peines de plusieurs délits s’ajouteraient les unes aux autres.",
+        "citation": "accumulation des peines",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+            "titre": "Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
+            "type": "article-de-presse",
+            "date": "2026-11-12"
           }
         ]
       }
@@ -8259,6 +8874,19 @@
             "date": "2026-11-06"
           }
         ]
+      },
+      {
+        "resume": "La Sécurité sociale rembourserait tous les soins, y compris la part payée aujourd’hui par les mutuelles.",
+        "citation": "Nous avons décidé que nous ferons le 100 % Sécurité sociale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rci.fm/martinique/infos/Politique/Au-Robert-devant-3000-personnes-Jean-Luc-Melenchon-promet-de-sattaquer-pour-de-bon",
+            "titre": "Au Robert, Jean-Luc Mélenchon devant 3 000 personnes",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
+          }
+        ]
       }
     ]
   },
@@ -8406,6 +9034,19 @@
             "titre": "Présidentielle 2027 : l'Élysée a avancé les dates du scrutin aux 11 et 25 avril, Jean-Luc Mélenchon dénonce « une situation insupportable »",
             "type": "article-de-presse",
             "date": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "resume": "La Nouvelle-Calédonie voterait de nouveau sur son indépendance, après un référendum national.",
+        "citation": "sa volonté d’organiser un référendum national, puis une consultation en Kanaky-Nouvelle-Calédonie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://rci.fm/martinique/infos/Politique/Au-Robert-devant-3000-personnes-Jean-Luc-Melenchon-promet-de-sattaquer-pour-de-bon",
+            "titre": "Au Robert, Jean-Luc Mélenchon devant 3 000 personnes",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
           }
         ]
       }
@@ -8691,6 +9332,19 @@
             "date": "2026-11-18"
           }
         ]
+      },
+      {
+        "resume": "Une aide unique irait jusqu’à 350 euros par mois et par enfant, dès le premier. Elle baisserait avec le revenu.",
+        "citation": "une allocation familiale unique dès le premier enfant de 350 euros par mois et par enfant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+            "titre": "Trois principales annonces d’Édouard Philippe à L’Heure de vérité",
+            "type": "site-de-campagne",
+            "date": "2026-10-08"
+          }
+        ]
       }
     ]
   },
@@ -8703,7 +9357,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -8713,7 +9367,21 @@
         "date": "2026-12-01"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Un pays européen ne pourrait plus régulariser beaucoup de sans-papiers sans l’accord des autres.",
+        "citation": "engager seul une régularisation massive",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/societe/immigration/apres-l-afflux-de-migrants-a-ceuta-edouard-philippe-propose-des-mesures-pour-limiter-l-immigration-et-les-regularisations-de-sans-papiers-dans-l-union-europeenne_8141837.html",
+            "titre": "Après l’afflux de migrants à Ceuta, Édouard Philippe propose des mesures",
+            "type": "article-de-presse",
+            "date": "2026-08-10"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "retailleau-logement",
@@ -8951,6 +9619,32 @@
             "date": "2026-10-12"
           }
         ]
+      },
+      {
+        "resume": "Cent règles jugées gênantes pour les entreprises seraient supprimées dès l’élection.",
+        "citation": "Cent règles supprimées dès le lendemain de l'élection",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises",
+            "titre": "Supprimer 100 règles qui pénalisent le plus les entreprises",
+            "type": "programme-officiel",
+            "date": "2026-09-01"
+          }
+        ]
+      },
+      {
+        "resume": "Certaines obligations s’appliqueraient aux entreprises à partir de 100 salariés, et non plus 50.",
+        "citation": "Seuil de 50 salariés relevé à 100 pour toutes les obligations",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises",
+            "titre": "Supprimer 100 règles qui pénalisent le plus les entreprises",
+            "type": "programme-officiel",
+            "date": "2026-09-01"
+          }
+        ]
       }
     ]
   },
@@ -8984,6 +9678,19 @@
             "titre": "Référendum sur l’immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ?",
             "type": "article-de-presse",
             "date": "2026-02-13"
+          }
+        ]
+      },
+      {
+        "resume": "Il ne veut pas quitter la Cour européenne des droits de l’homme.",
+        "citation": "écarte une sortie de la CEDH",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+            "titre": "Entretien avec Bruno Retailleau",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
           }
         ]
       }
@@ -9404,6 +10111,19 @@
             "date": "2026-12-18"
           }
         ]
+      },
+      {
+        "resume": "Un grand débat avec les citoyens préparerait un transfert de pouvoirs aux territoires.",
+        "citation": "lancer une grande convention de la décentralisation citoyenne",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite",
+            "titre": "Narcotrafic : Raphaël Glucksmann défend une politique « sans naïveté aucune » sur la sécurité",
+            "type": "article-de-presse",
+            "date": "2025-11-19"
+          }
+        ]
       }
     ]
   },
@@ -9438,7 +10158,34 @@
         "date": "2026-11-12"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Une loi contre les violences sexuelles recevrait près de trois milliards d’euros.",
+        "citation": "le financement de près de trois milliards pour cette loi intégrale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/raphael-glucksmann-soutiendra-la-censure-du-gouvernement-en-cas-de-regression-sociale-et-ecologique-lors-du-budget-2027_8169527.html",
+            "titre": "Raphaël Glucksmann soutiendra la censure en cas de régression sociale et écologique",
+            "type": "article-de-presse",
+            "date": "2026-08-30"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque maire déciderait d’armer ou non la police municipale.",
+        "citation": "qu’il s’agisse d’armer ou pas la police municipale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite",
+            "titre": "Narcotrafic : Raphaël Glucksmann défend une politique « sans naïveté aucune » sur la sécurité",
+            "type": "article-de-presse",
+            "date": "2025-11-19"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "le-pen-institutions",
@@ -9546,6 +10293,19 @@
             "date": "2025-10-23"
           }
         ]
+      },
+      {
+        "resume": "En novembre 2026, elle dit ne plus vouloir interdire la double nationalité, contrairement à avant.",
+        "citation": "revient sur son ancienne proposition d’interdire la double nationalité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
+            "type": "article-de-presse",
+            "date": "2026-11-15"
+          }
+        ]
       }
     ]
   },
@@ -9598,6 +10358,32 @@
             "titre": "Meeting du 26 septembre 2026 : discours de Nathalie Arthaud",
             "type": "site-de-parti",
             "date": "2026-09-26"
+          }
+        ]
+      },
+      {
+        "resume": "Les gains exceptionnels des compagnies pétrolières serviraient à baisser les prix à la pompe.",
+        "citation": "réquisitionner ces surprofits pour faire baisser le prix à la pompe",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.lutte-ouvriere.org/portail/editoriaux/29-septembre-apres-faisons-eclater-colere-197439.html",
+            "titre": "Le 29 septembre et après, faisons éclater notre colère !",
+            "type": "site-de-parti",
+            "date": "2026-09-28"
+          }
+        ]
+      },
+      {
+        "resume": "Dans les Outre-mer, le Smic suivrait le coût de la vie sur place.",
+        "citation": "un smic à 2200 € net, indexé par rapport au coût de la vie sur place",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://la1ere.franceinfo.fr/le-gouvernement-ne-se-donne-pas-les-moyens-pour-que-la-jeunesse-vive-dignement-nathalie-arthaud-soutient-la-mobilisation-des-lyceens-des-outre-mer-1745475.html",
+            "titre": "Nathalie Arthaud soutient la mobilisation des lycéens des Outre-mer",
+            "type": "article-de-presse",
+            "date": "2026-10-06"
           }
         ]
       }
@@ -9961,6 +10747,19 @@
             "date": "2026-12-12"
           }
         ]
+      },
+      {
+        "resume": "Les cantines, les hôpitaux et les collectivités achèteraient d’abord des produits agricoles français.",
+        "citation": "privilégier les productions agricoles françaises",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.action-agricole-picarde.com/natacha-polony-candidate-la-presidentielle-nos-agriculteurs-ne-vivent-meme-plus-de-leur-travail",
+            "titre": "Natacha Polony candidate : « Nos agriculteurs ne vivent même plus de leur travail »",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          }
+        ]
       }
     ]
   },
@@ -10151,7 +10950,7 @@
     "citation": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10167,7 +10966,47 @@
         "date": "2026-11-05"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les accompagnants d’élèves handicapés auraient un meilleur statut et un meilleur salaire.",
+        "citation": "Revoir le statut des AESH",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/pour-une-ecole-plus-inclusive-plus-adaptee-plus-humaine/",
+            "titre": "Pour une école plus inclusive, plus adaptée, plus humaine",
+            "type": "site-de-parti",
+            "date": "2026-09-08"
+          }
+        ]
+      },
+      {
+        "resume": "Il y aurait moins d’élèves par classe.",
+        "citation": "Diminuer le nombre d’élèves par classe",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/pour-une-ecole-plus-inclusive-plus-adaptee-plus-humaine/",
+            "titre": "Pour une école plus inclusive, plus adaptée, plus humaine",
+            "type": "site-de-parti",
+            "date": "2026-09-08"
+          }
+        ]
+      },
+      {
+        "resume": "Les élus des lycéens pourraient bloquer certaines décisions de leur lycée.",
+        "citation": "Donner un pouvoir décisionnel à ces instances",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/notre-plan-pour-sortir-de-la-violence/",
+            "titre": "Notre plan pour sortir de la violence",
+            "type": "site-de-parti",
+            "date": "2026-10-15"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "mikolajczak-sante",
@@ -10278,6 +11117,19 @@
             "date": "2026-10-08"
           }
         ]
+      },
+      {
+        "resume": "Son mouvement demande de recruter des radiologues pour faciliter le dépistage des cancers.",
+        "citation": "l’embauche et l'installation de radiologues et de manipulateurs radio",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.generationecologie.fr/2026/10/26/octobre-rose-sensibiliser-cest-bien-prevenir-et-pouvoir-se-soigner-cest-mieux/",
+            "titre": "Octobre rose : sensibiliser c’est bien, prévenir et pouvoir se soigner c’est mieux",
+            "type": "site-de-parti",
+            "date": "2026-10-26"
+          }
+        ]
       }
     ]
   },
@@ -10325,7 +11177,7 @@
     "citation": "Je donnerai aux pompiers la loi de programmation budgétaire qu’ils réclament",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10335,7 +11187,21 @@
         "date": "2026-10-08"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "En juin 2026, elle voulait envisager une brigade spécialisée pour les mineurs dans chaque département.",
+        "citation": "la création dans tous les départements de France d'une brigade des mineurs spécialisée",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/affaire-lyhanna-presidentielle-2027-l-interview-de-delphine-batho_7997384.html",
+            "titre": "Affaire Lyhanna, présidentielle 2027 : l’entretien de Delphine Batho",
+            "type": "article-de-presse",
+            "date": "2026-06-07"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "egger-institutions",
@@ -11152,6 +12018,32 @@
             "date": "2026-12-29"
           }
         ]
+      },
+      {
+        "resume": "Des garanties plus longues obligeraient les marques à vendre des produits qui durent.",
+        "citation": "Nous mettrons fin à l'obsolescence programmée, en imposant des durées de garantie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+            "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "L’agriculture bio deviendrait la priorité.",
+        "citation": "Nous ferons de la production agricole bio, toutes spécialités confondues, la priorité de notre économie",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+            "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -11206,7 +12098,7 @@
     "citation": "voués à être renvoyés dans leur pays d'origine",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -11216,7 +12108,21 @@
         "date": "2026-12-29"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Un migrant pourrait être accueilli si un contribuable français s’engage à payer pour lui.",
+        "citation": "un contribuable français se portera financièrement garant",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+            "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "legendre-defense",
@@ -11365,6 +12271,19 @@
             "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
             "type": "programme-officiel",
             "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "En septembre 2026, il jugeait possible un geste de l’État sur le prix de l’électricité.",
+        "citation": "on peut faire un geste sur l'électricité",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-alsace/prix-des-carburants-il-faut-des-mesures-a-court-terme-et-a-plus-long-terme-estime-olivier-becht-7105511",
+            "titre": "Prix des carburants : l’entretien d’Olivier Becht",
+            "type": "article-de-presse",
+            "date": "2026-09-21"
           }
         ]
       }
@@ -12413,7 +13332,7 @@
     "citation": "l’expropriation des grands groupes capitalistes, sans indemnité ni rachat",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -12429,7 +13348,60 @@
         "date": "2026-09-12"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "La dette publique serait annulée.",
+        "citation": "annulation de la dette pour mettre fin à la rente des financiers",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
+            "type": "site-de-parti",
+            "date": "2026-10-26"
+          }
+        ]
+      },
+      {
+        "resume": "La TVA et les taxes sur les carburants seraient supprimées. Les hauts revenus et les grandes entreprises paieraient davantage.",
+        "citation": "suppression de la TVA et des taxes sur les carburants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
+            "type": "site-de-parti",
+            "date": "2026-10-26"
+          }
+        ]
+      },
+      {
+        "resume": "Les banques ne seraient plus privées.",
+        "citation": "socialisation des banques et institutions financières",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
+            "type": "site-de-parti",
+            "date": "2026-10-26"
+          }
+        ]
+      },
+      {
+        "resume": "Les baisses de cotisations des entreprises seraient supprimées.",
+        "citation": "suppression des allègements de cotisations sociales",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
+            "type": "site-de-parti",
+            "date": "2026-10-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "labib-immigration",
@@ -12738,6 +13710,19 @@
             "titre": "Mira Markovic représentera le Parti animaliste à la présidentielle",
             "type": "site-de-parti",
             "date": "2026-10-02"
+          }
+        ]
+      },
+      {
+        "resume": "Son parti veut interdire de nouveau deux pesticides, dont l’acétamipride, et les importations des pays qui les utilisent.",
+        "citation": "le rétablissement de l’interdiction de l’acétamipride et du flupyradifurone",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://savoir-animal.fr/loi-urgence-agricole-urgence-nest-pas-de-reautoriser-pesticides-mais-preparer-agriculture-de-demain/",
+            "titre": "Loi d’urgence agricole : préparer l’agriculture de demain",
+            "type": "site-de-parti",
+            "date": "2026-07-22"
           }
         ]
       }
@@ -14690,6 +15675,19 @@
             "date": "2026-11-30"
           }
         ]
+      },
+      {
+        "resume": "Dès son élection, la France ne verserait plus d’argent et ne livrerait plus d’armes à l’Ukraine.",
+        "citation": "il cesserait tout versement financier et toute livraison d'armes à l'Ukraine dès son élection",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+            "titre": "François Asselineau invité sur TV Finance",
+            "type": "site-de-parti",
+            "date": "2026-11-30"
+          }
+        ]
       }
     ]
   },
@@ -14930,6 +15928,19 @@
             "titre": "Discours de rentrée 2026 de François Asselineau : la Libération nationale !",
             "type": "site-de-parti",
             "date": "2026-09-30"
+          }
+        ]
+      },
+      {
+        "resume": "Il y aurait moins de députés, de sénateurs et de conseillers départementaux.",
+        "citation": "de réduire le nombre de sénateurs et de députés",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+            "titre": "François Asselineau invité sur TV Finance",
+            "type": "site-de-parti",
+            "date": "2026-11-30"
           }
         ]
       }
@@ -15401,7 +16412,21 @@
         "date": "2027-01-01"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "En février 2025, il s’opposait à l’entrée de l’Ukraine dans l’Union européenne.",
+        "citation": "l'entrée de l'Ukraine dans l'Union européenne n'est pas une bonne chose",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/sud-radio/fabien-roussel-veut-supprimer-rsa",
+            "titre": "Fabien Roussel invité de Sud Radio",
+            "type": "article-de-presse",
+            "date": "2025-02-26"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "polony-europe",
@@ -15476,7 +16501,34 @@
         "date": "2025-10-23"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Chaque établissement scolaire aurait une infirmière formée aux difficultés psychologiques.",
+        "citation": "une infirmière dans chaque établissement, formée aux difficultés psychologiques",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+            "titre": "Permis gratuit, APL, climatisation des écoles : Marine Le Pen passe son « Brevet présidentiel »",
+            "type": "article-de-presse",
+            "date": "2026-11-15"
+          }
+        ]
+      },
+      {
+        "resume": "L’État dépenserait 1,4 milliard d’euros de plus pour les soins dentaires et 2 milliards pour les proches aidants.",
+        "citation": "augmenter les budget pour les proches aidants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.cnews.fr/france/2026-10-06/baisse-de-la-tva-preference-nationale-simplification-administrative-que-contient",
+            "titre": "Ce que contient le contre-budget du Rassemblement national",
+            "type": "article-de-presse",
+            "date": "2026-10-06"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "barbet-europe",
@@ -16121,6 +17173,21 @@
         "type": "site-de-campagne",
         "date": "2027-01-01"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "En novembre 2026, il critiquait l’envoi de soldats en Ukraine. Il disait aussi vouloir aider à mettre fin à la guerre.",
+        "citation": "Je ne comprends pas qu'on envoie des troupes en Ukraine, alors que ce n'est pas notre guerre",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612",
+            "titre": "L’Ukraine « ce n’est pas notre guerre », déclare Teddy Riner",
+            "type": "article-de-presse",
+            "date": "2026-11-25"
+          }
+        ]
+      }
     ]
   },
   {
@@ -16227,6 +17294,21 @@
         "type": "programme-officiel",
         "date": "2026-12-29"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Les nouvelles entreprises ne paieraient pas d’impôts pendant trois ans, et très peu de cotisations.",
+        "citation": "seulement des charges sociales symboliques pendant les trois premières années d'existence",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit",
+            "titre": "64 % vers une alternative citoyenne en France - manifeste de Jean-François Legendre",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      }
     ]
   },
   {
@@ -16266,6 +17348,234 @@
         "titre": "Sécurité climatique : transition énergétique et paix | Delphine Batho",
         "type": "programme-officiel",
         "date": "2026-10-08"
+      }
+    ]
+  },
+  {
+    "id": "glucksmann-sante",
+    "candidat_id": "raphael-glucksmann",
+    "theme_id": "sante",
+    "resume": "Créer 1 000 places de soins psychiatriques pour les jeunes en crise.",
+    "detail": "Son parti, Place publique, prévoit 100 unités de crise, d’abord là où les soins manquent. Cent équipes mobiles iraient vers les jeunes éloignés de l’école et des soins.",
+    "citation": "Nous créerons 1000 places supplémentaires en pédopsychiatrie dans 100 unités de crise",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://place-publique.eu/posts/6scPVW8LcT8qAGe64wBXMc/faire-de-la-sante-mentale-des-jeunes-une-priorite-nationale",
+        "titre": "Faire de la santé mentale des jeunes une priorité nationale",
+        "type": "site-de-parti",
+        "date": "2026-04-05"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Selon son parti, une consultation gratuite à 16 ans et à 20 ans repérerait les troubles psychiques.",
+        "citation": "consultations gratuites à 16 et 20 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://place-publique.eu/posts/6scPVW8LcT8qAGe64wBXMc/faire-de-la-sante-mentale-des-jeunes-une-priorite-nationale",
+            "titre": "Faire de la santé mentale des jeunes une priorité nationale",
+            "type": "site-de-parti",
+            "date": "2026-04-05"
+          }
+        ]
+      },
+      {
+        "resume": "Son parti veut parler de santé mentale à l’école, du CP au lycée.",
+        "citation": "des contenus dédiés à la santé mentale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://place-publique.eu/posts/6scPVW8LcT8qAGe64wBXMc/faire-de-la-sante-mentale-des-jeunes-une-priorite-nationale",
+            "titre": "Faire de la santé mentale des jeunes une priorité nationale",
+            "type": "site-de-parti",
+            "date": "2026-04-05"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "batho-fiscalite",
+    "candidat_id": "delphine-batho",
+    "theme_id": "fiscalite",
+    "resume": "Taxer davantage les très hauts patrimoines et revoir les aides publiques aux entreprises.",
+    "detail": "Son mouvement, Génération Écologie, citait ces deux pistes en juillet 2025, dans sa critique du budget. Il ne donne ni taux ni montant.",
+    "citation": "“Taxe Zucman” sur les très hauts patrimoines, refonte des aides publiques aux entreprises",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.generationecologie.fr/2025/07/16/budget-le-moment-de-cecite/",
+        "titre": "Budget : le moment de cécité",
+        "type": "site-de-parti",
+        "date": "2025-07-16"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-defense",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "defense",
+    "resume": "Soutenir pleinement l’Ukraine et renforcer la défense commune des pays européens.",
+    "detail": "Son parti, Équinoxe, veut un bouclier européen contre les missiles et les drones. Il veut aussi une force européenne qui sépare les armées en conflit. Elle pourrait aller en Ukraine.",
+    "citation": "Équinoxe propose un soutien maximal à l'Ukraine pour protéger son territoire et ses civils",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+        "titre": "Positionnement Russie-Ukraine",
+        "type": "site-de-parti",
+        "date": "2026-03-31"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-securite",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "securite",
+    "resume": "Créer une police de proximité et revoir les règles du maintien de l’ordre.",
+    "detail": "Son parti, Équinoxe, l’a proposé après les violences d’octobre 2026. Les casseurs feraient des travaux d’intérêt général. L’inspection qui enquête sur la police deviendrait indépendante.",
+    "citation": "Révision de notre doctrine du maintien de l’ordre",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/rompre-avec-la-spirale-de-la-violence/",
+        "titre": "Rompre avec la spirale de la violence",
+        "type": "site-de-parti",
+        "date": "2026-10-19"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-europe",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "europe",
+    "resume": "Acheter davantage d’armes en commun entre pays européens.",
+    "detail": "Son parti, Équinoxe, soutient l’objectif européen de 40 % d’achats d’armes en commun d’ici 2030. La moitié de ces équipements serait fabriquée en Europe.",
+    "citation": "40 % d'achats d'armements en commun d'ici 2030",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+        "titre": "Positionnement Russie-Ukraine",
+        "type": "site-de-parti",
+        "date": "2026-03-31"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-defense",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "defense",
+    "resume": "Chercher la paix en Ukraine plutôt que de continuer à financer la guerre.",
+    "detail": "Il l’a dit sur franceinfo en novembre 2025. Il estimait que la France devait d’abord penser à elle-même.",
+    "citation": "il faut tout faire pour trouver un moyen de faire la paix",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.franceinfo.fr/politique/eric-zemmour/cela-fait-a-30-ans-que-je-dis-qu-il-faut-un-grand-rassemblement-des-droites-assure-eric-zemmour-president-du-parti-reconquete_7621697.html",
+        "titre": "Entretien d’Éric Zemmour à franceinfo",
+        "type": "article-de-presse",
+        "date": "2025-11-17"
+      }
+    ]
+  },
+  {
+    "id": "markovic-fiscalite",
+    "candidat_id": "mira-markovic",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer les aides publiques à l’élevage, à la pêche et à la chasse.",
+    "detail": "Son parti estimait en septembre 2025 que cette mesure dégagerait plus de 9 milliards d’euros par an. L’argent irait à l’agriculture végétale et à la protection des animaux.",
+    "citation": "La suppression des subventions à l’élevage, à la pêche et à la chasse",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://savoir-animal.fr/propositions-budgetaires-francois-bayrou-regression-pour-animaux-et-habitat/",
+        "titre": "Propositions budgétaires de François Bayrou : le Parti animaliste réagit",
+        "type": "site-de-parti",
+        "date": "2025-09-08"
+      }
+    ]
+  },
+  {
+    "id": "markovic-sante",
+    "candidat_id": "mira-markovic",
+    "theme_id": "sante",
+    "resume": "Afficher le Nutri-Score, la note nutritionnelle, sur tous les aliments emballés.",
+    "detail": "Son parti l’a demandé en novembre 2025. Il refuse une exception pour les produits d’appellation, comme certains fromages.",
+    "citation": "rétablir une transparence complète pour tous",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://savoir-animal.fr/nutri-score-transparence-a-deux-vitesses/",
+        "titre": "Nutri-Score : une transparence à deux vitesses",
+        "type": "site-de-parti",
+        "date": "2025-11-12"
+      }
+    ]
+  },
+  {
+    "id": "markovic-europe",
+    "candidat_id": "mira-markovic",
+    "theme_id": "europe",
+    "resume": "Interdire peu à peu les importations liées à la destruction de forêts.",
+    "detail": "Son parti l’a demandé en novembre 2025. La mesure viserait notamment l’huile de palme et le soja destiné aux animaux d’élevage.",
+    "citation": "interdiction des importations de produits issus de nouvelles déforestations",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://savoir-animal.fr/la-france-complice-de-la-deforestation-a-la-cop30/",
+        "titre": "La France, complice de la déforestation à la COP30",
+        "type": "site-de-parti",
+        "date": "2025-11-13"
+      }
+    ]
+  },
+  {
+    "id": "markovic-securite",
+    "candidat_id": "mira-markovic",
+    "theme_id": "securite",
+    "resume": "Prévoir la protection des animaux dans les plans de secours en cas de catastrophe.",
+    "detail": "Son parti l’a demandé au gouvernement en juillet 2026. Un fonds d’urgence aiderait les refuges, les vétérinaires et les associations.",
+    "citation": "la création d’un fonds national d’urgence",
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2027-01-01",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://savoir-animal.fr/lettre-ouverte-pour-un-dispositif-national-de-protection-des-animaux-en-cas-de-catastrophe/",
+        "titre": "Lettre ouverte pour protéger les animaux en cas de catastrophe",
+        "type": "site-de-parti",
+        "date": "2026-07-28"
       }
     ]
   }
