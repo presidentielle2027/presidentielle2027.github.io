@@ -1469,3 +1469,6 @@ dans `data/pages-verifiees.json`.
   navigateur ordinaire le 2 janvier 2027 : rien à corriger. Celui sur Didier Barbet est
   réservé aux abonnés : seul le début a été lu, il confirme sa candidature. La phrase de
   Jean-Luc Mélenchon sur une autorité électorale est dans le direct, à déplier.
+- **Le Monde, liste des candidats** : l'article a changé d'adresse et de contenu le 21 novembre
+  2026. Adresse corrigée, mais la nouvelle version, payante, n'a pas été relue. Elle sert pour
+  trois candidatures retirées : Autain, Lucas-Lundy, Massard.
