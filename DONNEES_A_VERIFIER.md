@@ -1400,3 +1400,22 @@ Riner (santé, Europe, défense), Platret, Legendre et Batho (pouvoir d'achat), 
 - **Programmes anciens écartés** : Kazib 2022, UPR 2012 à 2022, pages programme de
   Nous France (2021 à 2024).
 - **Mira Markovic et les candidats peu couverts** : aucun document nouveau ouvert dans ce lot.
+
+## 14. Index Poliscope et LightSeek3r, tous thèmes : 1er janvier 2027
+
+- **Méthode Poliscope** : 92 fiches pour les retraites, puis 281 fiches pour les onze
+  autres thèmes, sur environ 3 500. Seules les cases où nous avions peu de mesures ont
+  été consultées, pour ne pas aspirer leur base. L'index n'est donc pas vu en entier.
+- **LightSeek3r** : 247 adresses relevées, surtout des lois, des études et des partis.
+  Seules celles utiles à un candidat en lice ont été ouvertes.
+- **Lecture** : 134 pages ouvertes. Les pages longues ont été lues par passages, pas
+  toujours en entier. Chaque citation est vérifiée mot pour mot dans la source.
+- **Sources de parti** : plusieurs mesures viennent du parti du candidat (Place publique,
+  LR, RN, Génération Écologie, Équinoxe, Parti animaliste). À confirmer par le candidat.
+- **Non utilisés** : Europe 1, JDD, melenchon2027.fr (lecture impossible), immomatin
+  (page vide), programmes de 2022.
+- **Teddy Riner et l'Ukraine** : il critique l'envoi de soldats, pas l'aide en général.
+  Aucune réponse au questionnaire n'en est déduite.
+- **Olivier Becht et les carburants** : il juge une baisse de taxe possible, mais coûteuse.
+  Aucune réponse au questionnaire n'en est déduite.
+- **Serge Tinland** : suivi par Poliscope, toujours une seule rédaction. En attente.

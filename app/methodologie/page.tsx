@@ -88,17 +88,17 @@ export default function PageMethodologie() {
           <li><strong className="font-semibold">les autres titres de presse</strong>, s’ils rapportent une déclaration identifiable.</li>
         </ul>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Chaque article est lu en entier. Un changement de statut demande deux rédactions indépendantes. Un article payant ne sert jamais de source unique, car vous ne pourriez pas le vérifier.
+          Chaque source est ouverte, et chaque citation y est vérifiée mot pour mot. Un changement de statut demande deux rédactions indépendantes. Un article payant ne sert jamais de source unique, car vous ne pourriez pas le vérifier.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Nous écartons les agrégateurs de programmes, les autres comparateurs et les documents de campagnes passées. La position d’un parti n’est pas attribuée à son candidat sans preuve qu’il la porte.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Pour repérer des sources à lire, nous consultons aussi{' '}
+          Pour repérer des sources à lire, nous avons aussi consulté trois bases.{' '}
           <a href="https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027" target="_blank" rel="noopener noreferrer" className="lien">PresiTracker2027</a>{' '}
-          (Licence Ouverte 2.0, données du 1er janvier 2027) et{' '}
+          (Licence Ouverte 2.0, données du 1er janvier 2027) a servi pour les douze thèmes.{' '}
           <a href="https://github.com/LightSeek3r/presidentielle-2027" target="_blank" rel="noopener noreferrer" className="lien">LightSeek3r/presidentielle-2027</a>{' '}
-          (<a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener noreferrer" className="lien">CC BY 4.0</a>), ainsi que l’index de Poliscope. Nous ouvrons ensuite chaque source d’origine et rédigeons nos propres résumés. Une source que nous n’avons pas pu ouvrir n’est pas utilisée.
+          (<a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener noreferrer" className="lien">CC BY 4.0</a>) a servi pour les candidats en lice. L’index de Poliscope a servi pour les retraites et, dans les autres thèmes, pour les candidats sur lesquels nous avions peu d’informations. Nous ouvrons ensuite chaque source d’origine et rédigeons nos propres résumés. Une source que nous n’avons pas pu ouvrir n’est pas utilisée.
         </p>
         <div className="note space-y-2 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           <p>
