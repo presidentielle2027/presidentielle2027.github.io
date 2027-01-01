@@ -1,6 +1,17 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Europe, santé, sécurité, logement : 99 mesures complémentaires et cinq positions nouvelles · deux candidats ajoutés (Didier Barbet, Philippe Petit) · synthèses relues",
+    "fichiers": [
+      "propositions.json",
+      "themes.json",
+      "candidats.json",
+      "partis.json"
+    ],
+    "commit": "1bb1a5ee1e"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Retraites : 54 mesures complémentaires pour 16 candidats · 3 résumés corrigés (Arthaud, Dupont-Aignan, Lisnard) · synthèse du thème relue",
     "fichiers": [
       "propositions.json",
