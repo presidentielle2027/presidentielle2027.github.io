@@ -1,6 +1,25 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Retraites : 54 mesures complémentaires pour 16 candidats · 3 résumés corrigés (Arthaud, Dupont-Aignan, Lisnard) · synthèse du thème relue",
+    "fichiers": [
+      "propositions.json",
+      "themes.json"
+    ],
+    "commit": "94f9e48349"
+  },
+  {
+    "date": "2027-01-01",
+    "resume": "41 vidéos contrôlées une à une, toutes datées au jour près · article du Monde redaté · référendum de Dupont-Aignan précisé dans la synthèse Europe",
+    "fichiers": [
+      "videos.json",
+      "candidats.json",
+      "themes.json"
+    ],
+    "commit": "8671f07bc2"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "9 portraits libres ajoutés (Branco, Egger, Mathieu, Mikolajczak, Mlekuz, Platret, Polony, Riner, Rohou)",
     "fichiers": [
       "candidats.json"
