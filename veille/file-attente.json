@@ -2172,5 +2172,29 @@
   "articles": [],
   "traite_le": "2027-01-01",
   "note": "Dates de réunions publiques, aucune mesure."
+ },
+ "nom-pour-lennie": {
+  "genre": "candidature",
+  "sujet": "Pour Lennie",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Nom relevé sur Public Sénat - candidats déclarés ou presque : https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+  "articles": []
+ },
+ "nom-fondation-jean-jaures": {
+  "genre": "candidature",
+  "sujet": "Fondation Jean-Jaurès",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Nom relevé sur Public Sénat - candidats déclarés ou presque : https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
+  "articles": []
+ },
+ "deplacee-lemonde-fr-les-decodeurs-article-2026-07-02-presidentielle-2027-qui-sont-les-34-candidats-declares-et": {
+  "genre": "source",
+  "sujet": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
+  "vu": "2027-01-01",
+  "etat": "a-traiter",
+  "detail": "Page déplacée vers https://www.lemonde.fr/les-decodeurs/article/2026/11/21/presidentielle-2027-qui-sont-les-candidats-declares-ou-probables_6680905_4355771.html : vérifier que le texte cité y est, puis corriger l’adresse.",
+  "articles": []
  }
 }
