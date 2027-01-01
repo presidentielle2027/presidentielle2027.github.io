@@ -16,6 +16,7 @@ import {
   type EntreeJournal,
   type Parti,
   type Proposition,
+  toutesLesSources,
   type Question,
   type Theme,
   type Video,
@@ -295,7 +296,7 @@ export const sourcesDesPropositions = (() => {
   const articles = new Set<string>();
   let citations = 0;
   for (const proposition of propositions) {
-    for (const source of proposition.sources) {
+    for (const source of toutesLesSources(proposition)) {
       articles.add(source.url);
       citations += 1;
       const hote = new URL(source.url).hostname.replace(/^www\./, '');
@@ -305,7 +306,7 @@ export const sourcesDesPropositions = (() => {
   return {
     citations,
     /** Propositions ne reposant que sur une seule rédaction. */
-    sourceUnique: propositions.filter((p) => p.sources.length === 1).length,
+    sourceUnique: propositions.filter((p) => toutesLesSources(p).length === 1).length,
     /**
      * Propositions adossées aux mots du candidat - programme, site de campagne,
      * site de parti - et non au seul compte rendu d'une rédaction.

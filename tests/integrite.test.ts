@@ -14,7 +14,7 @@ import {
   statistiques,
   themes,
 } from '@/lib/data';
-import { accesLibre, enLice, hoteDe } from '@/lib/schemas';
+import { accesLibre, enLice, hoteDe, toutesLesSources } from '@/lib/schemas';
 
 /**
  * Ces tests portent sur les données réelles de /data. Le simple fait
@@ -70,10 +70,26 @@ describe('données publiées', () => {
 
   it('n’ont pas de source postérieure à sa date de vérification', () => {
     for (const proposition of propositions) {
-      for (const source of proposition.sources) {
+      for (const source of toutesLesSources(proposition)) {
         expect(source.date <= proposition.derniere_verification).toBe(true);
       }
     }
+  });
+
+  it('donnent à chaque mesure complémentaire une source librement accessible', () => {
+    const mesures = propositions.flatMap((p) => p.mesures.map((m) => ({ id: p.id, ...m })));
+    expect(mesures.length).toBeGreaterThan(0);
+    expect(mesures.filter((m) => !m.sources.some(accesLibre)).map((m) => m.id)).toEqual([]);
+  });
+
+  /*
+    La date de la source ne suffit pas : un article de décembre peut rappeler une
+    position de 2021. Le texte doit donc dire lui-même de quand elle date.
+  */
+  it('situent dans le temps chaque position abandonnée', () => {
+    for (const p of propositions)
+      for (const m of p.mesures.filter((m) => m.ancienne))
+        expect(m.resume, p.id).toMatch(/^En ([a-zéû]+ )?20\d\d|projet précédent/);
   });
 
   it('exposent une date de mise à jour dérivée, égale au maximum des vérifications', () => {

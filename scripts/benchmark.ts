@@ -28,7 +28,7 @@ import {
   type Releve,
   type Reponse,
 } from '../lib/benchmark.ts';
-import { Candidats, Propositions, enLice, hoteDe } from '../lib/schemas.ts';
+import { Candidats, Propositions, enLice, hoteDe, toutesLesSources } from '../lib/schemas.ts';
 import { seuilDeClassement } from '../lib/test-calcul.ts';
 import { ajouterConstat, aplatir, joursEntre, lienMort, type File, type Genre } from '../lib/veille.ts';
 import { parcourir, recuperer } from './reseau.ts';
@@ -66,7 +66,7 @@ for (const q of questions) {
   for (const p of q.positions) reponses[`${q.id}/${p.candidat_id}`] = { avis: p.avis, url: p.source.url };
 }
 const sources = adressesConnues([
-  ...propositions.flatMap((p) => p.sources.map((s) => s.url)),
+  ...propositions.flatMap((p) => toutesLesSources(p).map((s) => s.url)),
   ...Object.values(reponses).map((r) => r.url),
 ]);
 

@@ -39,6 +39,7 @@ function proposition(
     detail: 'Un détail suffisamment long pour le schéma.',
     citation: null,
     programme_anterieur: null,
+    mesures: [],
     nature: 'declaration_publique',
     indicateurs,
     sources: [source],

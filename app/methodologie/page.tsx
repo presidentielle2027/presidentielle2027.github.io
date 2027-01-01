@@ -28,6 +28,7 @@ const EXEMPLE_BASE: Omit<Proposition, 'nature' | 'sources'> = {
   detail: 'Exemple de mesure servant à illustrer les repères.',
   citation: null,
   indicateurs: [],
+  mesures: [],
   programme_anterieur: null,
   derniere_verification: '2026-01-01',
 };
@@ -91,6 +92,13 @@ export default function PageMethodologie() {
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Nous écartons les agrégateurs de programmes, les autres comparateurs et les documents de campagnes passées. La position d’un parti n’est pas attribuée à son candidat sans preuve qu’il la porte.
+        </p>
+        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+          Pour repérer des sources à lire, nous consultons aussi{' '}
+          <a href="https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027" target="_blank" rel="noopener noreferrer" className="lien">PresiTracker2027</a>{' '}
+          (Licence Ouverte 2.0, données du 1er janvier 2027) et{' '}
+          <a href="https://github.com/LightSeek3r/presidentielle-2027" target="_blank" rel="noopener noreferrer" className="lien">LightSeek3r/presidentielle-2027</a>{' '}
+          (<a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener noreferrer" className="lien">CC BY 4.0</a>), ainsi que l’index de Poliscope. Nous ouvrons ensuite chaque source d’origine et rédigeons nos propres résumés. Une source que nous n’avons pas pu ouvrir n’est pas utilisée.
         </p>
         <div className="note space-y-2 text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           <p>

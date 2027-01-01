@@ -4,10 +4,9 @@ import Link from 'next/link';
 import { useState } from 'react';
 import BadgeNature from './BadgeNature';
 import PortraitCandidat from './PortraitCandidat';
-import LienSource from './LienSource';
-import SourcesCompactes from './SourcesCompactes';
+import EnSavoirPlus from './EnSavoirPlus';
 import { formaterIndicateur } from '@/lib/comparateur';
-import { formaterDateCourte, nomComplet, pluriel } from '@/lib/format';
+import { nomComplet, pluriel } from '@/lib/format';
 import type { Proposition } from '@/lib/schemas';
 import { enLice } from '@/lib/schemas';
 import type { CandidatResume } from '@/lib/vues';
@@ -76,12 +75,12 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
       </div>
 
       {/*
-        Sous 640 pixels, le tableau se déplie en blocs empilés : trois colonnes
+        Sous 640 pixels, le tableau se déplie en blocs empilés : deux colonnes
         dans 340 pixels obligeaient à faire défiler chacune des quarante-quatre
         lignes horizontalement pour lire une position.
       */}
       <div className="carte sm:overflow-x-auto">
-        <table className="block w-full border-collapse text-left text-sm sm:table sm:min-w-[42rem]">
+        <table className="block w-full border-collapse text-left text-sm sm:table sm:min-w-[36rem]">
           <caption className="sr-only">
             Positions des candidats sur ce thème, par ordre alphabétique
           </caption>
@@ -93,15 +92,12 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
               <th scope="col" className="p-3 font-semibold">
                 Position
               </th>
-              <th scope="col" className="w-64 p-3 font-semibold">
-                Source
-              </th>
             </tr>
           </thead>
           <tbody className="block sm:table-row-group">
             {affichees.length === 0 && (
               <tr className="block sm:table-row">
-                <td colSpan={3} className="block p-4 text-encre-700 sm:table-cell dark:text-encre-300">
+                <td colSpan={2} className="block p-4 text-encre-700 sm:table-cell dark:text-encre-300">
                   Aucune ligne ne correspond aux filtres cochés.{' '}
                   {masqueesHorsLice > 0
                     ? `${masqueesHorsLice} ${pluriel(masqueesHorsLice, 'position relevée est portée', 'positions relevées sont portées')} par une candidature retirée ou pressentie : décochez « Masquer les pressentis et les retraits » pour ${pluriel(masqueesHorsLice, 'la', 'les')} lire.`
@@ -156,36 +152,13 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                               ))}
                             </ul>
                           )}
+                          <EnSavoirPlus proposition={proposition} nom={nomComplet(candidat)} />
                         </div>
                       ))}
                     </div>
                   )}
                 </td>
 
-                <td
-                  className={
-                    propositions.length === 0
-                      ? 'hidden align-top sm:table-cell sm:p-3'
-                      : 'block px-3 pb-3 pt-0 align-top sm:table-cell sm:p-3'
-                  }
-                >
-                  {propositions.length === 0 ? (
-                    <span aria-hidden="true" className="text-encre-600 dark:text-encre-400">
-                      -
-                    </span>
-                  ) : (
-                    <div className="space-y-1.5">
-                      {propositions.map((proposition) => (
-                        <div key={proposition.id}>
-                          <SourcesCompactes sources={proposition.sources} />
-                          <p className="text-xs text-encre-600 dark:text-encre-400">
-                            Relevé le {formaterDateCourte(proposition.derniere_verification)}
-                          </p>
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </td>
               </tr>
             ))}
           </tbody>

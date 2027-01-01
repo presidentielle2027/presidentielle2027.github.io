@@ -23,7 +23,7 @@ import {
   Partis,
   Propositions,
   hoteDe,
-  type Source,
+  type Source, toutesLesSources
 } from '../lib/schemas.ts';
 import {
   JOURS_AVANT_RETARD,
@@ -344,7 +344,7 @@ async function comparer(url: string, sujet: string): Promise<void> {
 }
 
 const sources = new Map<string, Source>();
-for (const p of propositions) for (const s of p.sources) sources.set(s.url, s);
+for (const p of propositions) for (const s of toutesLesSources(p)) sources.set(s.url, s);
 for (const c of candidats) for (const s of c.statut_sources) sources.set(s.url, s);
 
 /** Une panne de réseau ou un refus ne dit rien de la page : seul le rapport le mentionne. */

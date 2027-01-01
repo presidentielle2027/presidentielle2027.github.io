@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { construireIndex } from '../lib/recherche.ts';
+import { Propositions } from '../lib/schemas.ts';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
 const lire = (fichier: string) =>
@@ -20,7 +21,7 @@ const index = construireIndex(
   lire('candidats.json'),
   lire('partis.json'),
   lire('themes.json'),
-  lire('propositions.json'),
+  Propositions.parse(lire('propositions.json')),
 );
 
 const destination = join(racine, 'public', 'recherche-index.json');

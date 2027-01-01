@@ -228,17 +228,22 @@ Dans `data/propositions.json` :
   "indicateurs": [               // chiffres énoncés par le candidat ; facultatif
     { "libelle": "Âge légal de départ", "valeur": 63, "unite": "ans" }
   ],
-  "source": { "url": "…", "titre": "…", "type": "…", "date": "…" },
+  "sources": [{ "url": "…", "titre": "…", "type": "…", "date": "…" }],
+  "mesures": [                   // autres mesures, sous « En savoir plus » ; facultatif
+    { "resume": "…", "citation": null, "ancienne": false, "sources": [{ "…": "…" }] }
+  ],
   "derniere_verification": "2026-10-09"
 }
 ```
 
-Trois règles :
+Quatre règles :
 
 - **`nature`** distingue une mesure inscrite dans un programme publié d'une
   position exprimée oralement. Dans le doute, c'est une déclaration publique.
 - **Si un candidat ne s'est pas exprimé, ne rien écrire.** Ne pas créer une
   proposition vide : le site affichera « Position non communiquée ».
+- **`ancienne: true`** signale une position que le candidat a changée : garder
+  les deux, chacune avec sa source datée.
 - **Les `indicateurs` servent à la comparaison**, leurs libellés et unités sont
   donc harmonisés entre candidats. Le `resume` et le `detail` conservent les
   termes du candidat.

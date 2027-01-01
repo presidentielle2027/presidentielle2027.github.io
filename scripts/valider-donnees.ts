@@ -12,7 +12,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { Calendrier, Candidats, Partis, Propositions, Questions, Themes } from '../lib/schemas.ts';
+import { Calendrier, Candidats, Partis, Propositions, Questions, Themes, toutesLesSources } from '../lib/schemas.ts';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
 const erreurs: string[] = [];
@@ -61,9 +61,10 @@ for (const p of propositions) {
   if (!idsThemes.has(p.theme_id)) {
     erreurs.push(`propositions.json → ${p.id} : thème inconnu « ${p.theme_id} »`);
   }
-  if (p.sources.some((source: { date: string }) => source.date > p.derniere_verification)) {
+  const tardive = toutesLesSources(p).find((source) => source.date > p.derniere_verification);
+  if (tardive) {
     erreurs.push(
-      `propositions.json → ${p.id} : source du ${p.sources[0].date} postérieure à la vérification du ${p.derniere_verification}`,
+      `propositions.json → ${p.id} : source du ${tardive.date} postérieure à la vérification du ${p.derniere_verification}`,
     );
   }
 }

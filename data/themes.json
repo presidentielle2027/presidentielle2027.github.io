@@ -353,9 +353,11 @@
         {
           "titre": "Ce qui sépare les candidats",
           "texte": [
-            "L’âge de départ. Arthaud, Kazib, Mélenchon et Roussel visent 60 ans, Le Pen entre 60 et 62 ans selon l’âge d’entrée dans la vie active, Glucksmann une base à 62 ans. Dupont-Aignan garde les règles actuelles. Retailleau fixe un minimum de 63 ans et le taux plein à 65 ans. Lisnard, Philippe et Zemmour vont jusqu’à 65 ans. Collovati, et à terme Attal, suppriment l’âge légal au profit de la durée cotisée.",
+            "L’âge de départ. Arthaud, Kazib, Mélenchon et Roussel visent 60 ans. Le Pen propose de 60 à 62 ans selon l’âge d’entrée dans la vie active, et Glucksmann une base à 62 ans. Dupont-Aignan garde les règles actuelles. Mikolajczak et Retailleau fixent un minimum de 63 ans. Lisnard, Philippe et Zemmour vont jusqu’à 65 ans. Bertrand veut reculer l’âge, sans donner de chiffre. Philippot l’abaisserait après une sortie de l’Union européenne.",
+            "Le choix de l’âge. Attal, Becht, Collovati et Villepin laissent chacun choisir quand partir. La pension dépend alors de la durée cotisée ou des points acquis : partir plus tôt la réduit.",
             "La capitalisation, c’est-à-dire placer une partie des cotisations pour financer sa propre pension. Les formes proposées varient. Faut-il en ajouter une part ? Pour : {favorable:capitalisation}. Contre : {oppose:capitalisation}. Entre les deux : {nuance:capitalisation}.",
-            "Le niveau des pensions. Arthaud vise un minimum de 2 000 euros, Mélenchon le SMIC pour une carrière complète. Labib propose 400 euros de plus par mois. Polony cesserait d’indexer sur les prix les pensions supérieures à 2 500 euros."
+            "Le niveau des pensions. Arthaud vise un minimum de 2 200 euros, Becht 1 200 euros pour une carrière complète, Mélenchon et Roussel le SMIC. Labib propose 400 euros de plus par mois. Lisnard, au-delà de 2 200 euros, et Polony, au-delà de 2 500 euros, ne relèveraient plus les pensions autant que les prix.",
+            "La pénibilité. Glucksmann, Kazib, Mélenchon, Mikolajczak et Villepin prévoient un départ plus tôt ou des droits en plus pour les métiers difficiles. Philippe et Retailleau veulent en discuter les critères avec les syndicats et le patronat. Le Pen supprime ces critères et tient compte de l’âge du premier emploi."
           ]
         }
       ],

@@ -412,6 +412,23 @@ export const Indicateur = z
 
 export type Indicateur = z.infer<typeof Indicateur>;
 
+/**
+ * Mesure complémentaire, affichée sous « En savoir plus ». `ancienne` signale
+ * une position que le candidat a changée depuis : on garde les deux, et la date
+ * de chaque source dit laquelle est la plus récente.
+ */
+export const Mesure = z
+  .object({
+    resume: z.string().min(10).max(260),
+    /** Recopiée mot pour mot de la première source. */
+    citation: z.string().min(3).max(240).nullable().default(null),
+    ancienne: z.boolean().default(false),
+    sources: z.array(Source).min(1),
+  })
+  .strict();
+
+export type Mesure = z.infer<typeof Mesure>;
+
 export const Proposition = z
   .object({
     id: Slug,
@@ -437,11 +454,21 @@ export const Proposition = z
      * et une rédaction a fini par porter la moitié du contenu du site.
      */
     sources: z.array(Source).min(1),
+    mesures: z.array(Mesure).default([]),
     derniere_verification: DateISO,
   })
   .strict();
 
 export type Proposition = z.infer<typeof Proposition>;
+
+/** Sources de la position et de ses mesures, sans doublon d'adresse. */
+export function toutesLesSources(p: {
+  sources: Source[];
+  mesures?: { sources: Source[] }[];
+}): Source[] {
+  const toutes = [...p.sources, ...(p.mesures ?? []).flatMap((m) => m.sources)];
+  return [...new Map(toutes.map((s) => [s.url, s])).values()];
+}
 
 /* ----------------------------------------------------- questions du test */
 

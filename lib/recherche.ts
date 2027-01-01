@@ -84,7 +84,7 @@ export function construireIndex(
       sousTitre: [c ? nomComplet(c) : prop.candidat_id, t?.libelle].filter(Boolean).join(' · '),
       lien: `/candidats/${prop.candidat_id}/#${prop.theme_id}`,
       texte: normaliser(
-        [prop.resume, prop.detail, prop.citation, c ? nomComplet(c) : '', t?.libelle]
+        [prop.resume, prop.detail, prop.citation, ...prop.mesures.map((m) => m.resume), c ? nomComplet(c) : '', t?.libelle]
           .filter(Boolean)
           .join(' '),
       ),

@@ -1275,3 +1275,27 @@ Les listes « Pour » et « Contre » viennent de `data/questions.json` et se
 mettent à jour seules. Le reste du texte de `data/themes.json` est rédigé : quand
 une position citée change, le corriger à la main. Chiffres à actualiser : prisons
 (chaque mois), dette (chaque trimestre), SMIC, budget 2027 une fois adopté.
+
+## 9. Retraites : pilote du 1er janvier 2027
+
+26 candidats sur 36 ont une position. Ce qui reste ouvert :
+
+- **Aucune position trouvée** pour Delphine Batho, Augustin Billetdoux, Joël
+  Chevé, Sylvain Durif, Francis Lalanne, Jean Lassalle, Jean-François Legendre,
+  Mira Markovic, Benoît Mathieu et Manolo Mlekuz. Leurs sites ont été parcourus
+  (45 pages au plus par site). Génération Écologie a combattu la réforme de 2023 :
+  c'est la position du parti, pas une proposition de Delphine Batho.
+- **Jean-Luc Mélenchon** : `melenchon2027.fr` refuse la lecture automatique. Ses
+  mesures viennent donc de la presse. À ouvrir à la main pour citer le programme.
+- **Sources non ouvertes, donc non utilisées** : deux articles d'Europe 1
+  (Dupont-Aignan), un d'Europe 1 (Lisnard), deux du JDD (Zemmour, Lisnard),
+  Euronews (Le Pen).
+- **Marine Le Pen** : Public Sénat parle d'une décote de 5 % par trimestre manquant,
+  l'AFP de 2,5 %. Le site écrit seulement qu'elle serait « doublée ».
+- **David Lisnard** : son programme maintient le minimum vieillesse à 1 043,59 euros.
+  LCP écrit encore 1 000 euros le 20 décembre, d'après une version plus ancienne.
+  Ses 24 points et 3 points de cotisation viennent de son site, qui résume
+  l'entretien à BFMTV du 22 novembre.
+- **Une seule source** : Asselineau, Becht, Bertrand, Branco, Collovati,
+  Kazib, Labib, Mikolajczak, Philippot, Polony et Rohou.
+- **Xavier Bertrand** n'est pas officiellement candidat selon l'article cité.

@@ -33,7 +33,7 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-12-30",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -65,6 +65,72 @@
         "titre": "Présidentielle 2027 : Pour les retraites, Retailleau propose un âge minimal à 63 ans et le taux plein à 65",
         "type": "article-de-presse",
         "date": "2026-09-23"
+      },
+      {
+        "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+        "titre": "Retraites - Le projet",
+        "type": "programme-officiel",
+        "date": "2026-10-15"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "La pénibilité serait examinée métier par métier.",
+        "citation": "Traiter la pénibilité métier par métier",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+            "titre": "Retraites - Le projet",
+            "type": "programme-officiel",
+            "date": "2026-10-15"
+          }
+        ]
+      },
+      {
+        "resume": "La capitalisation fournirait 25 à 30 % de la retraite des nouveaux salariés. Salarié et employeur y verseraient chacun 0,5 % du salaire.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+            "titre": "Reculer ou avancer l’âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats sur les retraites",
+            "type": "article-de-presse",
+            "date": "2026-09-30"
+          },
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+            "titre": "Retraites - Le projet",
+            "type": "programme-officiel",
+            "date": "2026-10-15"
+          }
+        ]
+      },
+      {
+        "resume": "Le travail après 65 ans et les carrières commencées tôt seraient davantage récompensés.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.avecretailleau.fr/projet/theme/retraites",
+            "titre": "Retraites - Le projet",
+            "type": "programme-officiel",
+            "date": "2026-10-15"
+          }
+        ]
+      },
+      {
+        "resume": "En novembre 2025, il voulait annuler la suspension de la réforme de 2023, qui porte l’âge légal à 64 ans.",
+        "citation": "nous supprimerons la suspension de la réforme des retraites",
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://republicains.fr/actualites/2025/11/24/bruno-retailleau-ce-budget-cest-le-hold-up-du-siecle",
+            "titre": "Bruno Retailleau : « Ce budget, c’est le hold-up du siècle »",
+            "type": "interview",
+            "date": "2025-11-24"
+          }
+        ]
       }
     ]
   },
@@ -180,7 +246,7 @@
         "valeur_comparable": 62
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -206,6 +272,34 @@
         "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
         "type": "article-de-presse",
         "date": "2026-09-30"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Il refuse la capitalisation, qu’il qualifie de « piège ».",
+        "citation": "Un piège",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
+            "titre": "Logement, associations, jeunesse : ce qu’il faut retenir du débat présidentiel sur LCI",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Il accepte que les retraités aisés, dont lui-même, paient davantage, si les petites pensions sont épargnées.",
+        "citation": "Je suis d’accord pour payer davantage si les petites retraites ne sont pas taxées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+            "titre": "Faut-il faire payer davantage les retraités les plus aisés ?",
+            "type": "article-de-presse",
+            "date": "2026-12-20"
+          }
+        ]
       }
     ]
   },
@@ -243,7 +337,7 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -263,6 +357,91 @@
         "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
         "type": "article-de-presse",
         "date": "2026-11-17"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Pour valider un trimestre, il faudrait avoir travaillé au moins à mi-temps. La baisse de pension pour trimestres manquants serait doublée, et le chômage compterait moins.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/societe/travailler-plus-partir-plus-tot-le-pen-promet-de-reformer-les-retraites-des-son-arrivee-au-pouvoir",
+            "titre": "Marine Le Pen dévoile sa réforme des retraites",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+            "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          },
+          {
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-pourquoi-le-rn-veut-supprimer-les-criteres-de-penibilite-du",
+            "titre": "Réforme des retraites : pourquoi le RN veut supprimer les critères de pénibilité du travail",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Environ 500 euros par an seraient placés pour chaque salarié et fonctionnaire de moins de 52 ans, sans nouvelle cotisation. L’argent viendrait de cotisations pour le logement et la formation.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut",
+            "titre": "Réforme des retraites : c’est quoi la capitalisation obligatoire que Marine Le Pen veut mettre en place ?",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+            "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les règles de calcul resteraient différentes : les 25 meilleures années dans le privé, les six derniers mois dans le public.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://acteurspublics.fr/articles/reforme-des-retraites-le-rn-nenvisage-pas-de-convergence-entre-les-regles-de-calcul-du-prive-et-de-la-fonction-publique",
+            "titre": "Réforme des retraites : le RN n’envisage pas de convergence entre les règles de calcul du privé et de la fonction publique",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "La majoration de pension des mères de trois enfants ou plus passerait à 12 %. Le taux plein à 67 ans serait conservé.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+            "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Elle demande de rétablir en entier l’abattement fiscal de 10 % des retraités, que le gouvernement veut plafonner à 1 000 euros.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
+            "titre": "Budget 2027 : Marine Le Pen et l’abattement fiscal des retraités",
+            "type": "article-de-presse",
+            "date": "2026-12-08"
+          }
+        ]
       }
     ]
   },
@@ -433,7 +612,7 @@
     "candidat_id": "raphael-glucksmann",
     "theme_id": "retraites",
     "resume": "Abrogation de la réforme de 2023, sans nouvel âge légal valable pour tous : une « base à 62 ans », un système de décote tenant compte de la pénibilité, un Haut Conseil du pilotage des retraites et un plan pour accroître le nombre de cotisants.",
-    "detail": "Le candidat défend l'abrogation de la réforme de 2023 sans annoncer pour l'instant un nouvel âge légal valable pour tous. Il met l'accent sur la pénibilité et sur l'emploi des seniors, autour d'une « base à 62 ans » assortie d'un système de décote pour « prendre en compte la pénibilité ». Il veut créer « un Haut Conseil du pilotage des retraites » et porter un plan pour « accroître le nombre de cotisants ». Il a indiqué qu'il fallait créer la possibilité « pour certains » de partir à 60 ans, tandis que « d'autres devront travailler davantage ». Aucune précision sur le financement n'est à ce stade évoquée.",
+    "detail": "Le candidat défend l'abrogation de la réforme de 2023 sans annoncer pour l'instant un nouvel âge légal valable pour tous. Il met l'accent sur la pénibilité et sur l'emploi des seniors, autour d'une « base à 62 ans » assortie d'un système de décote pour « prendre en compte la pénibilité ». Il veut créer « un Haut Conseil du pilotage des retraites » et porter un plan pour « accroître le nombre de cotisants ». Il a indiqué qu'il fallait créer la possibilité « pour certains » de partir à 60 ans, tandis que « d'autres devront travailler davantage ».",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -444,7 +623,7 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2026-10-26",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -471,6 +650,60 @@
         "type": "article-de-presse",
         "date": "2026-10-09"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Les métiers les plus durs et les carrières hachées partiraient plus tôt. Les cadres, dont l’espérance de vie en bonne santé est plus longue, partiraient plus tard.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+            "titre": "Raphaël Glucksmann dévoile les premières lignes de son possible programme",
+            "type": "article-de-presse",
+            "date": "2026-05-26"
+          }
+        ]
+      },
+      {
+        "resume": "Les petites retraites augmenteraient plus vite que les prix.",
+        "citation": "au-dessus de l’inflation",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
+            "titre": "Logement, associations, jeunesse : ce qu’il faut retenir du débat présidentiel sur LCI",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "Les retraités les plus aisés contribueraient davantage. Aucun seuil n’est fixé.",
+        "citation": "devront contribuer à la solidarité nationale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+            "titre": "Faut-il faire payer davantage les retraités les plus aisés ?",
+            "type": "article-de-presse",
+            "date": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "resume": "Il refuse d’ajouter une part de capitalisation.",
+        "citation": "Il n'y aura pas de capitalisation",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.ladepeche.fr/2026/11/13/presidentielle-2027-retraites-quels-candidats-veulent-une-dose-de-capitalisation-pour-vos-pensions-et-qui-sy-oppose-13649368.php",
+            "titre": "Retraites : quels candidats veulent une dose de capitalisation pour vos pensions, et qui s’y oppose ?",
+            "type": "article-de-presse",
+            "date": "2026-11-13"
+          }
+        ]
+      }
     ]
   },
   {
@@ -495,7 +728,7 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-12-30",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -510,6 +743,60 @@
         "type": "article-de-presse",
         "date": "2026-10-02"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Aucune retraite ne serait inférieure au SMIC.",
+        "citation": "qu'il n'y ait plus aucune retraite en dessous du SMIC",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-08-26"
+          }
+        ]
+      },
+      {
+        "resume": "Les revenus financiers et les dividendes seraient soumis à cotisation pour financer la répartition.",
+        "citation": "nous mettrons des cotisations sur les revenus financiers et sur les dividendes",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pcf74.fr/2026/09/fete-de-l-humanite-2026-discours-de-fabien-roussel.html",
+            "titre": "Fête de l’Humanité 2026 - discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-09-15"
+          }
+        ]
+      },
+      {
+        "resume": "En novembre 2026, il refuse une capitalisation obligatoire, mais laisse chacun libre d’épargner en complément.",
+        "citation": "La capitalisation ne doit pas être obligatoire, surtout pas.",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-retraite-par-capitalisation-elle-doit-etre-un-complement-jamais-la-source-de-revenus-garantis-juge-fabien-roussel-sur-lci-2476365.html",
+            "titre": "Retraite par capitalisation : « Elle doit être un complément, jamais la source de revenus garantis »",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
+      },
+      {
+        "resume": "En août 2026, il rejetait la capitalisation, qui profite selon lui à la finance.",
+        "citation": "C'est laisser la finance gagner de l'argent sur le dos des retraités et de leurs cotisations.",
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "titre": "Université d’été 2026 - Discours de Fabien Roussel",
+            "type": "discours",
+            "date": "2026-08-26"
+          }
+        ]
+      }
     ]
   },
   {
@@ -517,7 +804,7 @@
     "candidat_id": "nicolas-dupont-aignan",
     "theme_id": "retraites",
     "resume": "Maintien de l'âge de départ et de la durée de cotisation aux niveaux actuels, indexation des pensions au moins sur l'inflation, et capital public de 10 000 euros versé à chaque nouveau-né sur un livret d'épargne-retraite.",
-    "detail": "Le candidat propose que l'État verse un capital de 10 000 euros à tous les nouveau-nés français sur un livret d'épargne-retraite. Il présente la mesure comme financée par les économies qu'il attend d'une sortie de l'Union européenne, qu'il chiffre à 15 milliards d'euros par an et qu'il affecterait pour partie à la réduction de la dette. L'article ne rapporte pas d'âge de déblocage du capital ni de position sur l'âge légal de départ.\n\nLe projet publié par son parti ajoute ce que l'article ne rapportait pas : maintenir « l'âge minimum de départ à la retraite et la durée de cotisations aux niveaux actuels », et « indexer les retraites a minima sur l'inflation pour augmenter les retraites chaque année de manière juste ». S'y ajoutent la réversion pour les veuves, la prise en compte de la pénibilité, une restriction de l'allocation de solidarité aux personnes âgées pour les étrangers et un volet successions. Cette page ne porte pas la mention « Projet 2027 » dont le parti marque les sections déjà actualisées pour le scrutin, et n'est pas datée : elle est retenue comme la position courante du parti, non comme un programme de campagne.",
+    "detail": "Son projet fixe l’âge de départ à 62 ans et 9 mois, son niveau actuel. Les pensions suivraient au moins les prix. L’État verserait 10 000 euros à chaque nouveau-né français, bloqués jusqu’à la retraite : il compte financer cette mesure avec les économies attendues d’une sortie de l’Union européenne. Les pensions de réversion seraient protégées. Les étrangers devraient avoir cotisé dix ans pour toucher le minimum vieillesse.",
     "citation": "Ces 15 milliards d'économie, je vais les redistribuer en réduisant la dette et en donnant un capital de 10 000 euros à tous les nouveau-nés français pour un livret d'épargne-retraite",
     "nature": "declaration_publique",
     "indicateurs": [
@@ -534,9 +821,15 @@
         "valeur_comparable": 10000
       }
     ],
-    "derniere_verification": "2026-10-10",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "titre": "Économie et finances",
+        "type": "programme-officiel",
+        "date": "2026-12-15"
+      },
       {
         "url": "https://www.debout-la-france.fr/projet/retraites/",
         "titre": "Retraites - Le projet de Debout la France",
@@ -548,6 +841,47 @@
         "titre": "« Je serai le seul candidat qui propose de sortir de l'Union européenne », dit Nicolas Dupont-Aignan, qui se lance dans sa quatrième campagne présidentielle",
         "type": "article-de-presse",
         "date": "2026-09-19"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le capital versé à la naissance serait bloqué puis géré par un fonds public. Il apporterait, selon son projet, environ 400 euros par mois dès 60 ans.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "titre": "Économie et finances",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "resume": "Il serait de nouveau possible de cumuler un emploi et une retraite entre 62 et 67 ans.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+            "titre": "Économie et finances",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
+      },
+      {
+        "resume": "Les Français ayant travaillé à l’étranger auraient un guichet unique et, hors de l’Union européenne, un minimum vieillesse propre.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger",
+            "titre": "Français de l’étranger",
+            "type": "programme-officiel",
+            "date": "2026-12-15"
+          }
+        ]
       }
     ]
   },
@@ -606,7 +940,7 @@
         "valeur_comparable": 1000
       }
     ],
-    "derniere_verification": "2026-10-12",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -614,6 +948,12 @@
         "titre": "Travail et salaires - Les chantiers capitaux de Gabriel Attal",
         "type": "programme-officiel",
         "date": "2026-10-11"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne",
+        "titre": "1 000 € à la naissance : l’épargne retraite dès 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-23"
       },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
@@ -632,6 +972,85 @@
         "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
         "type": "article-de-presse",
         "date": "2026-09-30"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Le système serait universel : les mêmes règles pour tous. Partir plus tôt réduirait la pension, partir plus tard l’augmenterait.",
+        "citation": "un nouveau système universel avec les mêmes règles pour tout le monde",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/gabriel-attal/primaire-racisme-referendums-ia-ce-qu-il-faut-retenir-de-l-interview-de-gabriel-attal-dans-l-emission-l-heure-de-verite-sur-france-2_8290544.html",
+            "titre": "Ce qu’il faut retenir de l’interview de Gabriel Attal dans « L’Heure de vérité »",
+            "type": "article-de-presse",
+            "date": "2026-11-19"
+          },
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-sur-cnews-et-europe-1-il-faut-proposer-aux-francais-un-projet-d-espoir",
+            "titre": "Attal sur CNEWS : retraites et autorité",
+            "type": "site-de-campagne",
+            "date": "2026-09-30"
+          }
+        ]
+      },
+      {
+        "resume": "Les partenaires sociaux fixeraient la durée de cotisation, à condition de garantir l’équilibre financier.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+            "titre": "Attal à Blois et Bourges : santé, école",
+            "type": "site-de-campagne",
+            "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "La moitié de l’intéressement et de la participation versés aux salariés irait vers des plans d’épargne retraite.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/programme/travail-salaires",
+            "titre": "Augmenter les salaires",
+            "type": "programme-officiel",
+            "date": "2026-12-19"
+          },
+          {
+            "url": "https://attalpresident.fr/actualites/aux-assises-de-l-afer-gabriel-attal-defend-une-epargne-qui-finance-l-economie-francaise",
+            "titre": "Attal aux Assises AFER : épargne et retraite",
+            "type": "site-de-campagne",
+            "date": "2026-09-29"
+          }
+        ]
+      },
+      {
+        "resume": "Les prestations sociales seraient gelées en 2028. Les petites retraites seraient protégées.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037",
+            "titre": "Attal vise le zéro déficit public en 2037",
+            "type": "site-de-campagne",
+            "date": "2026-07-03"
+          }
+        ]
+      },
+      {
+        "resume": "En juin 2025, il proposait de ne plus relever certaines pensions au rythme des prix et de soumettre la réforme à référendum.",
+        "citation": "L'indexation automatique et pleine de l'ensemble des pensions n'est pas intangible",
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/gabriel-attal-propose-de-reformer-le-systeme-des-retraites-sans-age-legal-de-depart_7345485.html",
+            "titre": "Gabriel Attal propose de réformer le système des retraites sans âge légal de départ",
+            "type": "article-de-presse",
+            "date": "2025-06-29"
+          }
+        ]
       }
     ]
   },
@@ -657,7 +1076,7 @@
         "valeur_comparable": 45
       }
     ],
-    "derniere_verification": "2026-12-30",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -696,14 +1115,105 @@
         "type": "article-de-presse",
         "date": "2026-09-29"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "Des départs plus précoces resteraient possibles : 55 ans en cas de handicap, 60 ans en cas d’incapacité permanente, 62 ans en cas d’invalidité, et pour les carrières longues.",
+        "citation": "un Français sur trois pourra partir avant 65 ans",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "titre": "Retraites - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+            "titre": "Reculer ou avancer l’âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats sur les retraites",
+            "type": "article-de-presse",
+            "date": "2026-09-30"
+          }
+        ]
+      },
+      {
+        "resume": "L’État verserait 500 euros sur un plan d’épargne retraite au premier emploi. Cette épargne s’ajouterait à la pension, sans la remplacer.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "titre": "Retraites - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          },
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+            "titre": "Reculer ou avancer l’âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats sur les retraites",
+            "type": "article-de-presse",
+            "date": "2026-09-30"
+          }
+        ]
+      },
+      {
+        "resume": "Une fois les comptes à l’équilibre, syndicats et patronat géreraient le système. Ils négocieraient aussi les critères de pénibilité.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "titre": "Retraites - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les retraités participeraient davantage au financement du système social. Son programme de novembre exclut toute baisse des pensions.",
+        "citation": "il faudra contribuer davantage au financement de notre système social",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026",
+            "titre": "Discours d’Édouard Philippe à l’Adidas Arena",
+            "type": "discours",
+            "date": "2026-07-05"
+          },
+          {
+            "url": "https://www.edouardphilippe.fr/programme/retraites",
+            "titre": "Retraites - Le programme",
+            "type": "programme-officiel",
+            "date": "2026-11-18"
+          }
+        ]
+      },
+      {
+        "resume": "En 2021, il évoquait un âge de départ de 65, 66 ou 67 ans. Depuis septembre 2026, il propose 65 ans.",
+        "citation": null,
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+            "titre": "Reculer ou avancer l’âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats sur les retraites",
+            "type": "article-de-presse",
+            "date": "2026-09-30"
+          },
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
+            "titre": "Présidentielle : que proposent les candidats à l’Élysée sur les retraites ?",
+            "type": "article-de-presse",
+            "date": "2026-09-23"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "lisnard-retraites",
     "candidat_id": "david-lisnard",
     "theme_id": "retraites",
-    "resume": "Âge légal porté à 65 ans en préalable, puis bascule de tous les régimes vers la capitalisation : un socle de pension minimale par répartition pour tous dès 65 ans, complété par un minimum vieillesse de 1 000 euros par mois.",
-    "detail": "Le programme du candidat traite les retraites en deux temps. En préalable, « la norme de l'âge légal de 65 ans est un impératif national urgent pour des raisons d'équilibre financier » : à défaut, écrit-il, les pensions devraient être baissées alors qu'il faut augmenter les petites retraites. Il invoque l'alignement sur les autres pays, qui « rallongent la durée d'activité jusqu'à 65 ans au moins », et la justice générationnelle.\n\nVient ensuite la réforme de fond, qui combine répartition et capitalisation. Un socle de pension minimale par répartition serait conservé pour tous les retraités, « attribué à tous sans condition dès l'âge de 65 ans », complété par un minimum vieillesse porté à 1 000 euros par mois. Tous les autres régimes évolueraient vers la capitalisation, alimentée par des cotisations obligatoires des salariés et des employeurs ; chaque Français investirait ces contributions dans un dispositif individuel de son choix, une partie étant orientée vers les entreprises françaises. Une part de cette épargne serait déblocable pour l'achat de la résidence principale.\n\nLa transition se ferait par environ huit tranches successives, pour atteindre un montant capitalisé évalué à 116 milliards d'euros, soit environ 40 % du montant total des retraites. Une « Agence Centrale Publique de Retraite » remplacerait tous les organismes actuels et en assurerait la gestion.",
+    "resume": "Âge légal porté à 65 ans, puis passage progressif vers la capitalisation, avec une pension minimale par répartition pour tous dès 65 ans, complétée par le minimum vieillesse à son niveau actuel.",
+    "detail": "Le programme du candidat traite les retraites en deux temps. En préalable, « la norme de l'âge légal de 65 ans est un impératif national urgent pour des raisons d'équilibre financier » : à défaut, écrit-il, les pensions devraient être baissées alors qu'il faut augmenter les petites retraites. Il invoque l'alignement sur les autres pays, qui « rallongent la durée d'activité jusqu'à 65 ans au moins », et la justice générationnelle.\n\nVient ensuite la réforme de fond, qui combine répartition et capitalisation. Un socle de pension minimale par répartition serait conservé pour tous les retraités, « attribué à tous sans condition dès l'âge de 65 ans », complété par le minimum vieillesse, maintenu à 1 043,59 euros par mois pour une personne seule. Tous les autres régimes évolueraient vers la capitalisation, alimentée par des cotisations obligatoires des salariés et des employeurs ; chaque Français investirait ces contributions dans un dispositif individuel de son choix, une partie étant orientée vers les entreprises françaises. Une part de cette épargne serait déblocable pour l'achat de la résidence principale.\n\nLa transition se ferait par environ huit tranches successives, pour atteindre un montant capitalisé évalué à 116 milliards d'euros, soit environ 40 % du montant total des retraites. Une « Agence Centrale Publique de Retraite » remplacerait tous les organismes actuels et en assurerait la gestion.",
     "citation": "la norme de l'âge légal de 65 ans est un impératif national urgent",
     "nature": "programme_officiel",
     "indicateurs": [
@@ -714,8 +1224,8 @@
         "valeur_comparable": 65
       },
       {
-        "libelle": "Minimum vieillesse visé",
-        "valeur": 1000,
+        "libelle": "Minimum vieillesse maintenu",
+        "valeur": 1043.59,
         "unite": "euros par mois",
         "valeur_comparable": 1000
       },
@@ -726,7 +1236,7 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-10-10",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -735,14 +1245,81 @@
         "type": "programme-officiel",
         "date": "2026-10-10"
       }
+    ],
+    "mesures": [
+      {
+        "resume": "En novembre 2026, il chiffre la part de chaque système : 24 points de cotisation pour la répartition, 3 pour la capitalisation.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-favorable-a-la-retraite-par-capitalisation",
+            "titre": "David Lisnard est-il favorable à la retraite par capitalisation ?",
+            "type": "site-de-parti",
+            "date": "2026-12-17"
+          }
+        ]
+      },
+      {
+        "resume": "Une part de la retraite deviendrait un capital personnel, que l’on pourrait transmettre à ses enfants.",
+        "citation": "transmissible à ses enfants",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+            "titre": "Présidentielle 2027 : que propose le candidat David Lisnard ?",
+            "type": "article-de-presse",
+            "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "resume": "Les retraites de plus de 2 200 euros par mois augmenteraient moins vite que les prix, pour un temps.",
+        "citation": "désindexation partielle et provisoire",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+            "titre": "Lisnard brigue l’Élysée en « antidote aux extrêmes »",
+            "type": "article-de-presse",
+            "date": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "resume": "En décembre 2026, il s’oppose à la suppression de l’abattement fiscal de 10 % des retraités.",
+        "citation": "un impôt en plus",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+            "titre": "Les séquences à retenir du passage de David Lisnard dans « L’Heure de vérité »",
+            "type": "article-de-presse",
+            "date": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "resume": "En novembre 2026, il proposait au contraire de revenir sur cet abattement.",
+        "citation": null,
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-favorable-a-la-retraite-par-capitalisation",
+            "titre": "David Lisnard est-il favorable à la retraite par capitalisation ?",
+            "type": "site-de-parti",
+            "date": "2026-12-17"
+          }
+        ]
+      }
     ]
   },
   {
     "id": "arthaud-retraites",
     "candidat_id": "nathalie-arthaud",
     "theme_id": "retraites",
-    "resume": "Retraite à 60 ans avec 40 annuités, sans allongement de la durée de cotisation, et forte revalorisation des pensions avec un objectif de seuil minimal fixé à 2 000 euros.",
-    "detail": "La candidate défend la retraite à 60 ans avec 40 annuités et exclut tout allongement de la durée de cotisation. Elle n'avait pas, au 30 septembre 2026, de programme précis pour 2027 ; dans son dernier projet, elle proposait une forte revalorisation des pensions, avec notamment un objectif de seuil minimal fixé à 2 000 euros.",
+    "resume": "Retraite à 60 ans avec 40 annuités, sans allongement de la durée de cotisation, et pension d’au moins 2 200 euros nets par mois.",
+    "detail": "La candidate refuse tout allongement de la durée de cotisation. Dans un éditorial du 31 août 2026, elle demande que tout travailleur ait un salaire, un revenu ou une pension d’au moins 2 200 euros nets, en prenant sur les profits des entreprises.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -759,7 +1336,7 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -767,6 +1344,27 @@
         "titre": "Présidentielle 2027 : départ à 60 ans, hausse des petites pensions, pénibilité... Quelles sont les propositions des candidats de gauche sur les retraites ?",
         "type": "article-de-presse",
         "date": "2026-10-02"
+      },
+      {
+        "url": "https://www.lutte-ouvriere.org/portail/editoriaux/camp-travailleurs-celui-medef-196691.html",
+        "titre": "Le camp des travailleurs ou celui du Medef !",
+        "type": "site-de-parti",
+        "date": "2026-08-31"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Son projet précédent fixait le minimum à 2 000 euros.",
+        "citation": null,
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.cnews.fr/france/2026-10-02/presidentielle-2027-depart-60-ans-hausse-des-petites-pensions-penibilite-quelles",
+            "titre": "Présidentielle 2027 : quelles sont les propositions des candidats de gauche sur les retraites ?",
+            "type": "article-de-presse",
+            "date": "2026-10-02"
+          }
+        ]
       }
     ]
   },
@@ -2816,7 +3414,7 @@
     "citation": "un système à trois étages obligatoires",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -2824,6 +3422,86 @@
         "titre": "La démocratie du travail — Projet France 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Chacun choisirait son âge de départ. La pension dépendrait des points acquis et de l’espérance de vie liée au métier.",
+        "citation": "Chacun part à l’âge qu’il souhaite",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "titre": "La démocratie du travail - Projet France 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "La capitalisation publique recevrait 15 milliards d’euros par an, versés sur des comptes individuels.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "titre": "La démocratie du travail - Projet France 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "La réforme passerait par une conférence sociale, une convention citoyenne et le Parlement, puis par un référendum après avril 2028.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+            "titre": "La démocratie du travail - Projet France 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Les bénévoles ayant des responsabilités régulières pendant plusieurs années gagneraient des trimestres.",
+        "citation": "trimestres associatifs",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html",
+            "titre": "La République fraternelle - Projet France 2027",
+            "type": "programme-officiel",
+            "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Il s’oppose à un « âge pivot », c’est-à-dire un âge fixe pour toucher une pension complète.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://actu.orange.fr/politique/presidentielle-2027-dominique-de-villepin-veut-mettre-fin-a-l-age-pivot-assurant-que-pres-de-50-des-francais-partent-a-la-retraite-avant-l-age-legal-l-express-via-6medias-CNT000002u6Rtu.html",
+            "titre": "Dominique de Villepin veut mettre fin à l’âge pivot",
+            "type": "article-de-presse",
+            "date": "2026-11-29"
+          }
+        ]
+      },
+      {
+        "resume": "En mars 2026, il préférait une règle fondée sur la durée de cotisation, sans parler de points.",
+        "citation": "reposerait sur une règle de durée de cotisations",
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
+            "titre": "Le moment français",
+            "type": "discours",
+            "date": "2026-03-27"
+          }
+        ]
       }
     ]
   },
@@ -4598,7 +5276,7 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4606,6 +5284,12 @@
         "titre": "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027",
         "type": "article-de-presse",
         "date": "2026-11-09"
+      },
+      {
+        "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+        "titre": "Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
+        "type": "article-de-presse",
+        "date": "2026-11-10"
       }
     ]
   },
@@ -4935,7 +5619,7 @@
     "citation": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -4943,6 +5627,21 @@
         "titre": "15 mesures pour changer la France",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Une contribution sur les gains de l’intelligence artificielle et des robots, lorsqu’ils sont versés en dividendes, aiderait à financer les retraites.",
+        "citation": "Elle contribuera au financement de nos retraites",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.npolony.fr/projet/mesures",
+            "titre": "15 mesures pour changer la France",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -5015,7 +5714,7 @@
     "citation": "Un départ libre à partir de 63 ans, avec une pension qui dépend de la carrière",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5023,6 +5722,60 @@
         "titre": "Équinoxe - Notre réforme des retraites",
         "type": "programme-officiel",
         "date": "2026-12-18"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "L’âge de référence serait de 64 ans, puis 65 ans en 2050 et 66 ans vers 2070. Chaque année d’avance ou d’attente changerait la pension d’environ 6 %.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "titre": "Équinoxe - Notre réforme des retraites",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "resume": "Les pensions suivraient l’ensemble des salaires versés dans le pays, et non plus les prix.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "titre": "Équinoxe - Notre réforme des retraites",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "resume": "Chaque enfant ajouterait environ 25 000 euros au compte du parent, soit près de 90 euros de pension par mois.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "titre": "Équinoxe - Notre réforme des retraites",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "resume": "Le conjoint survivant garderait les deux tiers des pensions du couple.",
+        "citation": "les deux tiers des pensions du couple",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://parti-equinoxe.fr/reforme-retraites/",
+            "titre": "Équinoxe - Notre réforme des retraites",
+            "type": "programme-officiel",
+            "date": "2026-12-18"
+          }
+        ]
       }
     ]
   },
@@ -5241,7 +5994,7 @@
     "citation": "les principales réformes soient systématiquement expliquées et soumises à référendum",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5249,6 +6002,12 @@
         "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
         "type": "programme-officiel",
         "date": "2026-11-04"
+      },
+      {
+        "url": "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider",
+        "titre": "Solution Démocratique dévoile son programme",
+        "type": "site-de-parti",
+        "date": "2026-11-05"
       }
     ]
   },
@@ -5977,7 +6736,7 @@
         "valeur_comparable": 1200
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -5985,6 +6744,21 @@
         "titre": "Un nouveau modèle social - Olivier Becht Président 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les bénévoles engagés sous un statut reconnu gagneraient des points de retraite.",
+        "citation": "une reconnaissance en points de retraite",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://becht2027.fr/chapitre/partie-5/",
+            "titre": "Un nouveau modèle social",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -6906,7 +7680,7 @@
         "valeur_comparable": 43
       }
     ],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -6914,6 +7688,47 @@
         "titre": "Élection présidentielle 2027 - Christian Collovati",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Une année sans contravention ni délit donnerait un mois de retraite en plus.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Les retraités qui travaillent ne paieraient plus de cotisations sur leur salaire.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
+      },
+      {
+        "resume": "Les avantages de retraite des députés et des sénateurs seraient supprimés.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
+            "titre": "Élection présidentielle 2027 - Christian Collovati",
+            "type": "programme-officiel",
+            "date": "2026-12-29"
+          }
+        ]
       }
     ]
   },
@@ -7466,7 +8281,7 @@
     "citation": "fixation des taux selon l’espérance de vie par catégorie sociale et professionnelle",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -7474,6 +8289,21 @@
         "titre": "La Voie - Programme de Juan Branco pour 2027",
         "type": "programme-officiel",
         "date": "2026-07-16"
+      }
+    ],
+    "mesures": [
+      {
+        "resume": "Les caisses de retraite publiques et privées fusionneraient, avec les mêmes taux de cotisation.",
+        "citation": "fusion des caisses de retraites publiques et privées",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://ruches.org/le-projet",
+            "titre": "La Voie - Programme de Juan Branco pour 2027",
+            "type": "programme-officiel",
+            "date": "2026-07-16"
+          }
+        ]
       }
     ]
   },
@@ -8179,7 +9009,7 @@
     "citation": "l’inscription constitutionnelle de la retraite par répartition",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-12-29",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
