@@ -6,6 +6,7 @@ import BadgeAvis from '@/components/BadgeAvis';
 import IconeTheme from '@/components/IconeTheme';
 import LienRetour from '@/components/LienRetour';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
+import SyntheseTheme from '@/components/SyntheseTheme';
 import PositionsDuTheme, { type LigneTheme } from '@/components/PositionsDuTheme';
 import { candidats, derniereMiseAJour, getTheme, propositionsDuCandidat, themes } from '@/lib/data';
 import { pluriel } from '@/lib/format';
@@ -93,6 +94,8 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
           </p>
         )}
       </header>
+
+      {theme.synthese && <SyntheseTheme synthese={theme.synthese} />}
 
       {questionsActives().some((q) => q.question.theme_id === theme.id) && (
         <nav aria-label="Pour ou contre sur ce thème" className="space-y-4">

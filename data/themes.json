@@ -47,7 +47,51 @@
   {
     "id": "retraites",
     "libelle": "Retraites",
-    "description": "Âge de départ, durée de cotisation, pénibilité, niveau des pensions et financement du système."
+    "description": "Âge de départ, durée de cotisation, pénibilité, niveau des pensions et financement du système.",
+    "synthese": {
+      "blocs": [
+        {
+          "titre": "La règle aujourd’hui",
+          "texte": [
+            "L’âge légal dépend de l’année de naissance. Il est de 62 ans et 9 mois pour les personnes nées entre janvier 1963 et mars 1965, puis augmente par étapes jusqu’à 64 ans pour celles nées à partir de 1969. La réforme de 2023 prévoyait une hausse plus rapide : son calendrier est suspendu jusqu’en janvier 2028.",
+            "L’autre condition est la durée de cotisation : 172 trimestres, soit 43 ans, à partir de la génération 1966. À 67 ans, la pension est à taux plein quelle que soit la durée cotisée."
+          ]
+        },
+        {
+          "titre": "Le financement",
+          "texte": [
+            "En 2025, le système a dépensé 5,1 milliards d’euros de plus qu’il n’a reçu, soit 0,2 % du PIB, selon le Conseil d’orientation des retraites. À règles inchangées, il prévoit un déficit de 0,9 % du PIB en 2045. Cette projection dépend d’hypothèses sur l’emploi, les naissances et la croissance."
+          ]
+        },
+        {
+          "titre": "Ce qui sépare les candidats",
+          "texte": [
+            "L’âge de départ. Arthaud, Kazib, Mélenchon et Roussel visent 60 ans, Le Pen entre 60 et 62 ans selon l’âge d’entrée dans la vie active, Glucksmann une base à 62 ans. Dupont-Aignan garde les règles actuelles. Retailleau fixe un minimum de 63 ans et le taux plein à 65 ans. Lisnard, Philippe et Zemmour vont jusqu’à 65 ans. Collovati, et à terme Attal, suppriment l’âge légal au profit de la durée cotisée.",
+            "La capitalisation, c’est-à-dire placer une partie des cotisations pour financer sa propre pension. Attal, Becht, Bertrand, Collovati, Dupont-Aignan, Le Pen, Lisnard, Philippe, Retailleau, Villepin et Zemmour y sont favorables, sous des formes différentes. Glucksmann, Labib et Mélenchon s’y opposent.",
+            "Le niveau des pensions. Arthaud vise un minimum de 2 000 euros, Mélenchon le SMIC pour une carrière complète. Labib propose 400 euros de plus par mois. Polony cesserait d’indexer sur les prix les pensions supérieures à 2 500 euros."
+          ]
+        }
+      ],
+      "liens": [
+        {
+          "libelle": "Âge de départ par génération, Service-Public",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14043"
+        },
+        {
+          "libelle": "Durée de cotisation et taux plein, Service-Public",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14044"
+        },
+        {
+          "libelle": "Suspension de la réforme, Vie publique",
+          "url": "https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss"
+        },
+        {
+          "libelle": "Rapport annuel de juin 2026, Conseil d’orientation des retraites",
+          "url": "https://www.cor-retraites.fr/sites/default/files/2026-07/RA_2026_def.pdf"
+        }
+      ],
+      "derniere_verification": "2027-01-01"
+    }
   },
   {
     "id": "sante",

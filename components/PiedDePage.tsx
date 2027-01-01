@@ -7,6 +7,7 @@ const GROUPES = [
     titre: 'Explorer',
     liens: [
       { href: '/programmes/', libelle: 'Programmes publiés' },
+      { href: '/videos/', libelle: 'Interviews vidéo' },
       { href: '/partis/', libelle: 'Partis' },
       { href: '/familles/', libelle: 'Familles politiques' },
     ],

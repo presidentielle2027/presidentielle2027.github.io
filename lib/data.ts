@@ -8,6 +8,7 @@ import {
   Journal,
   Questions,
   Themes,
+  Videos,
   enLice,
   type Candidat,
   type DocumentProgramme,
@@ -17,6 +18,7 @@ import {
   type Proposition,
   type Question,
   type Theme,
+  type Video,
 } from './schemas';
 import calendrierJson from '../data/calendrier.json';
 import candidatsJson from '../data/candidats.json';
@@ -26,6 +28,7 @@ import partisJson from '../data/partis.json';
 import propositionsJson from '../data/propositions.json';
 import questionsJson from '../data/questions.json';
 import themesJson from '../data/themes.json';
+import videosJson from '../data/videos.json';
 import type { ZodTypeAny, z } from 'zod';
 
 /**
@@ -105,6 +108,11 @@ export const journal: EntreeJournal[] = valider(Journal, journalJson, 'journal.j
 
 export const questions: Question[] = valider(Questions, questionsJson, 'questions.json');
 
+/** Entretiens filmés, du plus récent au plus ancien. */
+export const videos: Video[] = valider(Videos, videosJson, 'videos.json').sort(
+  (a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id),
+);
+
 /* ------------------------------------------------- intégrité référentielle */
 
 function verifierIntegrite(): void {
@@ -159,6 +167,16 @@ function verifierIntegrite(): void {
       erreurs.push(`documents.json : le fichier « ${d.url} » est référencé deux fois`);
     }
     urlsDocuments.add(d.url);
+  }
+
+  doublons(videos.map((v) => v.id), 'videos.json');
+  doublons(videos.map((v) => v.url), 'videos.json');
+  for (const v of videos) {
+    for (const id of v.candidat_ids) {
+      if (!idsCandidats.has(id)) {
+        erreurs.push(`videos.json : « ${v.id} » référence un candidat inconnu « ${id} »`);
+      }
+    }
   }
 
   doublons(questions.map((q) => q.id), 'questions.json');
@@ -228,6 +246,11 @@ export function propositionsDuTheme(themeId: string): Proposition[] {
 /** Documents de programme d'un candidat, du plus récent au plus ancien. */
 export function documentsDuCandidat(candidatId: string): DocumentProgramme[] {
   return documents.filter((d) => d.candidat_id === candidatId);
+}
+
+/** Entretiens filmés d'un candidat, du plus récent au plus ancien. */
+export function videosDuCandidat(candidatId: string): Video[] {
+  return videos.filter((v) => v.candidat_ids.includes(candidatId));
 }
 
 /**

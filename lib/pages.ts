@@ -184,6 +184,17 @@ function construire(): FichePage[] {
       },
     ),
     simple(
+      '/videos/',
+      'Vidéos',
+      'Interviews vidéo des candidats',
+      'Les interviews filmées des candidats à la présidentielle de 2027, classées par candidat, avec le média, l’émission et la date.',
+      {
+        etiquette: 'Les vidéos',
+        titre: 'Les interviews des candidats',
+        lignes: ['Classées par candidat, avec le média et la date.'],
+      },
+    ),
+    simple(
       '/comparateur/',
       'Comparateur',
       'Comparateur de programmes des candidats',

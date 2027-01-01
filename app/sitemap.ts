@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'partis/',
     'themes/',
     'programmes/',
+    'videos/',
     'familles/',
     'comparateur/',
     'methodologie/',

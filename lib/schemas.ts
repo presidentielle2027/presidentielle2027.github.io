@@ -350,6 +350,20 @@ export const Theme = z
     id: Slug,
     libelle: z.string().min(3),
     description: z.string().min(10),
+    /** Mise en contexte rédigée. Absente tant qu'elle n'a pas été vérifiée. */
+    synthese: z
+      .object({
+        blocs: z
+          .array(
+            z.object({ titre: z.string().min(3), texte: z.array(z.string().min(20)).min(1) }).strict(),
+          )
+          .min(1),
+        /** Pages officielles qui attestent la règle et les chiffres. */
+        liens: z.array(z.object({ libelle: z.string().min(3), url: z.string().url() }).strict()).min(1),
+        derniere_verification: DateISO,
+      })
+      .strict()
+      .optional(),
   })
   .strict();
 
@@ -666,6 +680,36 @@ export const EtapeCalendrier = z
 export type EtapeCalendrier = z.infer<typeof EtapeCalendrier>;
 
 export const Calendrier = z.array(EtapeCalendrier);
+
+/* ------------------------------------------------------------------- vidéos */
+
+/**
+ * Un entretien filmé. Le lecteur de YouTube n'est chargé qu'au clic : avant, la
+ * page ne contacte aucun tiers, comme l'annonce la page À propos.
+ *
+ * `emission` nomme le programme, jamais le titre accrocheur de la vidéo.
+ */
+export const Video = z
+  .object({
+    id: Slug,
+    /** Plusieurs candidats quand l'émission les reçoit tour à tour. */
+    candidat_ids: z.array(Slug).min(1),
+    emission: z.string().min(3),
+    media: z.string().min(2),
+    /** Date de l'entretien. */
+    date: DateISO,
+    /** null quand la source ne dit pas si l'entretien est complet. */
+    format: z.enum(['integrale', 'extrait']).nullable(),
+    /** Vrai si la vidéo est hébergée par le candidat et non par le média. */
+    chaine_du_candidat: z.boolean(),
+    url: z.string().url().startsWith('https://'),
+    derniere_verification: DateISO,
+  })
+  .strict();
+
+export type Video = z.infer<typeof Video>;
+
+export const Videos = z.array(Video);
 
 export const Candidats = z.array(Candidat);
 export const Themes = z.array(Theme);

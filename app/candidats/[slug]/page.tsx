@@ -9,6 +9,7 @@ import BadgeStatut from '@/components/BadgeStatut';
 import BlocProposition from '@/components/BlocProposition';
 import IconeTheme from '@/components/IconeTheme';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
+import ListeVideos from '@/components/ListeVideos';
 import DocumentsProgramme from '@/components/DocumentsProgramme';
 import LienSource from '@/components/LienSource';
 import Sources from '@/components/Sources';
@@ -24,6 +25,7 @@ import {
   getParti,
   propositionsDuCandidat,
   themes,
+  videosDuCandidat,
 } from '@/lib/data';
 import { questionsActives } from '@/lib/test';
 import { formaterDate, nomComplet, elider, pluriel } from '@/lib/format';
@@ -51,6 +53,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
   const parti = getParti(candidat.parti_id);
   const couverts = themes.filter((t) => propositionsDuCandidat(candidat.id, t.id).length > 0);
   const docs = documentsDuCandidat(candidat.id);
+  const entretiens = videosDuCandidat(candidat.id);
   // La fiche et ses positions sont relevées séparément : la plus récente fait foi.
   const releve = [candidat, ...propositionsDuCandidat(candidat.id)]
     .map((e) => e.derniere_verification)
@@ -149,6 +152,18 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
             vérification faite, aucun ne le fait, et la mention a été retirée.
           */}
           <DocumentsProgramme documents={docs} />
+        </section>
+      )}
+
+      {entretiens.length > 0 && (
+        <section aria-labelledby="videos" className="space-y-3">
+          <h2 id="videos" className="titre-section">
+            Interviews vidéo
+          </h2>
+          <ListeVideos videos={entretiens} />
+          <Link href="/videos/" className="lien inline-block py-1.5 text-sm">
+            Les interviews de tous les candidats
+          </Link>
         </section>
       )}
 

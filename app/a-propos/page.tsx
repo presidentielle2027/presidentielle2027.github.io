@@ -99,7 +99,7 @@ export default function PageAPropos() {
           Vie privée et hébergement
         </h2>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Le site ne dépose aucun cookie et ne mesure pas son audience. Vos réponses au questionnaire restent dans votre navigateur et disparaissent quand vous quittez la page. Seul votre choix de thème clair ou sombre est conservé sur votre appareil.
+          Le site ne dépose aucun cookie et ne mesure pas son audience. Les interviews vidéo sont lues par YouTube : rien n’est chargé sans votre accord, demandé avant la lecture. Une fois la vidéo lancée, YouTube peut déposer des traceurs sur votre appareil. Vos réponses au questionnaire restent dans votre navigateur et disparaissent quand vous quittez la page. Seul votre choix de thème clair ou sombre est conservé sur votre appareil.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis). L’hébergeur peut tenir des journaux de connexion.

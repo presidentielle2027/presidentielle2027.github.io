@@ -1236,3 +1236,17 @@ Deux candidatures reposent sur des déclarations antérieures à 2026 :
   2026** (consultation interne des adhérents LR).
 - **Jean-Luc Mélenchon** : date de déclaration trouvée - **3 mai 2026**, au
   Journal de 20 heures de TF1.
+
+---
+
+## 7. Vidéos : premier relevé du 1er janvier 2027
+
+Les 17 vidéos de `data/videos.json` ont été relevées dans des résultats de
+recherche, sans pouvoir ouvrir YouTube. À contrôler en les ouvrant :
+
+- que chaque lien fonctionne, et que l'émission et la date sont exactes ;
+- `chaine_du_candidat`, déduit du texte de description ;
+- **CNEWS** pour « Objectif Élysée 2027 » (Dupont-Aignan), déduit de l'animatrice ;
+- **LCP** pour « Face à la presse présidentielle », diffusé aussi par Public Sénat.
+
+Seuls douze candidats ont été cherchés. Les autres restent à relever.

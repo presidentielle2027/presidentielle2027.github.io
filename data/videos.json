@@ -1,0 +1,224 @@
+[
+  {
+    "id": "gabriel-attal-bfmtv-2026-12-18",
+    "candidat_ids": [
+      "gabriel-attal"
+    ],
+    "emission": "Interview à Kiev",
+    "media": "BFMTV",
+    "date": "2026-12-18",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=Cx63fVke7Gk",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "gabriel-attal-franceinfo-2026-12-09",
+    "candidat_ids": [
+      "gabriel-attal"
+    ],
+    "emission": "Le 8h30 franceinfo",
+    "media": "franceinfo",
+    "date": "2026-12-09",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=4AEkESZE6pM",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "nicolas-dupont-aignan-cnews-2026-12-15",
+    "candidat_ids": [
+      "nicolas-dupont-aignan"
+    ],
+    "emission": "Objectif Élysée 2027",
+    "media": "CNEWS",
+    "date": "2026-12-15",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=c5M1AxA_lK0",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "raphael-glucksmann-france-televisions-2026-12-08",
+    "candidat_ids": [
+      "raphael-glucksmann"
+    ],
+    "emission": "La parole est à vous",
+    "media": "France Télévisions",
+    "date": "2026-12-08",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=IGCbHBdbQqk",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "marine-le-pen-bfmtv-2026-12-16",
+    "candidat_ids": [
+      "marine-le-pen"
+    ],
+    "emission": "Interview depuis La Réunion",
+    "media": "BFMTV",
+    "date": "2026-12-16",
+    "format": "integrale",
+    "chaine_du_candidat": true,
+    "url": "https://www.youtube.com/watch?v=SZJGuH9ES-M",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "marine-le-pen-lcp-2026-12-07",
+    "candidat_ids": [
+      "marine-le-pen"
+    ],
+    "emission": "Face à la presse présidentielle",
+    "media": "LCP",
+    "date": "2026-12-07",
+    "format": "integrale",
+    "chaine_du_candidat": true,
+    "url": "https://www.youtube.com/watch?v=2ZAmYT9vVQM",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "david-lisnard-tf1-2026-11-18",
+    "candidat_ids": [
+      "david-lisnard"
+    ],
+    "emission": "L’invité d’Alba Ventura",
+    "media": "TF1",
+    "date": "2026-11-18",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=51qBUwVwGpE",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "jean-luc-melenchon-rci-guadeloupe-2026-12-16",
+    "candidat_ids": [
+      "jean-luc-melenchon"
+    ],
+    "emission": "Journal télévisé",
+    "media": "RCI Guadeloupe",
+    "date": "2026-12-16",
+    "format": null,
+    "chaine_du_candidat": true,
+    "url": "https://www.youtube.com/watch?v=0dAzDkysT0s",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "jean-luc-melenchon-lcp-2026-12-07",
+    "candidat_ids": [
+      "jean-luc-melenchon"
+    ],
+    "emission": "Face à la presse présidentielle",
+    "media": "LCP",
+    "date": "2026-12-07",
+    "format": null,
+    "chaine_du_candidat": true,
+    "url": "https://www.youtube.com/watch?v=VsjWaVmzTDk",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "edouard-philippe-lcp-2026-12-07",
+    "candidat_ids": [
+      "edouard-philippe",
+      "dominique-de-villepin"
+    ],
+    "emission": "Face à la presse présidentielle",
+    "media": "LCP",
+    "date": "2026-12-07",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=KvWqB0xieQ0",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "bruno-retailleau-lci-2026-12-09",
+    "candidat_ids": [
+      "bruno-retailleau"
+    ],
+    "emission": "Grand entretien avec Darius Rochebin",
+    "media": "LCI",
+    "date": "2026-12-09",
+    "format": null,
+    "chaine_du_candidat": true,
+    "url": "https://www.youtube.com/watch?v=e3ytDdNExe4",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "bruno-retailleau-bfmtv-2026-12-05",
+    "candidat_ids": [
+      "bruno-retailleau"
+    ],
+    "emission": "Interview",
+    "media": "BFMTV",
+    "date": "2026-12-05",
+    "format": "integrale",
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=t6IIPSo9dpM",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "teddy-riner-france-2-2026-11-29",
+    "candidat_ids": [
+      "teddy-riner"
+    ],
+    "emission": "Le 20 heures",
+    "media": "France 2",
+    "date": "2026-11-29",
+    "format": "extrait",
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/shorts/cbejtyqYgyE",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "fabien-roussel-tf1-2026-12-13",
+    "candidat_ids": [
+      "fabien-roussel"
+    ],
+    "emission": "Route nationale, dans le 20 heures",
+    "media": "TF1",
+    "date": "2026-12-13",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=VBx_ufzl42c",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "fabien-roussel-bfmtv-et-rmc-2026-12-07",
+    "candidat_ids": [
+      "fabien-roussel"
+    ],
+    "emission": "Face à face",
+    "media": "BFMTV et RMC",
+    "date": "2026-12-07",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=ULFPjZuoQCw",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "dominique-de-villepin-franceinfo-2026-12-13",
+    "candidat_ids": [
+      "dominique-de-villepin"
+    ],
+    "emission": "L’invité politique",
+    "media": "franceinfo",
+    "date": "2026-12-13",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=O1q4G73IuRY",
+    "derniere_verification": "2027-01-01"
+  },
+  {
+    "id": "eric-zemmour-tf1-2026-11-10",
+    "candidat_ids": [
+      "eric-zemmour"
+    ],
+    "emission": "Le 20 heures",
+    "media": "TF1",
+    "date": "2026-11-10",
+    "format": null,
+    "chaine_du_candidat": false,
+    "url": "https://www.youtube.com/watch?v=Rflw8O9CF_A",
+    "derniere_verification": "2027-01-01"
+  }
+]
