@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Portraits : Augustin Billetdoux ajouté, Sylvain Durif et Olivier Becht remplacés par des images libres de droits.",
+    "fichiers": [
+      "data/candidats.json"
+    ],
+    "commit": "c0b35d24b9"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Adresse d’une source corrigée pour trois candidatures retirées.",
     "fichiers": [
       "data/candidats.json"
