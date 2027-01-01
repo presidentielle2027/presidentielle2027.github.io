@@ -22,7 +22,7 @@ jamais l'inverse.
    Si elle est refusée, le dire en première ligne du compte rendu, avec le
    message d'erreur, et s'arrêter : lire vingt articles sans pouvoir rien
    enregistrer ne sert à rien.
-2. `npm ci` puis `npm run veille -- --ecrire`.
+2. `npm ci`, puis `npm run presitracker -- --ecrire` et `npm run veille -- --ecrire`.
 3. `npm run veille:file` : la **file d'attente**. La traiter dans l'ordre
    affiché : statuts, candidatures, programmes, mesures, questionnaire, sources
    cassées.
@@ -59,6 +59,7 @@ jamais l'inverse.
 | **Ajout d'un document** à `documents.json` | Fichier ouvert, daté, et postérieur au 1ᵉʳ janvier 2026 |
 | **Précision factuelle** sur une fiche | Source lue |
 | **`derniere_verification`** des entrées touchées | Toujours, à la date du jour |
+| **Ajout d'une page** à `data/pages-verifiees.json` | Page d'un parti, ouverte, où le candidat parle, signe, ou présente son programme présidentiel |
 | **`DONNEES_A_VERIFIER.md`** | Toujours, et c'est le réflexe par défaut |
 
 **Interdit sans un humain, sans exception :**
@@ -121,6 +122,30 @@ y est lu. Leurs résumés ne sont ni cités ni recopiés.
 Une « comparaison incomplète » veut dire qu'un site a changé de forme : le
 consigner, un humain adaptera `scripts/benchmark.ts`.
 
+### Les pistes de PresiTracker2027
+
+`npm run presitracker` tourne trois fois par jour chez GitHub. Il télécharge le
+jeu de données ouvert (Licence Ouverte 2.0), le compare au passage précédent et
+range les mesures nouvelles ou modifiées et les changements de statut dans la file.
+
+- Ouvrir **l'adresse d'origine** donnée par la piste, et n'écrire que ce qui y est
+  lu, avec nos mots. Le titre de PresiTracker sert à chercher, jamais à rédiger.
+- « site de parti » : appliquer la règle ci-dessous avant tout.
+- « page déjà citée ici » : vérifier d'abord que la mesure n'est pas déjà dans la fiche.
+- Un changement de statut suit le §3 en entier : PresiTracker ne compte pas comme source.
+
+### Seulement les mesures du candidat
+
+Une mesure n'entre que si **le candidat la porte lui-même** : il la dit (discours,
+entretien), il la signe, ou elle figure dans **son** programme présidentiel de 2027.
+Un texte du parti, d'un porte-parole ou d'un groupe parlementaire ne suffit pas, même
+si le candidat dirige ce parti : l'écarter, ou chercher ses propres mots.
+
+Une page hébergée par un parti (`HOTES_DE_PARTI` dans `lib/schemas.ts`) ne peut
+être citée qu'inscrite dans `data/pages-verifiees.json`, avec sa nature :
+`discours`, `propos`, `texte-signe` ou `programme-presidentiel`. Un test bloque
+sinon. Ne jamais y inscrire une page pour faire passer le test : en cas de doute, écarter.
+
 ## 3. Le test de véracité
 
 Un titre n'est pas une information. Avant de changer un statut :
@@ -143,7 +168,8 @@ compte rendu.
 
 `franceinfo.fr`, `la1ere.franceinfo.fr`, `publicsenat.fr`, `lcp.fr`,
 `vie-publique.fr`, `france24.com`, `20minutes.fr`, `la-croix.com`,
-`radiofrance.fr`, et les sites officiels des candidats et des partis.
+`radiofrance.fr`, et les sites officiels des candidats. Ceux des
+partis se lisent aussi, avec la règle « Seulement les mesures du candidat » du §2.
 
 `lemonde.fr`, `lefigaro.fr`, `liberation.fr`, `lesechos.fr` exigent un
 abonnement : jamais source unique. `lesechos.fr` est derrière une détection de
@@ -177,7 +203,9 @@ Ils ont tous failli faire écrire une fausseté. Les vérifier à chaque fois.
   site.
 - **Le parti n'est pas le candidat.** Les propositions publiées par un parti ne
   sont pas celles de son candidat. Les lui attribuer est l'inférence que ce
-  dépôt interdit.
+  dépôt interdit. Le 1ᵉʳ janvier 2027, des livrets LR, des textes de Place publique
+  et un contre-budget du RN avaient été pris pour des mesures de candidat : ils ont
+  été retirés.
 - **Les pages vivantes.** Une page de programme n'a pas de date de publication
   et peut être réécrite sous une citation qui ne bouge pas. C'est ce que
   surveille `veille/empreintes.json`.
@@ -242,7 +270,7 @@ façon de vérifier que le protocole a été suivi.
 **La veille**, dans `.github/workflows/veille.yml`, tourne chez GitHub à 6 h,
 12 h et 18 h UTC, même machine éteinte, sans modèle et sans coût. Elle lit une
 trentaine de fils de presse, les sources citées, les documents et les sites
-officiels, et remplit `veille/file-attente.json`. Une fois par semaine, elle
+officiels, suit PresiTracker2027, et remplit `veille/file-attente.json`. Une fois par semaine, elle
 compare aussi le site aux autres questionnaires. Elle n'écrit jamais dans
 `data/`. Elle tient deux tickets : l'état de la file, et un ticket de
 **retard** qui s'ouvre quand un élément attend depuis trois jours ou qu'aucune

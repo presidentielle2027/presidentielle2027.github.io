@@ -14,7 +14,9 @@ import {
   statistiques,
   themes,
 } from '@/lib/data';
-import { accesLibre, enLice, hoteDe, toutesLesSources } from '@/lib/schemas';
+import questions from '@/data/questions.json';
+import verifiees from '@/data/pages-verifiees.json';
+import { PagesVerifiees, accesLibre, enLice, hoteDe, siteDeParti, toutesLesSources } from '@/lib/schemas';
 
 /**
  * Ces tests portent sur les données réelles de /data. Le simple fait
@@ -286,5 +288,23 @@ describe('libellés des indicateurs', () => {
     expect(statistiques.themesComparables).toBe(
       themes.filter((t) => indicateursPartages(t.id).length > 0).length,
     );
+  });
+});
+
+describe('le parti n’est pas le candidat', () => {
+  const pages = PagesVerifiees.parse(verifiees);
+  const citees = [
+    ...propositions.flatMap((p) => toutesLesSources(p).map((s) => ({ candidat: p.candidat_id, url: s.url }))),
+    ...questions.flatMap((q) => q.positions.map((p) => ({ candidat: p.candidat_id, url: p.source.url }))),
+  ].filter((c) => siteDeParti(c.url));
+
+  it('une page de parti n’est citée que si le candidat y parle', () => {
+    const fautives = citees.filter((c) => pages[c.url]?.candidat_id !== c.candidat);
+    expect(fautives).toEqual([]);
+  });
+
+  it('la liste des pages vérifiées ne garde rien d’inutile', () => {
+    const utiles = new Set(citees.map((c) => c.url));
+    expect(Object.keys(pages).filter((u) => !utiles.has(u))).toEqual([]);
   });
 });

@@ -1,0 +1,422 @@
+{
+  "https://assets.nationbuilder.com/laconvention/pages/2513/attachments/original/1784135398/Synthese_mesuresVfinale.pdf": {
+    "candidat_id": "bernard-cazeneuve",
+    "nature": "programme-presidentiel"
+  },
+  "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf": {
+    "candidat_id": "bernard-cazeneuve",
+    "nature": "texte-signe"
+  },
+  "https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf": {
+    "candidat_id": "fabien-roussel",
+    "nature": "texte-signe"
+  },
+  "https://doc.parti.re/2026/Discours_Europe.pdf": {
+    "candidat_id": "gabriel-attal",
+    "nature": "discours"
+  },
+  "https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026": {
+    "candidat_id": "edouard-philippe",
+    "nature": "discours"
+  },
+  "https://horizonsleparti.fr/le-plan-dedouard-philippe-contre-le-narcotrafic/": {
+    "candidat_id": "edouard-philippe",
+    "nature": "programme-presidentiel"
+  },
+  "https://les-ecologistes-mei.org/pesticides-accompagner-les-agriculteurs-plutot-que-contraindre/": {
+    "candidat_id": "erwan-rohou",
+    "nature": "texte-signe"
+  },
+  "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/": {
+    "candidat_id": "erwan-rohou",
+    "nature": "programme-presidentiel"
+  },
+  "https://les-ecologistes-mei.org/reponses-aux-questions-du-collectif-la-colere-des-sans-trains/": {
+    "candidat_id": "erwan-rohou",
+    "nature": "texte-signe"
+  },
+  "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf": {
+    "candidat_id": "david-lisnard",
+    "nature": "discours"
+  },
+  "https://npa-revolutionnaires.org/articles/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe": {
+    "candidat_id": "selma-labib",
+    "nature": "propos"
+  },
+  "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026": {
+    "candidat_id": "selma-labib",
+    "nature": "discours"
+  },
+  "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r": {
+    "candidat_id": "selma-labib",
+    "nature": "discours"
+  },
+  "https://npa-revolutionnaires.org/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe/": {
+    "candidat_id": "selma-labib",
+    "nature": "propos"
+  },
+  "https://npa-revolutionnaires.org/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026/": {
+    "candidat_id": "selma-labib",
+    "nature": "discours"
+  },
+  "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/": {
+    "candidat_id": "selma-labib",
+    "nature": "texte-signe"
+  },
+  "https://parti-equinoxe.fr/contre-budget-2027/": {
+    "candidat_id": "antoine-mikolajczak",
+    "nature": "programme-presidentiel"
+  },
+  "https://parti-equinoxe.fr/programme-2027": {
+    "candidat_id": "antoine-mikolajczak",
+    "nature": "programme-presidentiel"
+  },
+  "https://parti-equinoxe.fr/reforme-retraites/": {
+    "candidat_id": "antoine-mikolajczak",
+    "nature": "programme-presidentiel"
+  },
+  "https://republicains.fr/actualites/2025/11/24/bruno-retailleau-ce-budget-cest-le-hold-up-du-siecle": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "propos"
+  },
+  "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "texte-signe"
+  },
+  "https://republicains.fr/actualites/2026/05/31/ma-candidature-ira-jusquau-bout/": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "propos"
+  },
+  "https://republicains.fr/actualites/2026/07/14/lunite-nationale-premiere-de-nos-armes/": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "texte-signe"
+  },
+  "https://republicains.fr/actualites/2026/08/09/face-au-rechauffement-climatique-adapter-la-france-plutot-que-punir/": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "texte-signe"
+  },
+  "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "propos"
+  },
+  "https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/": {
+    "candidat_id": "bruno-retailleau",
+    "nature": "texte-signe"
+  },
+  "https://solutiondemocratique.fr/parrainage2027/": {
+    "candidat_id": "clara-egger",
+    "nature": "programme-presidentiel"
+  },
+  "https://solutiondemocratique.fr/presidentielle-2027-solution-democratique-devoile-son-programme-pour-rendre-aux-francais-le-pouvoir-de-decider": {
+    "candidat_id": "clara-egger",
+    "nature": "programme-presidentiel"
+  },
+  "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf": {
+    "candidat_id": "clara-egger",
+    "nature": "programme-presidentiel"
+  },
+  "https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/actualites/francois-asselineau-invite-de-marc-tellenne-sur-karl-zero-01-01-2027": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/actualites/voeux-pour-2027-de-francois-asselineau": {
+    "candidat_id": "francois-asselineau",
+    "nature": "discours"
+  },
+  "https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-daxelle-le-gal-sur-tocsin-11-08-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-de-clemence-houdiakova-sur-tocsin-07-12-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-de-nicolas-stoquer-sur-gp-tv-01-10-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-09-12-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-invite-de-richard-de-seze-sur-radio-courtoisie-28-09-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-recoit-georges-kuzmanovic-de-frequence-populaire-11-09-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/post-img/uploads/2026/01/Lettre_ouverte_d_Asselineau_aux_syndicats_agricoles.pdf": {
+    "candidat_id": "francois-asselineau",
+    "nature": "texte-signe"
+  },
+  "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale": {
+    "candidat_id": "francois-asselineau",
+    "nature": "discours"
+  },
+  "https://www.debout-la-france.fr/actualite/communique-nicolas-dupont-aignan-a-limoges/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/actualite/je-suis-candidat-pour/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "discours"
+  },
+  "https://www.debout-la-france.fr/projet/affaires-etrangeres/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/affaires-europeennes/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/agriculture/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/defense/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/economie-travail/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/francais-de-l-etranger": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/immigration-et-assimilation/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/instruction-publique/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/justice/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/logement/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/sante/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/projet/securite/": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf": {
+    "candidat_id": "nicolas-dupont-aignan",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.generationecologie.fr/2025/12/10/oui-la-defense-contre-les-menaces-du-nouveau-yalta-des-predateurs/": {
+    "candidat_id": "delphine-batho",
+    "nature": "texte-signe"
+  },
+  "https://www.generationecologie.fr/2026/07/09/rapport-du-haut-conseil-pour-le-climat-un-indispensable-electrochoc/": {
+    "candidat_id": "delphine-batho",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "discours"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/29-septembre-apres-faisons-eclater-colere-197439.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/camp-travailleurs-celui-medef-196691.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/carburants-prix-budget-stop-racket-197249.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/menace-vient-immigres-ceuta-propres-dirigeants-196142.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/non-guerre-entre-travailleurs-197063.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/politique-ecologique-consequente-cest-renverser-capitalisme-195906.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html": {
+    "candidat_id": "nathalie-arthaud",
+    "nature": "texte-signe"
+  },
+  "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel": {
+    "candidat_id": "fabien-roussel",
+    "nature": "discours"
+  },
+  "https://www.pcf.fr/ue_26_discours_fr": {
+    "candidat_id": "fabien-roussel",
+    "nature": "discours"
+  },
+  "https://www.pcf74.fr/2026/09/fete-de-l-humanite-2026-discours-de-fabien-roussel.html": {
+    "candidat_id": "fabien-roussel",
+    "nature": "discours"
+  },
+  "https://www.revolutionpermanente.fr/La-crise-a-Ceuta-et-Melilla-rappelle-qu-il-faut-mettre-fin-a-l-Europe-forteresse-Billet-d-Anasse": {
+    "candidat_id": "anasse-kazib",
+    "nature": "texte-signe"
+  },
+  "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/": {
+    "candidat_id": "david-lisnard",
+    "nature": "propos"
+  },
+  "https://www.unenouvelleenergie.fr/il-faut-rtablir-les-conditions-de-la-rentabilit-de-la-pche-franaise/": {
+    "candidat_id": "david-lisnard",
+    "nature": "propos"
+  },
+  "https://www.unenouvelleenergie.fr/le-modle-de-ltat-providence-est-mort-/": {
+    "candidat_id": "david-lisnard",
+    "nature": "propos"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/agriculture/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/education/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/immigration/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/sante/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/notre-programme/securite/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/david-lisnard-est-il-favorable-a-la-retraite-par-capitalisation": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/le-programme-de-david-lisnard-est-il-chiffre/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/que-ferait-david-lisnard-des-200-milliards-d-economies/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-retablir-la-responsabilite-des-magistrats/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-supprimer-l-aide-medicale-d-etat/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-donner-leur-autonomie-aux-etablissements-scolaires/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-que-le-travail-paie-plus-que-l-assistanat/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reindustrialiser-la-france/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  },
+  "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/": {
+    "candidat_id": "david-lisnard",
+    "nature": "programme-presidentiel"
+  }
+}

@@ -279,6 +279,7 @@ Les positions évoluent. Reprendre chaque source, mettre `derniere_verification`
 ```bash
 npm run veille                 # rapport, avec appels réseau (moins d'une minute)
 npm run veille -- --ecrire     # enregistre aussi la file d'attente
+npm run presitracker -- --ecrire  # ajoute les nouveautés de PresiTracker2027
 npm run veille:file            # ce qui attend une décision
 npm run veille:file -- <clé> applique|ecarte|consigne "pourquoi"
 ```

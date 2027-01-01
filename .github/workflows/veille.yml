@@ -37,6 +37,12 @@ jobs:
         continue-on-error: true
         run: npm run benchmark --silent -- --ecrire
 
+      # Relève les nouveautés de PresiTracker2027 (Licence Ouverte 2.0). Elles
+      # entrent dans la file, jamais dans data/. N'empêche jamais la veille.
+      - name: Suivre PresiTracker2027
+        continue-on-error: true
+        run: npm run presitracker --silent -- --ecrire
+
       # Écrit aussi a_agir, retard et urgents dans GITHUB_OUTPUT.
       - id: veille
         run: |

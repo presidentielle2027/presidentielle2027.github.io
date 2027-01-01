@@ -15,6 +15,7 @@
     "ios:ouvrir": "npx cap open ios",
     "veille": "node scripts/veille.ts",
     "benchmark": "node scripts/benchmark.ts",
+    "presitracker": "node scripts/presitracker.ts",
     "veille:file": "node scripts/veille-traiter.ts"
   },
   "dependencies": {

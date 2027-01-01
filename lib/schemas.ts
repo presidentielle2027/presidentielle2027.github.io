@@ -86,6 +86,57 @@ export function hoteDe(url: string): string {
   return new URL(url).hostname.replace(/^www\./, '');
 }
 
+/**
+ * Sites de partis. Un parti y parle souvent seul : une page n'y sert de source
+ * que si le candidat y parle, la signe, ou y présente son programme
+ * présidentiel. Ces pages sont listées dans `data/pages-verifiees.json`.
+ */
+export const HOTES_DE_PARTI: readonly string[] = [
+  'assets.nationbuilder.com',
+  'comparattal.fr',
+  'debout-la-france.fr',
+  'doc.parti.re',
+  'generationecologie.fr',
+  'horizonsleparti.fr',
+  'lafranceinsoumise.fr',
+  'les-ecologistes-mei.org',
+  'les-patriotes.fr',
+  'lesecologistes.fr',
+  'lutte-ouvriere.org',
+  'nouvelle-energie-media-prod.s3.fr-par.scw.cloud',
+  'npa-revolutionnaires.org',
+  'parti-animaliste.fr',
+  'parti-equinoxe.fr',
+  'parti-reconquete.fr',
+  'parti-renaissance.fr',
+  'parti-socialiste.fr',
+  'pcf.fr',
+  'pcf74.fr',
+  'place-publique.eu',
+  'rassemblementnational.fr',
+  'republicains.fr',
+  'revolutionpermanente.fr',
+  'solutiondemocratique.fr',
+  'unenouvelleenergie.fr',
+  'upr.fr',
+];
+
+export function siteDeParti(url: string): boolean {
+  const hote = hoteDe(url);
+  return HOTES_DE_PARTI.some((h) => hote === h || hote.endsWith(`.${h}`));
+}
+
+/** Pourquoi une page hébergée par un parti vaut parole du candidat. */
+export const PagesVerifiees = z.record(
+  z.string().url(),
+  z
+    .object({
+      candidat_id: z.string().min(1),
+      nature: z.enum(['discours', 'propos', 'texte-signe', 'programme-presidentiel']),
+    })
+    .strict(),
+);
+
 /** Une source est en accès libre si son hôte n'exige pas d'abonnement. */
 export function accesLibre(source: Source): boolean {
   const hote = hoteDe(source.url);
