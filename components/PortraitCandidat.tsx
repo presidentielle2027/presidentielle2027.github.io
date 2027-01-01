@@ -5,7 +5,7 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 /**
  * Portrait, ou monogramme quand aucune image librement réutilisable n'existe.
- * Les quatre candidats sans photo ne sont pas traités différemment des autres :
+ * Les candidats sans photo ne sont pas traités différemment des autres :
  * l'absence se voit, comme pour une position non communiquée.
  */
 export default function PortraitCandidat({

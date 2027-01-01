@@ -270,7 +270,7 @@ export default function PageMethodologie() {
           <li>Même structure, même ton et même niveau de détail pour tous.</li>
           <li>Ordre alphabétique partout, sauf dans votre résultat au questionnaire.</li>
           <li>Aucune couleur ne porte seule une information. La couleur d’un parti n’est qu’un repère à côté de son nom.</li>
-          <li>Le portrait est l’image principale de l’article Wikipédia en français. Nous ne la choisissons pas.</li>
+          <li>Le portrait est l’image de l’article Wikipédia en français. Sans article, c’est un portrait libre publié sur Wikimedia Commons. Il est seulement recadré.</li>
         </ul>
       </section>
 

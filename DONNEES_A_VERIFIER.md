@@ -1176,10 +1176,20 @@ exprimées ainsi : le SMIC (brut contre net) et la revalorisation des enseignant
 (horizons différents).
 
 ### Portraits
-40 candidats sur 44 ont un portrait libre, repris de Wikimedia Commons avec son
-auteur et sa licence. Quatre n'en ont aucun, faute d'image sur leur article
-Wikipédia, et gardent un monogramme : **Selma Labib, Mira Markovic, Benoît
-Mathieu, Manolo Mlekuz**.
+49 candidats sur 55 ont un portrait libre, repris de Wikimedia Commons avec son
+auteur et sa licence. Six n'en ont aucun et gardent un monogramme : **Selma
+Labib, Mira Markovic, Jean-François Legendre, Augustin Billetdoux, Joël Chevé,
+Christian Collovati**.
+
+Recherche du 1er janvier 2027 pour ces six noms : Commons, Wikidata, Openverse,
+vidéos YouTube sous licence libre et site officiel. Leurs sites réservent leurs
+photos ou ne donnent aucune autorisation. Il faut donc leur accord écrit, ou
+qu'ils déposent une photo sur Commons. « À titre d'information » ou « droit de
+citation » ne suffit pas pour reprendre une photo entière.
+
+Quatre portraits viennent de Commons sans passer par un article Wikipédia, qui
+n'existe pas : Antoine Mikolajczak, Benoît Mathieu, Erwan Rohou (photos fournies
+par leur équipe) et Manolo Mlekuz (image d'un entretien de VL Média).
 
 Trois points à garder en tête :
 

@@ -143,6 +143,11 @@ def main():
             print(f"  !  {nom} : {erreur}")
             continue
 
+        if not fichier and candidat.get('photo'):
+            # Pas d'article Wikipédia, mais un portrait libre relevé à la main.
+            print(f'  =  {nom} : portrait conservé')
+            continue
+
         if not fichier:
             absents.append(f'{nom} (pas d\'image sur l\'article « {titre or nom} »)')
             candidat['photo'] = None

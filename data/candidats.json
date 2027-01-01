@@ -4720,7 +4720,14 @@
       }
     ],
     "derniere_verification": "2026-10-09",
-    "photo": null,
+    "photo": {
+      "fichier": "benoit-mathieu.webp",
+      "auteur": "Oscar Chuberre",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_de_Benoit_Mathieu_(cropped).jpg",
+      "description": "Portrait de Benoît Mathieu"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -5163,7 +5170,14 @@
       }
     ],
     "derniere_verification": "2026-10-09",
-    "photo": null,
+    "photo": {
+      "fichier": "manolo-mlekuz.webp",
+      "auteur": "VL Média",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_de_Manolo_Mlekuz_01.png",
+      "description": "Portrait de Manolo Mlekuz"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -7842,7 +7856,14 @@
       }
     ],
     "derniere_verification": "2026-10-26",
-    "photo": null,
+    "photo": {
+      "fichier": "natacha-polony.webp",
+      "auteur": "Georges Biard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg",
+      "description": "Portrait de Natacha Polony"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -7949,7 +7970,14 @@
       }
     ],
     "derniere_verification": "2026-10-26",
-    "photo": null,
+    "photo": {
+      "fichier": "juan-branco.webp",
+      "auteur": "Web Summit",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg",
+      "description": "Portrait de Juan Branco"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8008,7 +8036,14 @@
       }
     ],
     "derniere_verification": "2026-10-26",
-    "photo": null,
+    "photo": {
+      "fichier": "antoine-mikolajczak.webp",
+      "auteur": "JodyPriour",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antoine_Mikolajczak.png",
+      "description": "Portrait d’Antoine Mikolajczak"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8126,7 +8161,14 @@
       }
     ],
     "derniere_verification": "2026-10-26",
-    "photo": null,
+    "photo": {
+      "fichier": "clara-egger.webp",
+      "auteur": "Thomas Binet",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg",
+      "description": "Portrait de Clara Egger"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8189,7 +8231,14 @@
     ],
     "liens_officiels": [],
     "derniere_verification": "2026-10-26",
-    "photo": null,
+    "photo": {
+      "fichier": "gilles-platret.webp",
+      "auteur": "Jérémy Viger",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GPlatret.jpg",
+      "description": "Portrait de Gilles Platret"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8262,7 +8311,14 @@
       }
     ],
     "derniere_verification": "2026-12-29",
-    "photo": null,
+    "photo": {
+      "fichier": "teddy-riner.webp",
+      "auteur": "Georges Biard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
+      "description": "Portrait de Teddy Riner"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8525,7 +8581,14 @@
       }
     ],
     "derniere_verification": "2026-12-29",
-    "photo": null,
+    "photo": {
+      "fichier": "erwan-rohou.webp",
+      "auteur": "Erwan Rohou",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erwan-rohou-2026.jpg",
+      "description": "Portrait d’Erwan Rohou"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],

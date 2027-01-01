@@ -116,7 +116,7 @@ y est lu. Leurs résumés ne sont ni cités ni recopiés.
 | **Position citée ailleurs**, changement de position | Vérifier la fiche du candidat, la compléter selon le §2, puis sa réponse au questionnaire. |
 | **Programme** ou **candidature** | Mêmes règles que pour la presse, §3. |
 | **Nouvelle question** possible | Ne pas l'ajouter. Si au moins quatre candidats ont une position vérifiée, avec un pour et un contre, l'écrire dans `DONNEES_A_VERIFIER.md`, section « Questions proposées » : énoncé neutre, contexte, réponses et sources. Un humain valide. |
-| **Travail de la semaine** | Chercher des réponses pour les questions et les candidats cités, jusqu'à dix recherches. Trancher `applique`, ou `consigne` si rien de net n'est trouvé. |
+| **Travail de la semaine** | Chercher aussi, pour les candidats sans photo, un portrait libre apparu sur Wikimedia Commons ; le consigner avec son adresse, un humain l'ajoute. Chercher des réponses pour les questions et les candidats cités, jusqu'à dix recherches. Trancher `applique`, ou `consigne` si rien de net n'est trouvé. |
 
 Une « comparaison incomplète » veut dire qu'un site a changé de forme : le
 consigner, un humain adaptera `scripts/benchmark.ts`.

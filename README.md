@@ -478,6 +478,6 @@ politiques, et les limites connues.
 Les couleurs de parti sont un repère : une forme et un libellé portent toujours
 la même information. Les portraits viennent de Wikimedia Commons, librement
 réutilisables, avec leur auteur et leur licence affichés ; ils sont choisis
-mécaniquement - l'image principale de l'article Wikipédia - pour ne pas décider
-quelle photographie avantage qui. `python3 scripts/recuperer-photos.py` les
+mécaniquement - l'image principale de l'article Wikipédia, à défaut le portrait
+libre publié sur Commons - pour ne pas décider quelle photographie avantage qui. `python3 scripts/recuperer-photos.py` les
 régénère.
