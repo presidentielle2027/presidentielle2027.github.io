@@ -2137,6 +2137,25 @@
             "date": "2026-11-09"
           }
         ]
+      },
+      {
+        "resume": "Les parents seuls auraient un statut : horaires de garde adaptés et places réservées en crèche.",
+        "citation": "des places privilégiées en crèche",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/societe/impots-logement-smic-ce-quil-faut-retenir-du-debat-entre-candidats-a-la-presidentielle",
+            "titre": "Impôts, logement, Smic : ce qu’il faut retenir du débat entre candidats",
+            "type": "article-de-presse",
+            "date": "2026-11-16"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/17/impots-logement-smic-ce-qu-il-faut-retenir-du-debat-entre-candidats-a-la-presidentielle_6812895_823448.html",
+            "titre": "Ce qu’il faut retenir du débat entre 5 candidats à la présidentielle",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
       }
     ]
   },
@@ -2275,6 +2294,25 @@
             "titre": "PAC, EnR... La « révolution écologique » selon Raphaël Glucksmann",
             "type": "article-de-presse",
             "date": "2026-11-09"
+          }
+        ]
+      },
+      {
+        "resume": "L’intelligence artificielle et les robots seraient aussi mis à contribution pour financer la protection sociale.",
+        "citation": "étendre l’assiette de financement du modèle social à l’IA, aux robots",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+            "titre": "Intelligence artificielle : ce qu’il faut retenir du débat présidentiel sur l’IA",
+            "type": "article-de-presse",
+            "date": "2026-12-04"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+            "titre": "Les candidats s’accordent sur le besoin d’une IA « souveraine » (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -2932,6 +2970,19 @@
             "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
             "type": "article-de-presse",
             "date": "2026-11-06"
+          }
+        ]
+      },
+      {
+        "resume": "Il ne veut quitter ni l’Union européenne ni l’euro.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+            "titre": "Comment Jean-Luc Mélenchon veut présider la France, entretien",
+            "type": "article-de-presse",
+            "date": "2026-12-21"
           }
         ]
       }
@@ -4641,7 +4692,27 @@
         "date": "2026-12-12"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Les entreprises ne recevraient des aides publiques que si elles produisent en France.",
+        "citation": "supprimer toutes les aides aux entreprises qui ne sont pas conditionnées à la production sur le sol français",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.letemps.ch/en/world/france/essayist-natacha-polony-runs-for-president-to-propose-a-production-policy-on-french-soil",
+            "titre": "Essayist Natacha Polony runs for president to \"propose a production policy\" on French soil",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/10/14/presidentielle-2027-natacha-polony-se-declare-candidate_6793497_823448.html",
+            "titre": "Natacha Polony se déclare candidate pour « perturber le jeu politique »",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "polony-education",
@@ -5031,6 +5102,19 @@
             "date": "2026-12-31"
           }
         ]
+      },
+      {
+        "resume": "Les habitants des Outre-mer auraient un tarif réduit sur les billets d’avion.",
+        "citation": "tarif résident",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+            "titre": "En Martinique, Dominique de Villepin esquisse son programme pour l’Outre-mer",
+            "type": "article-de-presse",
+            "date": "2026-12-19"
+          }
+        ]
       }
     ]
   },
@@ -5387,6 +5471,25 @@
             "date": "2026-03-06"
           }
         ]
+      },
+      {
+        "resume": "Trois préfets maritimes seraient installés outre-mer : en Martinique, à La Réunion et en Polynésie.",
+        "citation": "trois préfets maritimes, un à Fort-de-France, un à Saint-Denis de La Réunion et l’autre à Papeete",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+            "titre": "En Martinique, Dominique de Villepin esquisse son programme pour l’Outre-mer",
+            "type": "article-de-presse",
+            "date": "2026-12-19"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
+            "titre": "À la Martinique, la visite au pas de charge de Dominique de Villepin (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-19"
+          }
+        ]
       }
     ]
   },
@@ -5507,6 +5610,25 @@
             "titre": "Programme économique de Dominique de Villepin : 20 propositions",
             "type": "programme-officiel",
             "date": "2026-12-31"
+          }
+        ]
+      },
+      {
+        "resume": "Un institut de recherche étudierait les sargasses, ces algues qui envahissent les côtes des Antilles.",
+        "citation": "institut de recherche environnementale",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+            "titre": "En Martinique, Dominique de Villepin esquisse son programme pour l’Outre-mer",
+            "type": "article-de-presse",
+            "date": "2026-12-19"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-en-martinique-la-visite-au-pas-de-charge-de-dominique-de-villepin-en-quete-de-parrainages_6823406_823448.html",
+            "titre": "À la Martinique, la visite au pas de charge de Dominique de Villepin (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-19"
           }
         ]
       }
@@ -5667,6 +5789,25 @@
             "titre": "Aux Assises de l'AFER, Gabriel Attal défend une épargne qui finance l'économie française",
             "type": "site-de-campagne",
             "date": "2026-09-29"
+          }
+        ]
+      },
+      {
+        "resume": "Il refuse de taxer l’intelligence artificielle, pour ne pas freiner son usage.",
+        "citation": "ralentir l’adoption",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+            "titre": "Intelligence artificielle : ce qu’il faut retenir du débat présidentiel sur l’IA",
+            "type": "article-de-presse",
+            "date": "2026-12-04"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+            "titre": "Les candidats s’accordent sur le besoin d’une IA « souveraine » (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-04"
           }
         ]
       }
@@ -6013,6 +6154,25 @@
             "titre": "Gabriel Attal débat avec les Français à Blois et à Bourges",
             "type": "site-de-campagne",
             "date": "2026-10-05"
+          }
+        ]
+      },
+      {
+        "resume": "Les logements sociaux iraient d’abord à ceux qui travaillent, surtout dans les métiers essentiels comme la santé.",
+        "citation": null,
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/societe/impots-logement-smic-ce-quil-faut-retenir-du-debat-entre-candidats-a-la-presidentielle",
+            "titre": "Impôts, logement, Smic : ce qu’il faut retenir du débat entre candidats",
+            "type": "article-de-presse",
+            "date": "2026-11-16"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/17/impots-logement-smic-ce-qu-il-faut-retenir-du-debat-entre-candidats-a-la-presidentielle_6812895_823448.html",
+            "titre": "Ce qu’il faut retenir du débat entre 5 candidats à la présidentielle",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
           }
         ]
       }
@@ -8902,6 +9062,25 @@
             "date": "2026-11-17"
           }
         ]
+      },
+      {
+        "resume": "L’État pourrait prendre des logements vides pour loger des personnes sans toit.",
+        "citation": "ne pas laisser des gens dans leur voiture",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.sudradio.fr/societe/impots-logement-smic-ce-quil-faut-retenir-du-debat-entre-candidats-a-la-presidentielle",
+            "titre": "Impôts, logement, Smic : ce qu’il faut retenir du débat entre candidats",
+            "type": "article-de-presse",
+            "date": "2026-11-16"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/17/impots-logement-smic-ce-qu-il-faut-retenir-du-debat-entre-candidats-a-la-presidentielle_6812895_823448.html",
+            "titre": "Ce qu’il faut retenir du débat entre 5 candidats à la présidentielle",
+            "type": "article-de-presse",
+            "date": "2026-11-17"
+          }
+        ]
       }
     ]
   },
@@ -9015,6 +9194,44 @@
             "titre": "Au Robert, Jean-Luc Mélenchon devant 3 000 personnes",
             "type": "article-de-presse",
             "date": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "resume": "Il demanderait aux Français, par référendum, de lancer l’écriture d’une nouvelle Constitution. Beaucoup de juristes contestent cette méthode.",
+        "citation": "Nous utiliserons l’article 11 de la Constitution pour convoquer l’Assemblée constituante",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+            "titre": "Comment Jean-Luc Mélenchon veut présider la France, entretien",
+            "type": "article-de-presse",
+            "date": "2026-12-21"
+          },
+          {
+            "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+            "titre": "Pour passer à la VIe République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 (abonnés)",
+            "type": "article-de-presse",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "resume": "Dès son élection, un « état d’urgence sociale » permettrait de décider vite, par décret : hausse du Smic, blocage du prix des carburants. Le Parlement voterait ensuite.",
+        "citation": "ouvrir davantage de pouvoirs d’action",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://lcp.fr/actualites/d-un-seul-coup-et-en-masse-en-cas-de-victoire-les-insoumis-veulent-gouverner-vite-en",
+            "titre": "En cas de victoire, les insoumis veulent gouverner vite en décrétant un état d’urgence sociale",
+            "type": "article-de-presse",
+            "date": "2026-11-09"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/11/08/presidentielle-2027-en-cas-de-victoire-lfi-instaurera-un-etat-d-urgence-sociale-pour-appliquer-par-decrets-certaines-mesures-comme-la-hausse-du-smic-ou-la-retraite-a-62-ans_6808436_823448.html",
+            "titre": "En cas de victoire, LFI instaurera un « état d’urgence sociale »",
+            "type": "article-de-presse",
+            "date": "2026-11-08"
           }
         ]
       }
@@ -10497,6 +10714,31 @@
             "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
             "type": "discours",
             "date": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "resume": "L’État et les collectivités achèteraient d’abord des produits fabriqués en France.",
+        "citation": "Ça ne doit pas être négociable.",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
+            "titre": "Natacha Polony candidate à l’Élysée, avec l’agriculture comme champ de bataille",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          },
+          {
+            "url": "https://www.letemps.ch/en/world/france/essayist-natacha-polony-runs-for-president-to-propose-a-production-policy-on-french-soil",
+            "titre": "Essayist Natacha Polony runs for president to \"propose a production policy\" on French soil",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
+          },
+          {
+            "url": "https://www.lemonde.fr/politique/article/2026/10/14/presidentielle-2027-natacha-polony-se-declare-candidate_6793497_823448.html",
+            "titre": "Natacha Polony se déclare candidate pour « perturber le jeu politique »",
+            "type": "article-de-presse",
+            "date": "2026-10-14"
           }
         ]
       }

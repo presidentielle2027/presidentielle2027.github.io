@@ -1506,3 +1506,14 @@ ont pas de deuxième source ouverte : ils **ne sont pas dans les fiches**.
   vérification anti-robot : à relire à la main dans le programme.
 - Gabriel Attal et Raphaël Glucksmann : positions sur le grand âge (17 septembre).
 - Bruno Le Maire : 50 propositions (12 novembre), non reprises car il est classé retiré.
+
+### Gauche et centre, même jour
+
+Onze autres articles lus. Restent sans deuxième source, donc hors des fiches :
+
+- Gabriel Attal : former 20 millions de Français à l'IA (4 décembre 2026) ; règle
+  budgétaire en faveur des « dépenses d'avenir » et convention de 150 jeunes (11 octobre).
+- Fabien Roussel : plaidoyer pour le soutien à l'Ukraine (meeting du 6 décembre 2026),
+  à comparer avec la neutralité défendue en août 2025.
+- Raphaël Glucksmann : financement des associations fixé pour cinq ans (16 novembre).
+- Jean-Luc Mélenchon : service public du recyclage des matériaux (28 septembre).
