@@ -2197,7 +2197,7 @@
   "genre": "source",
   "sujet": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
   "vu": "2027-01-01",
-  "etat": "integre",
+  "etat": "applique",
   "detail": "Page déplacée vers https://www.lemonde.fr/les-decodeurs/article/2026/11/21/presidentielle-2027-qui-sont-les-candidats-declares-ou-probables_6680905_4355771.html : vérifier que le texte cité y est, puis corriger l’adresse.",
   "articles": [],
   "note": "Même article, adresse corrigée.",
