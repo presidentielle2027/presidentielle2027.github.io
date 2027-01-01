@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Questionnaire : quatre réponses de Jean-Luc Mélenchon citent désormais son programme, et non plus l’accord entre partis.",
+    "fichiers": [
+      "data/questions.json"
+    ],
+    "commit": "1cf97bf474"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Contrôle de toutes les sources. Fiches de Gabriel Attal et d’Édouard Philippe alignées sur leur programme actuel, 14 adresses corrigées.",
     "fichiers": [
       "data/propositions.json",
