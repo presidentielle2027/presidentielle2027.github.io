@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Portraits de six candidats ajoutés : Barbet, Chevé, Collovati, Labib, Markovic et Petit.",
+    "fichiers": [
+      "data/candidats.json"
+    ],
+    "commit": "86941b417f"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Portrait de Jean-François Legendre ajouté, depuis son site de campagne.",
     "fichiers": [
       "data/candidats.json"
