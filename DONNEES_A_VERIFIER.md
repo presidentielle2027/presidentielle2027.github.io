@@ -1465,4 +1465,7 @@ dans `data/pages-verifiees.json`.
   dans un navigateur ordinaire. Relu ainsi le 1er janvier 2027 : toutes les citations y sont.
   Retraites, ISF, SMIC et Parcoursup citent désormais son programme, et non plus l'accord
   entre partis. Seul le droit du sol cite encore cet accord. À relire de la même façon.
-- **Non vérifiable par la machine** : les articles de Ouest-France.
+- **Ouest-France** : les six articles cités refusent la lecture automatique. Relus dans un
+  navigateur ordinaire le 2 janvier 2027 : rien à corriger. Celui sur Didier Barbet est
+  réservé aux abonnés : seul le début a été lu, il confirme sa candidature. La phrase de
+  Jean-Luc Mélenchon sur une autorité électorale est dans le direct, à déplier.
