@@ -3764,7 +3764,14 @@
       }
     ],
     "derniere_verification": "2026-10-11",
-    "photo": null,
+    "photo": {
+      "fichier": "selma-labib.webp",
+      "auteur": "NPA-Révolutionnaires, recadrée",
+      "licence": "Publiée avec autorisation",
+      "licence_url": null,
+      "source_url": "https://npa-revolutionnaires.org/",
+      "description": "Portrait de Selma Labib"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -4693,7 +4700,14 @@
       }
     ],
     "derniere_verification": "2026-10-11",
-    "photo": null,
+    "photo": {
+      "fichier": "mira-markovic.webp",
+      "auteur": "Diane Fairshot, Parti animaliste, recadrée",
+      "licence": "Publiée avec autorisation",
+      "licence_url": null,
+      "source_url": "https://parti-animaliste.fr/mira-markovic-2027",
+      "description": "Portrait de Mira Markovic"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8483,7 +8497,14 @@
       }
     ],
     "derniere_verification": "2026-12-29",
-    "photo": null,
+    "photo": {
+      "fichier": "joel-cheve.webp",
+      "auteur": "La France adulte, recadrée",
+      "licence": "Publiée avec autorisation",
+      "licence_url": null,
+      "source_url": "https://joelcheve.fr/",
+      "description": "Portrait de Joël Chevé"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8542,7 +8563,14 @@
       }
     ],
     "derniere_verification": "2026-12-29",
-    "photo": null,
+    "photo": {
+      "fichier": "christian-collovati.webp",
+      "auteur": "auteur non indiqué, via franceinfo",
+      "licence": "Publiée avec autorisation",
+      "licence_url": null,
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "description": "Portrait de Christian Collovati"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],
@@ -8669,7 +8697,14 @@
     "parcours": [],
     "liens_officiels": [],
     "derniere_verification": "2027-01-01",
-    "photo": null,
+    "photo": {
+      "fichier": "didier-barbet.webp",
+      "auteur": "Morgane Guiomard, Radio France, recadrée",
+      "licence": "Publiée avec autorisation",
+      "licence_url": null,
+      "source_url": "https://www.ici.fr/emissions/l-invite-ici-maine/un-chef-d-entreprise-sarthois-est-candidat-a-l-election-presidentielle-4530277",
+      "description": "Portrait de Didier Barbet"
+    },
     "precisions": [
       {
         "libelle": "Candidature rendue publique le 30 novembre 2026 sur ICI Maine. Il se présente sans étiquette, avec un programme nommé « La France de demain ».",
@@ -8748,7 +8783,14 @@
     "parcours": [],
     "liens_officiels": [],
     "derniere_verification": "2027-01-01",
-    "photo": null,
+    "photo": {
+      "fichier": "philippe-petit.webp",
+      "auteur": "Pierre Vits Laouchez, via franceinfo",
+      "licence": "Publiée avec autorisation",
+      "licence_url": null,
+      "source_url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+      "description": "Portrait de Philippe Petit"
+    },
     "precisions": [
       {
         "libelle": "Il dit s'être lancé dans la course dès 2023. Le jour exact n'est pas connu.",

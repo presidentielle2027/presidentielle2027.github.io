@@ -1178,9 +1178,17 @@ exprimées ainsi : le SMIC (brut contre net) et la revalorisation des enseignant
 (horizons différents).
 
 ### Portraits
-51 candidats sur 57 ont un portrait réutilisable, avec son auteur et sa licence. Six
-n'en ont aucun et gardent un monogramme : **Selma Labib, Mira Markovic, Joël Chevé,
-Christian Collovati, Didier Barbet, Philippe Petit**.
+Les 57 candidats ont un portrait. Six sont publiés sur la foi d'une autorisation
+déclarée par l'éditeur du site le 2 janvier 2027. **Les accords n'ont pas été vus**
+pendant la mise en ligne : l'éditeur doit les conserver. En cas de demande de
+retrait, remettre `photo: null` dans `data/candidats.json`.
+
+- Selma Labib : affiche de meeting, site du NPA-R.
+- Mira Markovic : site du Parti animaliste, photo de Diane Fairshot.
+- Joël Chevé : joelcheve.fr. Ses mentions légales exigent un accord préalable.
+- Christian Collovati : franceinfo, auteur non indiqué, image de 168 pixels.
+- Didier Barbet : ICI Maine, photo de Morgane Guiomard, Radio France.
+- Philippe Petit : franceinfo, photo de Pierre Vits Laouchez, image de 203 pixels.
 
 Portrait de Jean-François Legendre : ses mentions légales, lues le 2 janvier 2027,
 disent « Toute reproduction est autorisée sous réserve de citation de la source ». La
@@ -1193,7 +1201,7 @@ faite en octobre 2026 par un compte qui dit être Sylvain Durif et juge l'image
 mauvaise : à surveiller. Celui d'Augustin Billetdoux vient d'une vidéo de 2014 de la
 librairie Mollat sur son roman « Les Joueuses ».
 
-Recherche des 1er et 2 janvier 2027 pour les noms restants : Commons, Wikidata, Openverse,
+Recherche d'images libres des 1er et 2 janvier 2027 pour ces six noms : Commons, Wikidata, Openverse,
 vidéos YouTube sous licence libre et site officiel. Leurs sites réservent leurs
 photos ou ne donnent aucune autorisation. Il faut donc leur accord écrit, ou
 qu'ils déposent une photo sur Commons. « À titre d'information » ou « droit de
