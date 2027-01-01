@@ -258,29 +258,23 @@
     "theme_id": "institutions",
     "resume": "Réviser la Constitution dès 2027 pour ouvrir le référendum à toutes les lois et permettre de passer outre une censure du Conseil constitutionnel.",
     "detail": "Le texte serait soumis à référendum à la rentrée 2027. Après une censure, le président pourrait redonner la parole aux Français ou au Congrès. Le référendum d'initiative partagée demanderait environ 2,5 millions de signatures, contre près de 5 millions. Le droit français primerait dans certains cas sur le droit européen.",
-    "citation": "réviser la Constitution pour redonner le pouvoir aux Français, par le biais du référendum",
+    "citation": "je soumettrai au peuple une révision de notre Constitution",
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
-        "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
-        "type": "article-de-presse",
-        "date": "2026-09-03"
-      },
-      {
-        "url": "https://www.europe1.fr/politique/presidentielle-bruno-retailleau-presente-sa-fiche-de-route-pour-2027-926683",
-        "titre": "Présidentielle : Bruno Retailleau présente sa fiche de route pour 2027",
-        "type": "article-de-presse",
-        "date": "2026-04-21"
-      },
-      {
         "url": "https://www.avecretailleau.fr/projet/theme/institutions",
         "titre": "Projet de Bruno Retailleau, « Pour le peuple et par le peuple » (institutions)",
         "type": "programme-officiel",
         "date": "2026-10-15"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+        "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
+        "type": "article-de-presse",
+        "date": "2026-09-03"
       }
     ],
     "mesures": [
@@ -329,8 +323,8 @@
     "id": "retailleau-securite",
     "candidat_id": "bruno-retailleau",
     "theme_id": "securite",
-    "resume": "Inscrire dans la Constitution des peines minimales pour certains crimes et délits graves, et déclarer un état d'urgence contre le narcotrafic dans certains quartiers.",
-    "detail": "Une « Charte de l'ordre républicain » prévoirait aussi la rétention de sûreté, après leur peine, de personnes jugées dangereuses, et plus de sécurité dans les prisons.",
+    "resume": "Inscrire dans la Constitution des peines minimales pour certains crimes et délits graves.",
+    "detail": "Certaines personnes jugées dangereuses pourraient rester enfermées après leur peine. La sécurité serait renforcée dans les prisons.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
@@ -342,12 +336,6 @@
         "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
         "type": "article-de-presse",
         "date": "2026-09-03"
-      },
-      {
-        "url": "https://www.europe1.fr/politique/je-trace-ma-route-candidat-a-la-presidentielle-2027-bruno-retailleau-devoile-les-grandes-lignes-de-son-programme-895492",
-        "titre": "« Je trace ma route » : candidat à la présidentielle 2027, Bruno Retailleau dévoile les grandes lignes de son programme",
-        "type": "article-de-presse",
-        "date": "2026-02-13"
       }
     ],
     "mesures": [
@@ -939,7 +927,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -978,7 +966,7 @@
         "ancienne": true,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -1105,7 +1093,7 @@
     "candidat_id": "gabriel-attal",
     "theme_id": "retraites",
     "resume": "Suppression à terme de l'âge légal : le montant de la pension dépendrait de la durée cotisée et du moment choisi pour partir. Il propose aussi une part de capitalisation, amorcée par un versement public de 1 000 euros à la naissance.",
-    "detail": "Le candidat défend une rupture avec le débat traditionnel sur l'âge légal : il voudrait, à terme, le supprimer. Le montant de la pension dépendrait alors de la durée cotisée et du moment choisi pour partir - un départ plus précoce donnerait une pension plus faible, un départ plus tardif une pension plus élevée. Il propose aussi une part de capitalisation, notamment amorcée par un versement public de 1 000 euros à la naissance. Ses paramètres précis restent à fixer. Son programme publié confirme le déplacement du curseur de l'âge vers la durée de cotisation, sans y associer de calendrier.",
+    "detail": "Partir plus tôt donnerait une pension plus faible, partir plus tard une pension plus élevée. Les règles précises restent à fixer.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -1125,12 +1113,6 @@
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
-      {
-        "url": "https://attalpresident.fr/programme/travail-salaires",
-        "titre": "Travail et salaires - Les chantiers capitaux de Gabriel Attal",
-        "type": "programme-officiel",
-        "date": "2026-10-11"
-      },
       {
         "url": "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne",
         "titre": "1 000 € à la naissance : l’épargne retraite dès 2027",
@@ -1195,7 +1177,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://attalpresident.fr/programme/travail-salaires",
+            "url": "https://attalpresident.fr/programme/urgences/augmenter-les-salaires",
             "titre": "Augmenter les salaires",
             "type": "programme-officiel",
             "date": "2026-12-19"
@@ -1554,9 +1536,9 @@
     "id": "hollande-retraites",
     "candidat_id": "francois-hollande",
     "theme_id": "retraites",
-    "resume": "Âge légal aux alentours de 63 ans au 1er janvier 2028, puis allongement des durées de cotisation selon les gains d'espérance de vie, indexation des pensions limitée à 1 % pendant cinq ans et ajout d'une part de capitalisation.",
-    "detail": "Dans son livre-programme « Unir », l'ancien président de la République table sur un âge légal à 63 ans : « Au 1er janvier 2028, l'âge légal sera aux alentours de 63 ans. Il faudra partir de là, puis allonger les durées de cotisation au fil de l'évolution de l'espérance de vie ». Il veut aussi « limiter à 1 % pendant cinq ans l'indexation des pensions, ce qui procurerait un gain équivalent au report d'un an de l'âge de départ », et « ajouter une part de capitalisation » contrôlée par les partenaires sociaux. Il n'est pas officiellement candidat.",
-    "citation": "Au 1er janvier 2028, l'âge légal sera aux alentours de 63 ans",
+    "resume": "Un âge de départ autour de 63 ans en 2028, et une durée de cotisation qui augmente peu à peu.",
+    "detail": "L’ajustement suivrait l’espérance de vie et serait confié aux syndicats et au patronat. Il n’est pas officiellement candidat.",
+    "citation": "aux alentours de 63 ans",
     "nature": "declaration_publique",
     "indicateurs": [
       {
@@ -1566,7 +1548,7 @@
         "valeur_comparable": 63
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
@@ -1594,12 +1576,6 @@
         "titre": "Immigration — Le programme — Avec Édouard 2027",
         "type": "programme-officiel",
         "date": "2026-11-18"
-      },
-      {
-        "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-        "titre": "Pour une France plus sûre",
-        "type": "site-de-campagne",
-        "date": "2026-07-19"
       }
     ],
     "mesures": [
@@ -1649,15 +1625,15 @@
     "candidat_id": "gabriel-attal",
     "theme_id": "immigration",
     "resume": "« Accueillir moins pour accueillir mieux » en privilégiant l'immigration de travail, avec un système à points inspiré du modèle canadien et un durcissement des conditions du regroupement familial.",
-    "detail": "Le candidat place la maîtrise de l'immigration parmi ses chantiers prioritaires et dit vouloir privilégier l'immigration de travail. Il évoque la mise en place d'un système à points sur le modèle du Canada, établi sur des critères tels qu'une offre d'emploi stable, un logement, la maîtrise de la langue française et le respect des valeurs du pays. En parallèle, il entend durcir les conditions du regroupement familial. Son programme publié confirme la formule « accueillir moins pour accueillir mieux » et le système à points inspiré du modèle canadien, en donnant la priorité à l'immigration de travail sur le regroupement familial. Il appuie le constat sur les chiffres de 2024 : 7,7 millions d'immigrés soit 11,3 % de la population, 2,9 millions de visas délivrés, et 157 947 demandes d'asile enregistrées.",
-    "citation": "Notre ligne est claire, ce que nous voulons, c'est accueillir moins pour accueillir mieux",
+    "detail": "Le système à points compterait l’offre d’emploi, le logement, la maîtrise du français et le respect des valeurs du pays. Le travail passerait avant le regroupement familial.",
+    "citation": "accueillir moins pour accueillir mieux",
     "nature": "programme_officiel",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://attalpresident.fr/programme/frontieres",
+        "url": "https://attalpresident.fr/programme/france-puissante",
         "titre": "Frontières - Les chantiers capitaux de Gabriel Attal",
         "type": "programme-officiel",
         "date": "2026-10-11"
@@ -2062,29 +2038,16 @@
     "id": "attal-pouvoir-d-achat",
     "candidat_id": "gabriel-attal",
     "theme_id": "pouvoir-d-achat",
-    "resume": "Revenir sur les hausses du coût du travail intervenues depuis 2024, présentées comme un frein à la compétitivité des entreprises.",
-    "detail": "Lors du débat organisé par le Medef, le candidat a dit vouloir « revenir sur les hausses du coût du travail qui sont intervenues depuis 2024 ». « Ce qu'il aurait fallu faire, c'est ne pas augmenter le coût du travail depuis 2024 », a-t-il jugé, évoquant la dissolution de l'Assemblée et les budgets des gouvernements suivants. Il a également insisté sur l'importance de la question du logement. Son programme publié chiffre l'objectif : porter le salaire médian de 2 200 euros nets vers 3 300 euros, montant qu'il estime atteignable avec une productivité comparable à celle des États-Unis. Les leviers annoncés sont la baisse des charges salariales pour augmenter le net, la suppression du plafond annuel de 220 heures supplémentaires, une « Constitution du travail » en lieu et place d'un code passé de 5 000 à 11 000 articles entre 2004 et 2025, et la formation de 200 000 professionnels de la petite enfance d'ici 2030 pour lever l'obstacle de la garde d'enfants.",
-    "citation": "le premier engagement que je prendrai (...), c'est de revenir sur ces hausses du coût du travail",
+    "resume": "Supprimer la CSG sur les 3 000 premiers euros bruts de salaire : jusqu’à 270 euros nets de plus par mois dès l’été 2027.",
+    "detail": "Il reviendrait aussi sur les hausses du coût du travail depuis 2024. Il n’y aurait plus de plafond légal d’heures supplémentaires. Les petites entreprises pourraient plus facilement verser un intéressement.",
+    "citation": "jusqu'à 270 euros nets de plus par mois dès l'été 2027",
     "nature": "programme_officiel",
-    "indicateurs": [
-      {
-        "libelle": "Salaire médian visé",
-        "valeur": 3300,
-        "unite": "euros nets",
-        "valeur_comparable": 3300
-      },
-      {
-        "libelle": "Professionnels de la petite enfance à former d’ici 2030",
-        "valeur": 200000,
-        "unite": "professionnels",
-        "valeur_comparable": null
-      }
-    ],
+    "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://attalpresident.fr/programme/travail-salaires",
+        "url": "https://attalpresident.fr/programme/urgences/augmenter-les-salaires",
         "titre": "Travail et salaires - Les chantiers capitaux de Gabriel Attal",
         "type": "programme-officiel",
         "date": "2026-10-11"
@@ -2097,19 +2060,6 @@
       }
     ],
     "mesures": [
-      {
-        "resume": "La CSG, prélevée sur les salaires, serait supprimée.",
-        "citation": "propose de supprimer la CSG",
-        "ancienne": false,
-        "sources": [
-          {
-            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
-            "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann,  Retailleau, Attal  confrontent leurs visions de la solidarité aux Res",
-            "type": "article-de-presse",
-            "date": "2026-11-17"
-          }
-        ]
-      },
       {
         "resume": "Les offres d’emploi afficheraient le salaire proposé.",
         "citation": "Affichage des fourchettes des salaires dans les offres d’emploi",
@@ -2703,12 +2653,6 @@
         "titre": "Énergie — Le programme — Avec Édouard 2027",
         "type": "programme-officiel",
         "date": "2026-11-18"
-      },
-      {
-        "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
-        "titre": "Pour une France plus conquérante",
-        "type": "site-de-campagne",
-        "date": "2026-09-17"
       }
     ],
     "mesures": [
@@ -2757,23 +2701,16 @@
     "id": "attal-ecologie",
     "candidat_id": "gabriel-attal",
     "theme_id": "ecologie",
-    "resume": "Création d'un ministère de l'Eau dès l'accession à l'Élysée, et propositions sur la géothermie et sur l'eau enrichies au cours de l'été 2026.",
-    "detail": "Selon son entourage, le candidat « n'a évidemment pas attendu ce tragique été » pour proposer ses mesures et a enrichi au cours de l'été 2026 ses annonces de l'année précédente, notamment sur la géothermie et sur l'eau. Il veut créer un ministère de l'Eau dès son accession à l'Élysée. Son programme publié fixe un rythme : tripler la baisse annuelle des émissions, de 1,8 % à 5 % par an jusqu'en 2030, pour tenir les engagements climatiques de la France. Il y soutient que « croissance et décarbonation ne s'opposent pas », en s'appuyant sur une baisse de 32 % des émissions territoriales depuis 1990 et sur un produit intérieur brut en hausse de 18 % entre 2010 et 2024 pour une intensité carbone en baisse de 36 %. Le reste de la page est un diagnostic chiffré plutôt qu'une liste de mesures.",
-    "citation": null,
+    "resume": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, avec le nucléaire et les renouvelables, et créer un ministère de l’Eau.",
+    "detail": "Les 500 réseaux d’eau les plus abîmés seraient réparés. Le prix de l’eau serait protégé pour les besoins du quotidien. Écoles et hôpitaux seraient adaptés au climat en cinq ans.",
+    "citation": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, grâce au nucléaire et aux renouvelables",
     "nature": "programme_officiel",
-    "indicateurs": [
-      {
-        "libelle": "Rythme annuel de baisse des émissions visé",
-        "valeur": 5,
-        "unite": "% par an",
-        "valeur_comparable": 5
-      }
-    ],
+    "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://attalpresident.fr/programme/dette-ecologique",
+        "url": "https://attalpresident.fr/programme/urgences/et-la-dette-climatique",
         "titre": "Dette écologique - Les chantiers capitaux de Gabriel Attal",
         "type": "programme-officiel",
         "date": "2026-10-11"
@@ -3394,9 +3331,9 @@
     "id": "attal-education",
     "candidat_id": "gabriel-attal",
     "theme_id": "education",
-    "resume": "Passer sous la barre des 20 élèves par classe en primaire tout en maintenant le « choc des savoirs », et augmenter de 200 euros par mois le salaire des professeurs, jusqu'à 500 euros net en fin de carrière.",
-    "detail": "Ancien ministre de l'Éducation, le candidat fait de l'école l'un de ses « chantiers capitaux » : le niveau scolaire « s'est dégradé » et l'école de la République doit « retrouver sa capacité à transmettre ». Sa priorité est de passer sous la barre des 20 élèves par classe en primaire, tout en maintenant le « choc des savoirs ». Il propose d'augmenter de 200 euros par mois le salaire des professeurs, jusqu'à 500 euros net en fin de carrière, et de garantir un même ministre de l'Éducation pendant les cinq ans du quinquennat. Au collège, il veut renforcer les exigences à l'entrée en sixième avec le rétablissement d'un certificat d'études, interdire les réseaux sociaux aux moins de 15 ans, raccourcir les journées d'école aux dépens des vacances, accorder davantage d'autonomie aux établissements et créer un conseil de discipline pour le primaire. Son programme publié rattache la mesure à un objectif de classement : revenir « à l'une des premières places » de l'enquête PISA en dix ans, la France étant passée de la 7e à la 20e place des nations occidentales en mathématiques en vingt-cinq ans. Il y présente la baisse démographique attendue - 1,7 million d'élèves en moins en dix ans - comme l'occasion de réduire les effectifs et de revaloriser les enseignants plutôt que de faire des économies. S'y ajoutent la restriction de l'accès aux réseaux sociaux pour les moins de 15 ans, la lutte contre le harcèlement et un volet santé mentale.",
-    "citation": null,
+    "resume": "Passer sous 20 élèves par classe en primaire en cinq ans, et augmenter les enseignants de 200 euros nets par mois, jusqu’à 500 euros en milieu de carrière.",
+    "detail": "Un examen aurait lieu en fin de CM2. Il faudrait le brevet pour entrer au lycée. Le redoublement et les groupes de niveau au collège reviendraient. Toutes les absences de professeurs seraient remplacées.",
+    "citation": "Moins de vingt élèves par classe en primaire d'ici cinq ans",
     "nature": "programme_officiel",
     "indicateurs": [
       {
@@ -3407,22 +3344,16 @@
       },
       {
         "libelle": "Revalorisation des enseignants, en euros par mois",
-        "valeur": "200 € par mois, jusqu'à 500 € en fin de carrière",
+        "valeur": "200 € par mois, jusqu’à 500 € en milieu de carrière",
         "unite": null,
         "valeur_comparable": 200
-      },
-      {
-        "libelle": "Baisse démographique attendue en dix ans",
-        "valeur": 1700000,
-        "unite": "élèves",
-        "valeur_comparable": null
       }
     ],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://attalpresident.fr/programme/education",
+        "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole",
         "titre": "Éducation - Les chantiers capitaux de Gabriel Attal",
         "type": "programme-officiel",
         "date": "2026-10-11"
@@ -3690,19 +3621,25 @@
     "id": "philippe-securite",
     "candidat_id": "edouard-philippe",
     "theme_id": "securite",
-    "resume": "Un chapitre « une France plus sûre » : peines planchers pour les infractions les plus graves, suppression du juge d'application des peines, « état d'urgence narco », levée de l'excuse de minorité et comparution immédiate des mineurs pour le narcotrafic.",
-    "detail": "Sur son site de campagne, le candidat décline la sûreté du pays autour de quatre axes : le rétablissement de l'autorité, la fermeté et l'efficacité de la Justice, l'éradication du narcotrafic, la reprise du contrôle des frontières et la massification de l'armée. Il défend sept mesures sur l'autorité, dont la mise en place de peines planchers pour les infractions les plus graves et la suppression du juge d'application des peines. Il souhaite instaurer des courtes peines « en s'inspirant des pays du Nord qui condamnent dès la première infraction à une peine courte et dissuasive plutôt que d'enfermer trop tard et trop longtemps », et renforcer la responsabilité des juges ainsi que l'autorité du garde des Sceaux sur le parquet. Sur le narcotrafic, il propose la levée de l'excuse de minorité, la comparution immédiate des mineurs, la création d'établissements de réinsertion et de soin, et un « état d'urgence narco » avec des moyens juridiques d'exception limités dans le temps et dans l'espace.",
-    "citation": "Il faut remettre de l'ordre chez nous, dans nos rues",
+    "resume": "Rétablir des peines minimales, punir de prison courte dès la première infraction et décréter un état d’urgence contre le narcotrafic.",
+    "detail": "Le juge qui aménage les peines serait supprimé. Pour le trafic de drogue, les mineurs pourraient être jugés aussitôt, et aussi sévèrement que des adultes. Ils auraient des établissements pour se soigner et se réinsérer.",
+    "citation": "une peine prononcée sera une peine exécutée",
     "nature": "programme_officiel",
     "indicateurs": [],
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-        "titre": "Pour une France plus sûre",
-        "type": "site-de-campagne",
-        "date": "2026-07-19"
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "titre": "Justice - Le programme",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      },
+      {
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "titre": "Sécurité - Le programme",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
       }
     ],
     "mesures": [
@@ -3802,9 +3739,9 @@
     "id": "philippe-defense",
     "candidat_id": "edouard-philippe",
     "theme_id": "defense",
-    "resume": "Massification de l'armée : augmentation du nombre de réservistes de 45 000 à 250 000, et grand plan munitions pour dépasser l'objectif de 100 000 obus par an et atteindre l'échelle des 700 000 produits par l'Allemagne.",
-    "detail": "Dans le volet « une France plus sûre » de son programme, le candidat estime que « la France doit se réarmer et donner à ses armées la masse qui leur manque pour défendre notre souveraineté et dissuader nos adversaires ». Cette massification doit selon lui passer par une augmentation du nombre de réservistes de 45 000 à 250 000, ainsi que par le lancement « d'un grand plan munitions pour dépasser l'objectif actuel de 100 000 obus par an et atteindre l'échelle des 700 000 produits par l'Allemagne ».",
-    "citation": "La France doit se réarmer et donner à ses armées la masse qui leur manque",
+    "resume": "Passer de 45 000 à 250 000 réservistes et produire beaucoup plus de munitions et de drones.",
+    "detail": "Une nouvelle loi fixerait les moyens des armées. Il veut dépasser 100 000 obus par an, pour atteindre les 700 000 que produit l’Allemagne.",
+    "citation": "porter le nombre de réservistes de 45 000 à 250 000",
     "nature": "programme_officiel",
     "indicateurs": [
       {
@@ -3824,10 +3761,10 @@
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-        "titre": "Pour une France plus sûre",
-        "type": "site-de-campagne",
-        "date": "2026-07-19"
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "titre": "Défense - Le programme",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
       }
     ],
     "mesures": [
@@ -3978,8 +3915,8 @@
     "candidat_id": "jerome-guedj",
     "theme_id": "retraites",
     "resume": "Suppression de l'âge légal au profit du seul nombre de trimestres travaillés, modulé selon la pénibilité par des négociations de branche.",
-    "detail": "Le candidat s'oppose au « principe d'un âge légal pivot » et défend un système qui reposerait sur le nombre de trimestres travaillés, « modulé avec la pénibilité ». La modulation serait fixée par des négociations de branche, métier par métier, plutôt que par une liste arrêtée au niveau national. Il ne propose donc ni retour à 62 ans ni report au-delà de 64, mais le remplacement du critère d'âge lui-même.",
-    "citation": "modulé avec la pénibilité",
+    "detail": "Le candidat s'oppose au « principe d'un âge légal pivot » et défend un système qui reposerait sur le nombre de trimestres travaillés, « modulé par la pénibilité ». La modulation serait fixée par des négociations de branche, métier par métier, plutôt que par une liste arrêtée au niveau national. Il ne propose donc ni retour à 62 ans ni report au-delà de 64, mais le remplacement du critère d'âge lui-même.",
+    "citation": "modulé par la pénibilité",
     "nature": "declaration_publique",
     "indicateurs": [
       {
@@ -4003,7 +3940,7 @@
         "date": "2026-10-09"
       }
     ],
-    "derniere_verification": "2026-10-10",
+    "derniere_verification": "2027-01-01",
     "programme_anterieur": null
   },
   {
@@ -4508,7 +4445,7 @@
         "date": "2026-12-29"
       },
       {
-        "url": "https://www.npolony.fr/vision",
+        "url": "https://www.npolony.fr/natacha-polony/ma-vision",
         "titre": "Ma vision pour la France - Natacha Polony 2027",
         "type": "site-de-campagne",
         "date": "2026-10-26"
@@ -4649,7 +4586,7 @@
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.npolony.fr/vision",
+        "url": "https://www.npolony.fr/natacha-polony/ma-vision",
         "titre": "Ma vision pour la France - Natacha Polony 2027",
         "type": "site-de-campagne",
         "date": "2026-10-26"
@@ -7890,7 +7827,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+            "url": "https://www.pcf.fr/posts/3R20SSYI0fqApF4OrcYVe4/fete-de-l-humanite-2026-discours-de-fabien-roussel",
             "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
             "type": "discours",
             "date": "2026-09-15"
@@ -7987,7 +7924,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+            "url": "https://www.pcf.fr/posts/3R20SSYI0fqApF4OrcYVe4/fete-de-l-humanite-2026-discours-de-fabien-roussel",
             "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
             "type": "discours",
             "date": "2026-09-15"
@@ -8000,7 +7937,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -8013,7 +7950,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -8026,7 +7963,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -8140,7 +8077,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -8181,7 +8118,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/ue_26_discours_fr",
+            "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
             "titre": "Université d’été 2026 - Discours de Fabien Roussel",
             "type": "discours",
             "date": "2026-08-26"
@@ -8242,7 +8179,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+            "url": "https://www.pcf.fr/posts/3R20SSYI0fqApF4OrcYVe4/fete-de-l-humanite-2026-discours-de-fabien-roussel",
             "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
             "type": "discours",
             "date": "2026-09-15"
@@ -8255,7 +8192,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+            "url": "https://www.pcf.fr/posts/3R20SSYI0fqApF4OrcYVe4/fete-de-l-humanite-2026-discours-de-fabien-roussel",
             "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
             "type": "discours",
             "date": "2026-09-15"
@@ -9336,12 +9273,6 @@
             "titre": "Projet de Bruno Retailleau, travail et famille",
             "type": "programme-officiel",
             "date": "2026-10-15"
-          },
-          {
-            "url": "https://www.avecretailleau.fr/projet/theme/travail",
-            "titre": "Projet de Bruno Retailleau, travail et famille",
-            "type": "programme-officiel",
-            "date": "2026-10-15"
           }
         ]
       },
@@ -9863,7 +9794,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise",
+            "url": "https://upr.fr/medias/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise",
             "titre": "François Asselineau invité de L.-A. Michelet sur TV Finance – 07/07/2026",
             "type": "site-de-parti",
             "date": "2026-07-07"
@@ -13089,7 +13020,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "url": "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
             "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
             "type": "site-de-parti",
             "date": "2026-10-26"
@@ -13102,7 +13033,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "url": "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
             "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
             "type": "site-de-parti",
             "date": "2026-10-26"
@@ -13115,7 +13046,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "url": "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
             "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
             "type": "site-de-parti",
             "date": "2026-10-26"
@@ -13128,7 +13059,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/",
+            "url": "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
             "titre": "Réponse de Selma Labib à Philippe Juvin, rapporteur général de la commission des Finances",
             "type": "site-de-parti",
             "date": "2026-10-26"
@@ -15369,7 +15300,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
             "titre": "François Asselineau invité sur TV Finance",
             "type": "site-de-parti",
             "date": "2026-11-30"
@@ -15611,7 +15542,7 @@
         "ancienne": false,
         "sources": [
           {
-            "url": "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
+            "url": "https://upr.fr/medias/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026",
             "titre": "François Asselineau invité sur TV Finance",
             "type": "site-de-parti",
             "date": "2026-11-30"
@@ -16074,7 +16005,7 @@
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.pcf.fr/ue_26_discours_fr",
+        "url": "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel",
         "titre": "Université d’été 2026 - Discours de Fabien Roussel",
         "type": "discours",
         "date": "2026-08-26"
@@ -16703,7 +16634,7 @@
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+        "url": "https://www.pcf.fr/posts/3R20SSYI0fqApF4OrcYVe4/fete-de-l-humanite-2026-discours-de-fabien-roussel",
         "titre": "Fête de l’Humanité 2026 - discours de Fabien ROUSSEL",
         "type": "discours",
         "date": "2026-09-15"
@@ -16723,12 +16654,6 @@
     "derniere_verification": "2027-01-01",
     "programme_anterieur": null,
     "sources": [
-      {
-        "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
-        "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",
-        "type": "article-de-presse",
-        "date": "2026-12-07"
-      },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
         "titre": "Présidentielle 2027 : ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer",

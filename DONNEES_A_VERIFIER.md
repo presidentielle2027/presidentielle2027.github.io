@@ -1451,3 +1451,16 @@ dans `data/pages-verifiees.json`.
   Réponse retirée, aucune phrase de sa part trouvée.
 - **Erwan Rohou** : le « Projet 2027 » est celui de son mouvement, présenté dans la
   rubrique de sa candidature. Gardé comme programme présidentiel, à confirmer par lui.
+
+## 16. Contrôle global : 1er janvier 2027
+
+- **Adresses** : 551 sources ouvertes une à une. 14 pages déplacées, corrigées.
+- **Édouard Philippe** : son ancien site de priorités renvoie vers son programme. Sécurité
+  et défense sont réécrites d'après les pages actuelles du programme.
+- **Gabriel Attal** : son programme a changé. Cinq fiches relues. Retirés, car absents des
+  pages actuelles : salaire médian de 3 300 euros, baisse des émissions de 5 % par an.
+- **Bruno Retailleau** : l'état d'urgence contre le narcotrafic venait d'Europe 1, page
+  fermée à la lecture automatique. Retiré en attendant une autre source.
+- **Non vérifiable par la machine** : les pages de melenchon2027.fr (protection contre les
+  robots, non contournée) et quatre articles de Ouest-France. À relire à la main, surtout
+  les réponses de Jean-Luc Mélenchon au questionnaire.

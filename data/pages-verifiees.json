@@ -51,15 +51,7 @@
     "candidat_id": "selma-labib",
     "nature": "discours"
   },
-  "https://npa-revolutionnaires.org/dans-le-lyon-bondy-blog-selma-labib-cest-nous-qui-produisons-tout-donc-cest-a-nous-de-decider-de-tout-dans-cette-societe/": {
-    "candidat_id": "selma-labib",
-    "nature": "propos"
-  },
-  "https://npa-revolutionnaires.org/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026/": {
-    "candidat_id": "selma-labib",
-    "nature": "discours"
-  },
-  "https://npa-revolutionnaires.org/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances/": {
+  "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances": {
     "candidat_id": "selma-labib",
     "nature": "texte-signe"
   },
@@ -115,14 +107,6 @@
     "candidat_id": "clara-egger",
     "nature": "programme-presidentiel"
   },
-  "https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise": {
-    "candidat_id": "francois-asselineau",
-    "nature": "propos"
-  },
-  "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026": {
-    "candidat_id": "francois-asselineau",
-    "nature": "propos"
-  },
   "https://upr.fr/actualites/francois-asselineau-invite-de-marc-tellenne-sur-karl-zero-01-01-2027": {
     "candidat_id": "francois-asselineau",
     "nature": "propos"
@@ -132,6 +116,10 @@
     "nature": "discours"
   },
   "https://upr.fr/analyses/francois-asselineau-face-a-couteaux-et-lours-sur-radio-courtoisie-23-10-2026": {
+    "candidat_id": "francois-asselineau",
+    "nature": "propos"
+  },
+  "https://upr.fr/medias/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise": {
     "candidat_id": "francois-asselineau",
     "nature": "propos"
   },
@@ -295,11 +283,11 @@
     "candidat_id": "nathalie-arthaud",
     "nature": "texte-signe"
   },
-  "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel": {
+  "https://www.pcf.fr/posts/3R20SSYI0fqApF4OrcYVe4/fete-de-l-humanite-2026-discours-de-fabien-roussel": {
     "candidat_id": "fabien-roussel",
     "nature": "discours"
   },
-  "https://www.pcf.fr/ue_26_discours_fr": {
+  "https://www.pcf.fr/posts/6yYM3u5UWiybJfZiAu4NUz/universite-d-ete-2026-discours-de-fabien-roussel": {
     "candidat_id": "fabien-roussel",
     "nature": "discours"
   },
@@ -319,7 +307,7 @@
     "candidat_id": "david-lisnard",
     "nature": "propos"
   },
-  "https://www.unenouvelleenergie.fr/le-modle-de-ltat-providence-est-mort-/": {
+  "https://www.unenouvelleenergie.fr/le-modele-de-letat-providence-est-mort/": {
     "candidat_id": "david-lisnard",
     "nature": "propos"
   },
