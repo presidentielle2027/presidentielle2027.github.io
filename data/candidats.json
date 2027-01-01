@@ -8117,7 +8117,14 @@
       }
     ],
     "derniere_verification": "2026-10-26",
-    "photo": null,
+    "photo": {
+      "fichier": "jean-francois-legendre.webp",
+      "auteur": "anousmaintenant.fr, recadrée",
+      "licence": "Reproduction autorisée avec citation de la source",
+      "licence_url": "https://www.anousmaintenant.fr/mentions-l%C3%A9gales",
+      "source_url": "https://www.anousmaintenant.fr/",
+      "description": "Portrait de Jean-François Legendre"
+    },
     "biographie": {
       "naissance": null,
       "formations": [],

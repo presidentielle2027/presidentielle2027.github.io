@@ -1178,9 +1178,13 @@ exprimées ainsi : le SMIC (brut contre net) et la revalorisation des enseignant
 (horizons différents).
 
 ### Portraits
-50 candidats sur 57 ont un portrait libre, avec son auteur et sa licence. Sept n'en
-ont aucun et gardent un monogramme : **Selma Labib, Mira Markovic, Jean-François
-Legendre, Joël Chevé, Christian Collovati, Didier Barbet, Philippe Petit**.
+51 candidats sur 57 ont un portrait réutilisable, avec son auteur et sa licence. Six
+n'en ont aucun et gardent un monogramme : **Selma Labib, Mira Markovic, Joël Chevé,
+Christian Collovati, Didier Barbet, Philippe Petit**.
+
+Portrait de Jean-François Legendre : ses mentions légales, lues le 2 janvier 2027,
+disent « Toute reproduction est autorisée sous réserve de citation de la source ». La
+phrase suit une mention des textes du manifeste : à retirer s'il le demande.
 
 Contrôle du 2 janvier 2027 : deux fichiers avaient été supprimés de Commons, faute
 d'autorisation (Sylvain Durif à la flûte, Olivier Becht en 2026). Les deux portraits
@@ -1189,7 +1193,7 @@ faite en octobre 2026 par un compte qui dit être Sylvain Durif et juge l'image
 mauvaise : à surveiller. Celui d'Augustin Billetdoux vient d'une vidéo de 2014 de la
 librairie Mollat sur son roman « Les Joueuses ».
 
-Recherche des 1er et 2 janvier 2027 pour les sept noms restants : Commons, Wikidata, Openverse,
+Recherche des 1er et 2 janvier 2027 pour les noms restants : Commons, Wikidata, Openverse,
 vidéos YouTube sous licence libre et site officiel. Leurs sites réservent leurs
 photos ou ne donnent aucune autorisation. Il faut donc leur accord écrit, ou
 qu'ils déposent une photo sur Commons. « À titre d'information » ou « droit de
