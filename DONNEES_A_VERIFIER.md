@@ -1461,6 +1461,8 @@ dans `data/pages-verifiees.json`.
   pages actuelles : salaire médian de 3 300 euros, baisse des émissions de 5 % par an.
 - **Bruno Retailleau** : l'état d'urgence contre le narcotrafic venait d'Europe 1, page
   fermée à la lecture automatique. Retiré en attendant une autre source.
-- **Non vérifiable par la machine** : les pages de melenchon2027.fr (protection contre les
-  robots, non contournée) et quatre articles de Ouest-France. À relire à la main, surtout
-  les réponses de Jean-Luc Mélenchon au questionnaire.
+- **Jean-Luc Mélenchon** : melenchon2027.fr refuse la lecture automatique, mais s'ouvre
+  dans un navigateur ordinaire. Relu ainsi le 1er janvier 2027 : toutes les citations y sont.
+  Retraites, ISF, SMIC et Parcoursup citent désormais son programme, et non plus l'accord
+  entre partis. Seul le droit du sol cite encore cet accord. À relire de la même façon.
+- **Non vérifiable par la machine** : les articles de Ouest-France.
