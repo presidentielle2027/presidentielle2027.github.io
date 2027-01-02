@@ -89,7 +89,7 @@
           "titre": "Ce qui sépare les candidats",
           "texte": [
             "Les salaires des enseignants. Philippe promet 20 % de plus sur le quinquennat, Polony au moins 20 %, Mélenchon environ 15 %, Glucksmann 10 à 25 % et Villepin au moins 10 %. Dupont-Aignan prévoit 15 % en quatre ans. Lisnard prévoit 20 % en cinq ans, avec plus de présence et d’évaluations. Le Pen prévoit 3 % par an. Attal ajouterait 200 euros par mois, et Retailleau 135 à 300 euros net selon la carrière.",
-            "La taille des classes. Mélenchon vise 19 élèves en moyenne et 160 000 recrutements. Roussel recruterait 90 000 enseignants, pour 2 à 4 élèves de moins par classe. Attal passerait sous 20 élèves en primaire.",
+            "La taille des classes. Mélenchon veut passer sous 19 élèves en moyenne. Roussel recruterait 90 000 enseignants, pour 2 à 4 élèves de moins par classe. Attal passerait sous 20 élèves en primaire.",
             "Les examens. Dupont-Aignan et Retailleau créeraient un examen d’entrée au collège, et Becht et Lisnard un examen de fin de primaire. Zemmour en placerait un à chaque étape et mettrait fin au collège unique.",
             "L’autonomie des écoles. Philippe laisserait les établissements choisir leurs horaires et leurs méthodes. Retailleau créerait mille écoles autonomes volontaires. Becht et Lisnard laisseraient les directions recruter leur équipe. Branco intégrerait les écoles privées au service public.",
             "Parcoursup. Faut-il conserver la plateforme ? Pour : {favorable:parcoursup}. Contre : {oppose:parcoursup}. Entre les deux : {nuance:parcoursup}.",
@@ -282,7 +282,7 @@
         {
           "titre": "Ce qui sépare les candidats",
           "texte": [
-            "La construction. Par an, Villepin vise 500 000 logements, Glucksmann 420 000, Dupont-Aignan 400 000 et Mélenchon 400 000 logements abordables. Roussel en promet 2 millions en cinq ans, Retailleau un million de plus en cinq ans, et Philippe 4 millions en dix ans.",
+            "La construction. Par an, Villepin vise 500 000 logements, Glucksmann 420 000, Dupont-Aignan 400 000 et Mélenchon 200 000 logements publics. Roussel en promet 2 millions en cinq ans, Retailleau un million de plus en cinq ans, et Philippe 4 millions en dix ans.",
             "Les loyers. Faut-il les encadrer là où ils sont très élevés ? Pour : {favorable:encadrement-loyers}. Contre : {oppose:encadrement-loyers}. Entre les deux : {nuance:encadrement-loyers}.",
             "Le logement social. Faut-il supprimer la part minimale imposée aux communes ? Pour : {favorable:quotas-hlm}. Contre : {oppose:quotas-hlm}. Entre les deux : {nuance:quotas-hlm}.",
             "Faut-il attribuer les logements sociaux en priorité aux Français ? Pour : {favorable:priorite-hlm}. Contre : {oppose:priorite-hlm}.",

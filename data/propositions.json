@@ -431,9 +431,15 @@
         "valeur_comparable": 62
       }
     ],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "titre": "L'Avenir en commun - Chapitre 1 : À chacun selon ses besoins",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
         "titre": "French presidential hopeful Mélenchon launches campaign by vowing lower retirement age",
@@ -1856,9 +1862,15 @@
     "citation": "Il faut augmenter les salaires, il faut augmenter le Smic",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "titre": "L'Avenir en commun - Chapitre 2 : Partager les richesses",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
         "titre": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
@@ -2538,9 +2550,15 @@
         "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "titre": "L'Avenir en commun - Chapitre 1 : Planification écologique",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.franceinfo.fr/elections/presidentielle/on-ne-decouvre-rien-les-candidats-a-la-presidentielle-ont-ils-adapte-leur-programme-apres-les-canicules-d-un-ete-apocalyptique_8174960.html",
         "titre": "« On ne découvre rien » : les candidats à la présidentielle ont-ils adapté leur programme après les canicules d'un été « apocalyptique » ?",
@@ -2943,9 +2961,15 @@
     "citation": "Nous devons donc modifier le traité qui fait l'Union européenne",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "titre": "L'Avenir en commun - Chapitre 1 : Se libérer du libéralisme en Europe",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
         "titre": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon",
@@ -3326,8 +3350,8 @@
     "id": "melenchon-education",
     "candidat_id": "jean-luc-melenchon",
     "theme_id": "education",
-    "resume": "Réduction du nombre d'élèves par classe jusqu'à 19 en moyenne, recrutement de 160 000 enseignants et revalorisation des grilles salariales d'environ 15 %, avec la gratuité des crèches publiques et de la cantine.",
-    "detail": "La source précise que l'Éducation occupe une place prépondérante dans son programme, « en cours d'actualisation pour 2027, mais dont les principales mesures existaient déjà pour la campagne de 2022 ». Le candidat défend l'objectif de faire de l'école un levier de réduction des inégalités. Il propose la réduction du nombre d'élèves par classe jusqu'à 19 en moyenne, le recrutement de 160 000 enseignants, une hausse du point d'indice et une revalorisation des grilles salariales d'environ 15 %. Parmi ses autres mesures : l'ouverture de 500 000 places de crèche en cinq ans et la gratuité des crèches publiques, la gratuité de la cantine avec 100 % de produits issus de l'agriculture biologique, la garantie de la variété des langues vivantes dès le CP, la fin des groupes de niveau au collège, l'extension de la scolarité obligatoire à 18 ans, la refondation de Parcoursup, la gratuité de l'enseignement supérieur, l'abrogation de la hausse des frais d'inscription pour les étudiants étrangers et un service public d'accompagnement du handicap.",
+    "resume": "Passer sous 19 élèves par classe, rendre l’école et l’université gratuites et supprimer Parcoursup.",
+    "detail": "Le programme veut faire mieux que la moyenne européenne de 19 élèves par classe, d’abord en maternelle et en éducation prioritaire. La cantine, les transports, les manuels et les fournitures seraient gratuits. La scolarité deviendrait obligatoire jusqu’à 18 ans. Les salaires rattraperaient le gel du point d’indice depuis 2010. Le candidat veut aussi ouvrir peu à peu 500 000 places pour les jeunes enfants et rendre gratuites les crèches publiques. En août 2026, Public Sénat citait encore 160 000 recrutements d’enseignants et une hausse des grilles de salaire d’environ 15 %, repris du projet de 2022. Ces deux chiffres ne figurent pas dans les chapitres du programme de 2027.",
     "citation": null,
     "nature": "programme_officiel",
     "indicateurs": [
@@ -3336,26 +3360,23 @@
         "valeur": 19,
         "unite": "élèves",
         "valeur_comparable": 19
-      },
-      {
-        "libelle": "Enseignants recrutés",
-        "valeur": 160000,
-        "unite": null,
-        "valeur_comparable": null
-      },
-      {
-        "libelle": "Revalorisation des enseignants, en pourcentage",
-        "valeur": 15,
-        "unite": "%",
-        "valeur_comparable": null
       }
     ],
-    "derniere_verification": "2027-01-01",
-    "programme_anterieur": {
-      "scrutin": "élection présidentielle",
-      "annee": 2022
-    },
+    "derniere_verification": "2027-01-02",
+    "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "titre": "L'Avenir en commun - Chapitre 2 : Élever le niveau d’éducation et de savoirs",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
+      {
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "titre": "L'Avenir en commun - Chapitre 3 : Entrer pleinement dans l’ère de l’émancipation des femmes",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-proposent-les-candidats-pour-lecole",
         "titre": "Présidentielle 2027 : que proposent les candidats pour l’école ?",
@@ -8979,7 +9000,7 @@
     "citation": "Réguler l’installation des médecins",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9022,14 +9043,20 @@
     "id": "melenchon-logement",
     "candidat_id": "jean-luc-melenchon",
     "theme_id": "logement",
-    "resume": "Construire 400 000 logements abordables par an et encadrer les loyers partout.",
-    "detail": "Les communes devraient compter 30 % de logements sociaux. Le candidat veut interdire les expulsions sans relogement, limiter à cinq le nombre de logements par propriétaire et isoler 700 000 logements par an.",
+    "resume": "Construire 200 000 logements publics par an et encadrer les loyers partout.",
+    "detail": "Le programme prévoit aussi 30 000 logements pour les jeunes pendant cinq ans. Les villes devraient compter 30 % de logements sociaux. Le candidat veut interdire les expulsions sans relogement public, limiter à cinq le nombre de logements transmis par héritage et isoler 700 000 logements par an. En novembre et décembre 2026, la presse rapportait un autre objectif : 400 000 logements abordables par an. Ce chiffre ne figure pas dans les chapitres du programme.",
     "citation": null,
-    "nature": "declaration_publique",
+    "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "titre": "L'Avenir en commun - Chapitre 3 : Une France sans déserts de droits",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
         "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
@@ -9093,7 +9120,7 @@
     "citation": "créer un héritage maximal de 12 millions d’euros",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9141,7 +9168,7 @@
     "citation": "Passer à une 6e République",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9246,7 +9273,7 @@
     "citation": "nous rétablirons enfin la police de proximité",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -9287,9 +9314,15 @@
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "titre": "L'Avenir en commun - Chapitre 2 : Une France indépendante au service de la paix",
+        "type": "programme-officiel",
+        "date": "2027-01-02"
+      },
       {
         "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
         "titre": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon",
@@ -16774,7 +16807,7 @@
     "citation": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
     "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {

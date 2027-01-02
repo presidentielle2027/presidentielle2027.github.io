@@ -5048,12 +5048,12 @@
     ],
     "precisions": [
       {
-        "libelle": "Son programme « L'Avenir en commun » compte 1 069 mesures et était annoncé disponible en librairie le 6 novembre ; les pages de chapitres du site de campagne n'étaient pas encore accessibles au 9 octobre 2026.",
+        "libelle": "Son programme « L'Avenir en commun » compte 1 069 mesures. Ses 23 chapitres se lisent en ligne sur le site de campagne.",
         "source": {
-          "url": "https://melenchon2027.fr/programme/decouvrir/",
-          "titre": "Découvrir le programme - L'Avenir en commun",
+          "url": "https://melenchon2027.fr/programme/livre",
+          "titre": "L'Avenir en commun - Table des matières",
           "type": "site-de-campagne",
-          "date": "2026-10-09"
+          "date": "2027-01-02"
         }
       },
       {
