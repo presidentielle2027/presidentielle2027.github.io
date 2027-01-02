@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-02",
+    "resume": "Relecture complète de cinq pages de programme signalées comme réécrites (republicains.fr, attalpresident.fr) : mesures inchangées, seuls des blocs annexes avaient changé.",
+    "fichiers": [
+      "data/propositions.json"
+    ],
+    "commit": "59cd78ca62"
+  },
+  {
+    "date": "2027-01-02",
     "resume": "Ajout de la liste des mesures de Jean-Luc Mélenchon. Correction de ses fiches éducation et logement d’après son programme.",
     "fichiers": [
       "data/mesures.json",
