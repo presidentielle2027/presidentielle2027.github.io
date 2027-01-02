@@ -291,7 +291,8 @@ function ResultatsQuestionnaire({
           <p className="max-w-2xl leading-relaxed text-encre-700 dark:text-encre-300">
             C’est une proximité sur {questionsRepondues}{' '}
             {pluriel(questionsRepondues, 'mesure', 'mesures')}, pas une consigne de vote. Quelques
-            points d’écart ne veulent rien dire, surtout quand peu de questions sont comparées.
+            points d’écart ne veulent rien dire, surtout quand peu de questions sont comparées. Le score est la
+            moyenne de vos accords avec le candidat. Un thème prioritaire compte double.
           </p>
         ) : (
           <p className="max-w-2xl leading-relaxed text-encre-700 dark:text-encre-300">
