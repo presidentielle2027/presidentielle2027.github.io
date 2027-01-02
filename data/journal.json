@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Questionnaire : six réponses vérifiées ajoutées pour Natacha Polony, tirées de ses entretiens et d’une tribune.",
+    "fichiers": [
+      "data/questions.json"
+    ],
+    "commit": "cd11f1e16a"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Questionnaire : neuf réponses vérifiées ajoutées pour Attal, Glucksmann, Polony et Villepin. Retraites : Attal et Villepin sont désormais classés de la même façon.",
     "fichiers": [
       "data/questions.json"
