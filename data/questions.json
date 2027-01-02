@@ -1569,6 +1569,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "nuance",
+        "extrait": "Il faut l’augmenter mais pas tout seul.",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=DiV3iFSSOUs&t=1360s",
+          "titre": "Entretien vidéo sur franceinfo (vers 23 min)",
+          "type": "interview",
+          "date": "2026-10-25"
+        }
       }
     ]
   },
@@ -1989,6 +2000,17 @@
           "type": "programme-officiel",
           "date": "2026-10-22"
         }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "retirer de la PPE3 tout ce qui favorise les ENR",
+        "source": {
+          "url": "https://www.lefigaro.fr/vox/politique/avec-la-guerre-iran-s-accrocher-a-la-ppe-3-confine-a-la-demence-20260312",
+          "titre": "Tribune signée avec trois autres personnes sur la politique de l’énergie",
+          "type": "article-de-presse",
+          "date": "2026-03-12"
+        }
       }
     ]
   },
@@ -2203,6 +2225,17 @@
           "type": "programme-officiel",
           "date": "2026-12-31"
         }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "Il y a une façon, de la part de la Commission européenne, de grignoter petit à petit le pouvoir des États sans véritable validation démocratique.",
+        "source": {
+          "url": "https://www.sudradio.fr/sud-radio/natacha-polony-ursula-von-der-leyen-grignotte-petit-a-petit-le-pouvoir-des-etats",
+          "titre": "Entretien de Natacha Polony sur Sud Radio",
+          "type": "article-de-presse",
+          "date": "2026-05-31"
+        }
       }
     ]
   },
@@ -2331,6 +2364,17 @@
           "titre": "Appel à la paix civile et sociale",
           "type": "site-de-campagne",
           "date": "2026-10-21"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "Ça n’est pas nécessaire parce que la question c’est de savoir comment on défend nos intérêts",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=pzSQgU4Cdwg&t=1420s",
+          "titre": "Entretien vidéo sur Tocsin (vers 24 min)",
+          "type": "interview",
+          "date": "2026-05-18"
         }
       }
     ]
@@ -2795,6 +2839,17 @@
           "titre": "La France qu’on veut - site de campagne de Teddy Riner",
           "type": "site-de-campagne",
           "date": "2027-01-01"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "nuance",
+        "extrait": "Non pas qu’il ne faille pas se réarmer, d’autant que notre industrie étant souveraine, ce sont des dépenses qui rapportent à l’État.",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=EsFHgaq8UJQ&t=160s",
+          "titre": "Vidéo de campagne : Europe, vers un nouveau printemps des peuples ?",
+          "type": "interview",
+          "date": "2026-10-20"
         }
       }
     ]
@@ -3618,6 +3673,17 @@
           "titre": "Intelligence artificielle : ce qu’il faut retenir du débat présidentiel sur l’IA",
           "type": "article-de-presse",
           "date": "2026-12-04"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "oppose",
+        "extrait": "Le concours à la suppression du nombre de fonctionnaires, ça a déjà été fait. L’idée de couper dans les services publics et de nous assurer un ruissellement, ça a déjà été fait.",
+        "source": {
+          "url": "https://www.youtube.com/watch?v=MfwvAK9-6pY&t=920s",
+          "titre": "Grand oral sur BFMTV (vers 15 min)",
+          "type": "interview",
+          "date": "2026-12-06"
         }
       }
     ]

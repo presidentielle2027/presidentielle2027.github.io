@@ -1535,3 +1535,13 @@ de position claire, personnelle et récente :
   35 heures (simple question ouverte), AME, cannabis, loyers.
 - Retraite à 62 ans : Attal passe de « opposé » à « nuancé ». Comme Villepin, il veut
   supprimer l'âge légal : les deux sont classés de la même façon.
+
+### Natacha Polony : entretiens vidéo, même jour
+
+Six réponses ajoutées, dont quatre tirées de la transcription automatique de YouTube (17 vidéos
+lues). La transcription peut contenir de petites erreurs : réécouter avant toute citation longue.
+Non lus, car YouTube a demandé une vérification anti-robot : Grand Jury du 1er novembre, LCI du
+30 novembre, BFMTV des 14 et 21 octobre, 13 novembre et 16 décembre, « Votre voix, votre vote » du 17 décembre,
+vidéo de candidature du 22 octobre. À chercher là : OTAN, retraites, 35 heures, ISF, régularisations.
+Justice des mineurs : elle veut rapprocher la peine du jugement, sans dire qu'un mineur doit être
+puni comme un adulte. Case laissée vide.
