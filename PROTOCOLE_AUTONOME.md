@@ -131,10 +131,12 @@ Seule la tâche locale peut le faire : elle a besoin de Chrome.
 
 1. Ouvrir `https://www.instagram.com/hugodecrypte/` dans Chrome, **sans se connecter**.
    Refuser les cookies optionnels et fermer la fenêtre de connexion.
-2. Relever les identifiants des publications (liens `/p/…/`) et lire la légende de
-   celles qui ne sont pas dans `veille/hugodecrypte.json` : `fetch('/p/<id>/')` depuis
-   la page, balise `og:title`. Une douzaine de pages par jour au plus, avec une pause
-   entre chacune. Ne garder que les légendes « Pour ou contre … » sur la présidentielle.
+2. **Regarder d'abord les couvertures** sur la page du compte, avec une capture d'écran :
+   ces carrousels portent en grand « POUR ou CONTRE » et sont parfois épinglés en haut.
+   Faire défiler jusqu'à la dernière publication notée dans `veille/hugodecrypte.json`.
+   Ne lire une légende (`fetch('/p/<id>/')` depuis la page, balise `og:title`) que si la
+   couverture laisse un doute : **trois lectures au plus par passage**. Le 2 janvier 2027,
+   Instagram a exigé une connexion après une douzaine de lectures d'affilée.
 3. Ouvrir chaque nouveau carrousel et lire toutes ses images : candidat, avis, phrase,
    et surtout **la source écrite en bas** (média, année).
 4. **Le carrousel est un index, jamais une source.** Retrouver la source d'origine de
