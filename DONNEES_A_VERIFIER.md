@@ -1517,3 +1517,21 @@ Onze autres articles lus. Restent sans deuxième source, donc hors des fiches :
   à comparer avec la neutralité défendue en août 2025.
 - Raphaël Glucksmann : financement des associations fixé pour cinq ans (16 novembre).
 - Jean-Luc Mélenchon : service public du recyclage des matériaux (28 septembre).
+
+## Questionnaire : réponses recherchées le 2 janvier 2027
+
+Neuf réponses ajoutées (Villepin 3, Glucksmann 3, Polony 2, Attal 1). Cases laissées vides, faute
+de position claire, personnelle et récente :
+
+- Natacha Polony : régularisations (« fin des régularisations massives » n'est écrit que pour
+  l'outre-mer), sortie de l'Union (elle refuse seulement de quitter l'euro), OTAN (citée par un
+  agrégateur, source vidéo non vérifiée), ISF (elle parle de très hauts patrimoines, pas d'ISF),
+  Smic, 35 heures, retraites.
+- Gabriel Attal : Smic (il parle des salaires au-dessus du Smic), cannabis (propos de 2020),
+  uniforme et loi SRU (annonces de 2024, comme ministre puis Premier ministre).
+- Raphaël Glucksmann : droit du sol, AME, aide à mourir, ISF, 35 heures, OTAN, budget de la
+  défense, DPE, uniforme.
+- Dominique de Villepin : aide à mourir (le programme ne parle que de soins palliatifs),
+  35 heures (simple question ouverte), AME, cannabis, loyers.
+- Retraite à 62 ans : Attal passe de « opposé » à « nuancé ». Comme Villepin, il veut
+  supprimer l'âge légal : les deux sont classés de la même façon.

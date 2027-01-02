@@ -150,13 +150,24 @@
       },
       {
         "candidat_id": "gabriel-attal",
-        "avis": "oppose",
-        "extrait": "Opposé à la suspension de la réforme de 2023, il souhaite que celle-ci reprenne son calendrier si les Français lui font confiance.",
+        "avis": "nuance",
+        "extrait": "Gabriel Attal propose de supprimer l’âge légal de départ et de ne conserver que la durée de cotisation",
         "source": {
-          "url": "https://attalpresident.fr/actualites/a-la-ref-gabriel-attal-grand-gagnant-du-premier-debat-de-la-presidentielle-2027",
-          "titre": "À la REF, premier débat de la présidentielle 2027",
-          "type": "site-de-campagne",
+          "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+          "titre": "Retraites : durée de cotisation sans âge légal",
+          "type": "programme-officiel",
           "date": "2026-08-27"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "il propose d’abroger l’âge légal de départ à 64 ans pour instaurer une retraite par points qui laisse à chacun le choix de son âge de départ",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/questions-frequentes.html",
+          "titre": "Questions fréquentes",
+          "type": "site-de-campagne",
+          "date": "2026-12-31"
         }
       }
     ]
@@ -759,6 +770,17 @@
         "source": {
           "url": "https://www.xn--lepeuplefranais2027-hyb.fr/",
           "titre": "Élection présidentielle 2027 - Christian Collovati",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "nuance",
+        "extrait": "l’adaptation de l’immigration étudiante aux besoins économiques et stratégiques de la Nation",
+        "source": {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "titre": "Les mesures du projet",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
@@ -1816,6 +1838,17 @@
           "type": "article-de-presse",
           "date": "2026-09-13"
         }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "favorable",
+        "extrait": "financer une infrastructure indispensable à notre économie, à notre indépendance et à notre décarbonation",
+        "source": {
+          "url": "https://www.npolony.fr/communiques",
+          "titre": "Communiqués : l’électricité est un bien stratégique",
+          "type": "site-de-campagne",
+          "date": "2026-10-27"
+        }
       }
     ]
   },
@@ -2030,6 +2063,17 @@
           "type": "article-de-presse",
           "date": "2026-10-08"
         }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "nuance",
+        "extrait": "Planifier et accélérer les petites retenues d’eau multi-usages, intégrées au paysage",
+        "source": {
+          "url": "https://attalpresident.fr/programme/urgences/et-la-dette-climatique",
+          "titre": "Et la dette climatique ?",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
@@ -2147,6 +2191,17 @@
           "titre": "Élection présidentielle 2027 - Christian Collovati",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "il n’y aura pas davantage de souveraineté européenne sans le maintien d’un faisceau de souverainetés nationales robustes et reliées les unes aux autres",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+          "titre": "Réussir à nouveau, chapitre 10",
+          "type": "programme-officiel",
+          "date": "2026-12-31"
         }
       }
     ]
@@ -2966,6 +3021,17 @@
           "type": "article-de-presse",
           "date": "2026-12-17"
         }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "nuance",
+        "extrait": "Raphaël Glucksmann propose par ailleurs d’organiser une convention citoyenne sur la politique française vis-à-vis des drogues, notamment sur la question de la légalisation du cannabis",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+          "titre": "Dealers, cannabis, consommateurs : que proposent les candidats ?",
+          "type": "article-de-presse",
+          "date": "2026-12-17"
+        }
       }
     ]
   },
@@ -3328,6 +3394,28 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "oppose",
+        "extrait": "Le quota de logements sociaux doit être relevé dans les zones où les tensions sont les plus fortes, et les sanctions doivent devenir réellement dissuasives",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/articles/protection-sociale.html",
+          "titre": "Protection sociale",
+          "type": "site-de-campagne",
+          "date": "2025-12-04"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "\"l’abolition de la loi SRU\". Soit \"un tri entre les Français qui ont de l’argent et ceux qui n’en ont pas\"",
+        "source": {
+          "url": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
+          "titre": "Logement, associations, jeunesse : ce qu’il faut retenir du débat présidentiel sur LCI",
+          "type": "article-de-presse",
+          "date": "2026-11-17"
+        }
       }
     ]
   },
@@ -3519,6 +3607,17 @@
           "titre": "La République courageuse — Projet France 2027",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "Il ne faut pas s’emparer de l’IA pour supprimer des postes de fonctionnaires",
+        "source": {
+          "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+          "titre": "Intelligence artificielle : ce qu’il faut retenir du débat présidentiel sur l’IA",
+          "type": "article-de-presse",
+          "date": "2026-12-04"
         }
       }
     ]
