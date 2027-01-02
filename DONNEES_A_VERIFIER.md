@@ -34,6 +34,14 @@ Question ajoutée d'après le carrousel « Pour ou contre » d'HugoDécrypte (23
   permanente le dit. **François Asselineau** : un entretien audio, sans texte.
 - **David Lisnard, Teddy Riner** : aucune prise de position selon le carrousel.
 
+### Carrousels d'HugoDécrypte non contrôlés (2 janvier 2027)
+Légendes lues le 2 janvier pour les publications des 1er et 2 janvier : aucun nouveau
+« Pour ou contre ». Instagram demande ensuite de se connecter : rien n'a été contourné.
+- Du 28 au 31 décembre 2026, légendes non lues : Dhnys5zAGdu, DhnkZMFg2wL, DhnULMPgIsw,
+  DhlTiBfgNxw, DhlHKLUgJEe, Dhk3O5eALbw, Dhkqp5pmtM1, DhiklDYAJ8t, DhhzZyYt_yB,
+  DhgE0tRAMpQ, DhftAFCgFEi.
+- Du 24 au 27 décembre 2026 : publications non affichées, donc non contrôlées.
+
 ### Veille du 1er janvier 2027
 - **Dominique de Villepin, adresses signalées à tort** : 68 adresses « apparues » sur
   lafrancehumaniste.fr renvoient une erreur 404. L'adresse du site est enregistrée
