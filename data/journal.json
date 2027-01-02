@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-02",
+    "resume": "Ajout des listes complètes de mesures de treize autres candidats.",
+    "fichiers": [
+      "data/mesures.json"
+    ],
+    "commit": "a3554fa068"
+  },
+  {
+    "date": "2027-01-02",
     "resume": "Ajout de la liste complète des mesures pour douze candidats qui ont publié un programme.",
     "fichiers": [
       "data/mesures.json"
