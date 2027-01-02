@@ -1553,4 +1553,13 @@ puni comme un adulte. Case laissée vide.
 - **Raphaël Glucksmann** : un seul document programme publié, sur le climat et l’énergie. Les autres parties sont annoncées.
 - **Joël Chevé** : seule la version résumée du projet a été lue.
 - **Éric Zemmour, Delphine Batho, Fabien Roussel** : leurs sites ne publient que des priorités ou des premières propositions.
+- **Juan Branco** : son site compte 845 mesures. Les mesures proches sont regroupées, et les réorganisations administratives sont résumées.
+- **Anasse Kazib, Teddy Riner** : premières mesures ou engagements généraux seulement. À compléter quand leur programme sortira.
+- **Natacha Polony** : programme complet et chiffré annoncé pour janvier 2027. À relever dès sa sortie.
+- **Manolo Mlekuz** : le livre blanc de Démocratie Ouverte, qu’il présente comme programme détaillé, n’est pas relevé mesure par mesure.
+- **Florian Philippot** : pas de liste. Le livret 2026-2027 présente les orientations des Patriotes, pas celles du candidat. Il ne cite pas sa candidature.
+- **Xavier Bertrand** : pas de liste. Les pages « programme » de son mouvement sont vides ou datent de 2021 à 2024.
+- **Mira Markovic** : pas de liste. Le programme du Parti animaliste date de 2022 et 2024.
+- **Marine Le Pen, François Asselineau, Augustin Billetdoux, Selma Labib** : aucun programme 2027 trouvé sur leur site le 2 janvier 2027.
+- **Sylvain Durif, Jean Lassalle, Gilles Platret, Didier Barbet, Philippe Petit** : aucun programme publié trouvé.
 - Ces listes reprennent ce que le candidat écrit. Elles ne disent pas si une mesure est possible ni combien elle coûte.
