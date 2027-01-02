@@ -2252,5 +2252,71 @@
     "articles": [],
     "note": "Page relue en entier : mesure des pouvoirs du maire (veto fermeture service public, urbanisme, logements sociaux, police) inchangée. Le changement détecté vient du bloc 'La mesure dans l'actualité', pas de la mesure. derniere_verification mise à jour au 2027-01-02.",
     "traite_le": "2027-01-02"
+  },
+  "statut-david-lisnard-2027-01-02": {
+    "genre": "statut",
+    "sujet": "david-lisnard",
+    "vu": "2027-01-02",
+    "etat": "ecarte",
+    "articles": [
+      {
+        "titre": "« Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre",
+        "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102",
+        "date": "2027-01-02",
+        "media": "Le Figaro"
+      }
+    ],
+    "note": "Ralliement de Daniel Fasquelle (LR) à David Lisnard : un soutien, pas un changement de statut. Lisnard est déjà candidat et l'article n'annonce aucun retrait de Bruno Retailleau. Article payant, seul le début a pu être lu.",
+    "traite_le": "2027-01-02"
+  },
+  "page-republicains-fr-9015aadc4c": {
+    "genre": "programme",
+    "sujet": "republicains.fr",
+    "vu": "2027-01-02",
+    "etat": "ecarte",
+    "detail": "Page réécrite : 4 passage(s) nouveau(x), 7 retiré(s). « Les pressions ne marchent pas avec moi, rien ne m’arrêtera » « Le JDD. Vous dites vouloir aller jusqu’au bout de cette campagne présidentielle. Même si un autre ca » « Bruno Retailleau : «Emmanuel Macron est l’otage des chantages mémoriels de l’Algérie» » https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/",
+    "articles": [],
+    "note": "Entretien relu en entier : texte et phrase citée inchangés. Seul le bloc « Découvrez aussi » a changé.",
+    "traite_le": "2027-01-02"
+  },
+  "page-republicains-fr-f958ef4b0d": {
+    "genre": "programme",
+    "sujet": "republicains.fr",
+    "vu": "2027-01-02",
+    "etat": "ecarte",
+    "detail": "Page réécrite : 6 passage(s) nouveau(x), 8 retiré(s). « Formation | TRAVAIL GAGNANT » « La formation « Travail gagnant », organisée le 23 janvier 2026, présente une vision ambitieuse de la » « Je serai la surprise de cette élection » https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/",
+    "articles": [],
+    "note": "Tribune relue en entier : texte et phrases citées inchangés. Seul le bloc « Découvrez aussi » a changé.",
+    "traite_le": "2027-01-02"
+  },
+  "page-avecretailleau-fr-a18c362119": {
+    "genre": "programme",
+    "sujet": "avecretailleau.fr",
+    "vu": "2027-01-02",
+    "etat": "ecarte",
+    "detail": "Page réécrite : 3 passage(s) nouveau(x), 3 retiré(s). « Les juges, garants de l'État de droit 33 % » « Le Parlement, représentant du peuple 7 % » « Le peuple, par référendum 60 % » https://www.avecretailleau.fr/projet/theme/institutions",
+    "articles": [],
+    "note": "Les 12 mesures et les phrases citées sont toujours là. Le changement signalé porte sur les résultats d'une consultation d'internautes, pas sur une mesure.",
+    "traite_le": "2027-01-02"
+  },
+  "page-avecretailleau-fr-3a50e85f03": {
+    "genre": "programme",
+    "sujet": "avecretailleau.fr",
+    "vu": "2027-01-02",
+    "etat": "ecarte",
+    "detail": "Page réécrite : 3 passage(s) nouveau(x), 3 retiré(s). « Face aux cyberattaques, faut-il d'abord protéger les données publiques ou renforcer la riposte ? » « Protéger nos systèmes contre les attaques » « Développer nos capacités de contre-attaque » https://www.avecretailleau.fr/projet/theme/l-ia",
+    "articles": [],
+    "note": "Les 15 mesures et la phrase citée sont toujours là. Le changement signalé porte sur une nouvelle consultation d'internautes, pas sur une mesure.",
+    "traite_le": "2027-01-02"
+  },
+  "page-lisnard-programme-ee5930f80e": {
+    "genre": "programme",
+    "sujet": "lisnard-programme",
+    "vu": "2027-01-02",
+    "etat": "ecarte",
+    "detail": "Page réécrite : 1 passage(s) nouveau(x), 1 retiré(s). « Prochains rendez-vous : Alençon, Paris 16e, Paris et Toulouse » https://www.unenouvelleenergie.fr/notre-programme/",
+    "articles": [],
+    "note": "Dates de réunions publiques, aucune mesure.",
+    "traite_le": "2027-01-02"
   }
 }
