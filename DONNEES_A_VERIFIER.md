@@ -1548,8 +1548,12 @@ puni comme un adulte. Case laissée vide.
 
 ## Listes complètes des mesures (2 janvier 2027)
 
-- **Jean-Luc Mélenchon** : pas de liste complète. Son site refuse la lecture automatique.
-  À relever si quelqu’un ouvre le programme dans un navigateur.
+- **Jean-Luc Mélenchon** : les 23 chapitres du programme ont été lus le 2 janvier 2027 dans un navigateur
+  ordinaire, car le site refuse la lecture automatique. Le programme annonce 1 069 mesures : celles qui
+  se répètent sont regroupées. Les plans thématiques publiés à part ne sont pas relevés.
+  Éducation : les 160 000 recrutements et la hausse de 15 % venaient du projet de 2022. Ils ne sont
+  plus dans le résumé. Logement : 200 000 logements publics par an dans le programme, 400 000 logements
+  abordables selon la presse de novembre et décembre 2026. Les deux sont gardés, avec leur date.
 - **Raphaël Glucksmann** : un seul document programme publié, sur le climat et l’énergie. Les autres parties sont annoncées.
 - **Joël Chevé** : seule la version résumée du projet a été lue.
 - **Éric Zemmour, Delphine Batho, Fabien Roussel** : leurs sites ne publient que des priorités ou des premières propositions.
