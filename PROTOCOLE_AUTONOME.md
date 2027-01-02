@@ -93,7 +93,8 @@ Elles influencent un résultat affiché au lecteur : la règle est plus stricte.
 
 - **Permis seul** : ajouter ou corriger la position d'un candidat sur une question
   existante, avec un extrait recopié mot pour mot et une source lue en entier.
-- **Interdit seul** : ajouter, retirer ou reformuler une question ; changer un
+- **Interdit seul** : ajouter une question (sauf depuis un carrousel d'HugoDécrypte,
+  voir plus bas), en retirer ou en reformuler une ; changer un
   seuil ou le calcul de `lib/test-calcul.ts`.
 - Un extrait qui demande une explication pour devenir « pour » ou « contre »
   n'est pas assez clair : ne rien écrire.
@@ -112,7 +113,7 @@ y est lu. Leurs résumés ne sont ni cités ni recopiés.
 | Piste | À faire |
 |---|---|
 | **Écart** sur une question | Relire les deux sources. La plus récente et la plus claire l'emporte. Question posée autrement : écarter, avec la raison. |
-| **Réponse manquante** | L'ajouter si la phrase est nette et de 2026 ou après. Un vote passé, une vidéo sans texte ou un texte de parti ne suffisent pas. |
+| **Réponse manquante** | L'ajouter si la phrase est nette et de 2026 ou après (exception : point 7 des carrousels, ci-dessous). Un vote passé, une vidéo sans texte ou un texte de parti ne suffisent pas. |
 | **Phrase disparue** de sa page | Chercher la nouvelle position du candidat, et remplacer la citation. Rien trouvé : consigner, ne pas retirer. |
 | **Position citée ailleurs**, changement de position | Vérifier la fiche du candidat, la compléter selon le §2, puis sa réponse au questionnaire. |
 | **Programme** ou **candidature** | Mêmes règles que pour la presse, §3. |
@@ -121,6 +122,40 @@ y est lu. Leurs résumés ne sont ni cités ni recopiés.
 
 Une « comparaison incomplète » veut dire qu'un site a changé de forme : le
 consigner, un humain adaptera `scripts/benchmark.ts`.
+
+### Les carrousels « Pour ou contre » d'HugoDécrypte
+
+HugoDécrypte publie sur Instagram des carrousels « Pour ou contre », un par sujet.
+L'utilisateur a demandé le 2 janvier 2027 que chacun enrichisse le site sans attendre.
+Seule la tâche locale peut le faire : elle a besoin de Chrome.
+
+1. Ouvrir `https://www.instagram.com/hugodecrypte/` dans Chrome, **sans se connecter**.
+   Refuser les cookies optionnels et fermer la fenêtre de connexion.
+2. Relever les identifiants des publications (liens `/p/…/`) et lire la légende de
+   celles qui ne sont pas dans `veille/hugodecrypte.json` : `fetch('/p/<id>/')` depuis
+   la page, balise `og:title`. Une douzaine de pages par jour au plus, avec une pause
+   entre chacune. Ne garder que les légendes « Pour ou contre … » sur la présidentielle.
+3. Ouvrir chaque nouveau carrousel et lire toutes ses images : candidat, avis, phrase,
+   et surtout **la source écrite en bas** (média, année).
+4. **Le carrousel est un index, jamais une source.** Retrouver la source d'origine de
+   chaque candidat, l'ouvrir, et n'écrire que ce qui y est lu. Ne recopier ni les textes
+   ni les images du carrousel. Chercher aussi les candidats qu'il ne cite pas.
+5. Question déjà posée ici : compléter ou corriger ses réponses. Question nouvelle :
+   l'ajouter si **au moins quatre** candidats ont une réponse vérifiée, avec un pour et
+   un contre : énoncé neutre (« Faut-il … ? »), contexte d'une ou deux phrases, thème
+   existant. Ajouter aussi sa ligne dans la synthèse du thème (`data/themes.json`, avec
+   `{favorable:id}`, `{oppose:id}`, `{nuance:id}`). Sinon, la consigner dans « Questions
+   proposées » avec les réponses déjà vérifiées.
+6. Ajouter la mesure et sa source sur la fiche du candidat quand elle y manque.
+7. Une réponse d'avant 2026 est admise à deux conditions : le candidat a répondu
+   **lui-même** à cette question précise, et rien de plus récent n'a été trouvé. Le site
+   affiche alors « Réponse de 2022 ». Un vote passé, un texte de parti ou la phrase d'un
+   autre élu ne suffisent toujours pas, même si le carrousel s'en contente.
+8. Noter la publication dans `veille/hugodecrypte.json` (date, sujet, suite donnée) et,
+   dans `DONNEES_A_VERIFIER.md`, chaque réponse du carrousel qui n'a pas pu être vérifiée.
+
+Chrome fermé, page refusée ou connexion exigée : ne rien contourner, le dire en première
+ligne du compte rendu, et réessayer le lendemain.
 
 ### Les pistes de PresiTracker2027
 

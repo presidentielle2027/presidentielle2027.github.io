@@ -11,6 +11,29 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Vote à 16 ans : réponses non vérifiées (2 janvier 2027)
+Question ajoutée d'après le carrousel « Pour ou contre » d'HugoDécrypte (23 décembre
+2026), qui a servi d'index. Huit réponses ont été lues dans leur source d'origine. Restent :
+- **Bruno Retailleau** (« contre » dans le carrousel) : il a voté contre au Sénat le 9
+  décembre 2021 (scrutin n° 65, groupe LR : 146 contre, dont lui). Un vote passé n'est
+  pas une réponse. À compléter s'il en parle pendant la campagne.
+- **Gabriel Attal** (« mitigé ») : RTL, 2019, sans texte trouvé. Un entretien à LCI du 26
+  mars 2019 est transcrit sur vie-publique.fr, qui demande un contrôle anti-robot :
+  page non lue.
+- **Marine Le Pen** (« mitigée ») : France Inter, 2022, en vidéo seulement. La phrase de
+  Jordan Bardella ne vaut pas pour elle.
+- **Natacha Polony** (« mitigée ») : SQOOL TV et BFMTV, 2026, sans texte à relire.
+- **Nicolas Dupont-Aignan** (« contre ») : vidéo de Brut, 2022, introuvable.
+- **Raphaël Glucksmann** : franceinfo (2 décembre 2026) écrit que la mesure est dans son
+  programme. Le projet de Place publique, lui, la limite aux élections locales. Son
+  programme complet est attendu en janvier : revoir alors le « pour ».
+- **Fabien Roussel** : « pourquoi pas » en décembre 2026, classé en position
+  intermédiaire (« pour » dans le carrousel). Il répondait non en mars 2022.
+- **Delphine Batho** : aurait cosigné une proposition de loi en 2020 ; le site de
+  l'Assemblée était en maintenance. **Anasse Kazib** : seul un texte de Révolution
+  permanente le dit. **François Asselineau** : un entretien audio, sans texte.
+- **David Lisnard, Teddy Riner** : aucune prise de position selon le carrousel.
+
 ### Veille du 1er janvier 2027
 - **Dominique de Villepin, adresses signalées à tort** : 68 adresses « apparues » sur
   lafrancehumaniste.fr renvoient une erreur 404. L'adresse du site est enregistrée

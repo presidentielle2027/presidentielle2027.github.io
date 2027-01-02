@@ -3157,7 +3157,7 @@
     "citation": "un article 11bis [de la Constitution] qui permet aux Français de s'exprimer à intervalles réguliers par votation",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -3197,6 +3197,19 @@
             "titre": "Ce qu’il faut retenir de l’interview d’Édouard Philippe sur CNews",
             "type": "article-de-presse",
             "date": "2025-03-18"
+          }
+        ]
+      },
+      {
+        "resume": "Il est contre le droit de vote à 16 ans.",
+        "citation": "Je ne suis pas favorable à passer de 18 à 16 ans l'âge du droit de vote",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-2027-je-ne-suis-pas-favorable-a-passer-de-18-a-16-ans-l-age-du-droit-de-vote-affirme-edouard-philippe-candidat-horizons_VN-202612150841.html",
+            "titre": "Présidentielle 2027 : « Je ne suis pas favorable à passer de 18 à 16 ans l'âge du droit de vote », affirme Édouard Philippe",
+            "type": "interview",
+            "date": "2026-12-15"
           }
         ]
       }
@@ -10278,11 +10291,11 @@
     "candidat_id": "raphael-glucksmann",
     "theme_id": "institutions",
     "resume": "Instaurer la proportionnelle pour les législatives, puis dissoudre l'Assemblée nationale.",
-    "detail": "La réforme serait votée « avant toute élection législative ». Elle suppose l'accord du Parlement. Le candidat a aussi intégré à son projet le droit de vote à 16 ans.",
+    "detail": "La réforme serait votée « avant toute élection législative ». Elle suppose l'accord du Parlement.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -10355,6 +10368,19 @@
             "titre": "Narcotrafic : Raphaël Glucksmann défend une politique « sans naïveté aucune » sur la sécurité",
             "type": "article-de-presse",
             "date": "2025-11-19"
+          }
+        ]
+      },
+      {
+        "resume": "Le droit de vote serait ouvert dès 16 ans.",
+        "citation": "C'est le cas de Raphaël Glucksmann",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html",
+            "titre": "Droit de vote à 16 ans : qu'en pensent les jeunes ?",
+            "type": "article-de-presse",
+            "date": "2026-12-02"
           }
         ]
       }
@@ -17124,7 +17150,7 @@
     "citation": "50 % d'ouvriers, d'employés aux élections législatives",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2027-01-01",
+    "derniere_verification": "2027-01-02",
     "programme_anterieur": null,
     "sources": [
       {
@@ -17134,7 +17160,34 @@
         "date": "2026-09-15"
       }
     ],
-    "mesures": []
+    "mesures": [
+      {
+        "resume": "Il n’exclut pas le droit de vote à 16 ans, mais garderait la majorité à 18 ans.",
+        "citation": "Que l'on puisse voter à 16 ans, pourquoi pas",
+        "ancienne": false,
+        "sources": [
+          {
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-droit-de-vote-a-16-ans-que-l-on-puisse-voter-a-16-ans-pourquoi-pas-mais-que-l-on-puisse-baisser-la-majorite-a-16-ans-ca-me-gene-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200206.html",
+            "titre": "Droit de vote à 16 ans : « Que l'on puisse voter à 16 ans, pourquoi pas », affirme Fabien Roussel",
+            "type": "interview",
+            "date": "2026-12-20"
+          }
+        ]
+      },
+      {
+        "resume": "En mars 2022, il était contre le droit de vote à 16 ans.",
+        "citation": "Êtes-vous favorable au droit de vote dès 16 ans ? ❌ Non",
+        "ancienne": true,
+        "sources": [
+          {
+            "url": "https://www.radiofrance.fr/franceinter/presidentielle-2022-voici-les-reponses-de-fabien-roussel-aux-questions-sur-la-jeunesse-5104810",
+            "titre": "Présidentielle 2022 : voici les réponses de Fabien Roussel aux 100 questions sur la jeunesse",
+            "type": "interview",
+            "date": "2022-03-31"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "zemmour-institutions",

@@ -9,9 +9,12 @@ import type { PositionQuestion } from '@/lib/schemas';
 export default function ExtraitPosition({ position }: { position: PositionQuestion }) {
   const presse = position.source.type === 'article-de-presse';
   const media = new URL(position.source.url).hostname.replace(/^www\./, '');
+  // Une réponse d'avant la campagne est datée en toutes lettres.
+  const annee = position.source.date.slice(0, 4);
   return (
     <div className="space-y-1.5">
       <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+        {annee < '2026' && <strong className="font-semibold">Réponse de {annee}. </strong>}
         {presse && <>D’après {media} : </>}« {position.extrait} »
       </p>
       <LienSource source={position.source} />

@@ -3796,6 +3796,102 @@
     ]
   },
   {
+    "id": "vote-16-ans",
+    "theme_id": "institutions",
+    "intitule": "Faut-il donner le droit de vote dès 16 ans ?",
+    "contexte": "L’âge pour voter est de 18 ans. En décembre 2021, le Sénat a rejeté une proposition de loi qui l’abaissait à 16 ans.",
+    "positions": [
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "Abaisser le droit de vote à 16 ans pour créer un temps d’apprentissage civique",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+          "titre": "La démocratie de consentement — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Donner le droit de vote à 16 ans",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+          "titre": "L'Avenir en commun - Chapitre 1 : Le pouvoir au peuple",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "favorable",
+        "extrait": "Êtes-vous favorable au droit de vote dès 16 ans ? ✅ Oui",
+        "source": {
+          "url": "https://www.radiofrance.fr/franceinter/presidentielle-2022-voici-les-reponses-de-nathalie-arthaud-aux-questions-sur-la-jeunesse-3199613",
+          "titre": "Présidentielle 2022 : voici les réponses de Nathalie Arthaud aux 100 questions sur la jeunesse",
+          "type": "interview",
+          "date": "2022-04-06"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "Le droit de vote à 16 ans, plusieurs candidats l'ont intégré dans leur programme. C'est le cas de Raphaël Glucksmann",
+        "source": {
+          "url": "https://www.franceinfo.fr/politique/droit-de-vote-a-16-ans-qu-en-pensent-les-jeunes_8311749.html",
+          "titre": "Droit de vote à 16 ans : qu'en pensent les jeunes ?",
+          "type": "article-de-presse",
+          "date": "2026-12-02"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "nuance",
+        "extrait": "Que l'on puisse voter à 16 ans, pourquoi pas, mais que l'on puisse baisser la majorité à 16 ans, ça me gêne",
+        "source": {
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-droit-de-vote-a-16-ans-que-l-on-puisse-voter-a-16-ans-pourquoi-pas-mais-que-l-on-puisse-baisser-la-majorite-a-16-ans-ca-me-gene-affirme-fabien-roussel-candidat-a-l-election-presidentielle-et-secretaire-national-du-pcf_VN-202612200206.html",
+          "titre": "Droit de vote à 16 ans : « Que l'on puisse voter à 16 ans, pourquoi pas », affirme Fabien Roussel",
+          "type": "interview",
+          "date": "2026-12-20"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Je ne suis pas favorable à passer de 18 à 16 ans l'âge du droit de vote",
+        "source": {
+          "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-presidentielle-2027-je-ne-suis-pas-favorable-a-passer-de-18-a-16-ans-l-age-du-droit-de-vote-affirme-edouard-philippe-candidat-horizons_VN-202612150841.html",
+          "titre": "Présidentielle 2027 : « Je ne suis pas favorable à passer de 18 à 16 ans l'âge du droit de vote », affirme Édouard Philippe",
+          "type": "interview",
+          "date": "2026-12-15"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "oppose",
+        "extrait": "Êtes-vous favorable au droit de vote dès 16 ans ? ❌ Non",
+        "source": {
+          "url": "https://www.radiofrance.fr/franceinter/presidentielle-2022-voici-les-reponses-d-eric-zemmour-aux-questions-sur-la-jeunesse-8882823",
+          "titre": "Présidentielle 2022 : voici les réponses d'Éric Zemmour aux 100 questions sur la jeunesse",
+          "type": "interview",
+          "date": "2022-02-22"
+        }
+      },
+      {
+        "candidat_id": "jean-lassalle",
+        "avis": "oppose",
+        "extrait": "Êtes-vous favorable au droit de vote dès 16 ans ? ❌ Non",
+        "source": {
+          "url": "https://www.radiofrance.fr/franceinter/presidentielle-2022-voici-les-reponses-de-jean-lassalle-aux-questions-sur-la-jeunesse-4926854",
+          "titre": "Présidentielle 2022 : voici les réponses de Jean Lassalle aux 100 questions sur la jeunesse",
+          "type": "interview",
+          "date": "2022-04-05"
+        }
+      }
+    ]
+  },
+  {
     "id": "uniforme",
     "theme_id": "education",
     "intitule": "Faut-il rendre l’uniforme obligatoire à l’école ?",

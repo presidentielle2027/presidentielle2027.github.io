@@ -245,6 +245,7 @@
           "titre": "Ce qui sépare les candidats",
           "texte": [
             "Changer de République. Faut-il passer à une VIe République ? Pour : {favorable:sixieme-republique}. Contre : {oppose:sixieme-republique}. Entre les deux : {nuance:sixieme-republique}.",
+            "Le vote à 16 ans. Faut-il ouvrir le droit de vote dès 16 ans ? Pour : {favorable:vote-16-ans}. Contre : {oppose:vote-16-ans}. Entre les deux : {nuance:vote-16-ans}.",
             "Le référendum à la demande des citoyens. Il faudrait 500 000 signatures pour Polony, 700 000 pour Egger et 2 millions pour Le Pen. Asselineau, Becht, Branco, Dupont-Aignan, Lalanne, Legendre, Lisnard, Mélenchon, Philippot, Rohou et Villepin y sont aussi favorables. Attal et Philippe organiseraient des consultations chaque année.",
             "Le mandat du président. Le Pen et Lisnard reviendraient à sept ans, renouvelables une fois pour Lisnard. Bertrand le limiterait à un seul mandat.",
             "Les régions. Asselineau, Branco et Dupont-Aignan les supprimeraient. Lisnard les réunirait avec les départements en une cinquantaine de provinces.",

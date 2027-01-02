@@ -59,6 +59,7 @@
   "parcoursup": { "question": "parcoursup", "sens": -1 },
   "legalisation-du-cannabis": { "question": "cannabis", "sens": 1 },
   "majorite-penale-a-16-ans": { "question": "justice-mineurs", "sens": 1 },
+  "droit-de-vote-a-16-ans": { "question": "vote-16-ans", "sens": 1 },
   "encadrement-des-loyers": { "question": "encadrement-loyers", "sens": 1 },
   "passoires-thermiques": { "question": "logements-energivores", "sens": -1 },
   "priorite-nationale": { "question": "priorite-hlm", "sens": 1 },
