@@ -478,10 +478,10 @@
   "vu": "2026-12-29"
  },
  "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit": {
-  "hachage": "61f425a3af",
+  "hachage": "694f732cfb",
   "vu": "2027-01-02",
-  "blocs": "3865832ab0",
-  "anciens": "139744e35c"
+  "blocs": "139744e35c",
+  "anciens": "3865832ab0"
  },
  "https://generationecologie.fr/a-propos/generation-ecologie/notre-projet": {
   "hachage": "decouvert",
@@ -1192,16 +1192,16 @@
   "vu": "2026-11-05"
  },
  "https://republicains.fr/actualites/2026/05/02/priorite-travail-france-35h-salaires-retraites/": {
-  "hachage": "3d5ed5e796",
+  "hachage": "70f3ed8cf4",
   "vu": "2027-01-02",
-  "blocs": "d4213a4871256d4d7068147e10a3436588b06f100be4bad2bfed48e451e9e60c557538c104b3de13c805f58663e36691694bf1257a9f4c2a03b76ff981ce9724a3e1ae88ad18c3437f0c630389c83f17c2aef868f3d42ecdfa9f1cfdf1660217d5b3fb04386dec6f928b84084cc14d05c3219520b2495e9d3d8235918ef873b7dcc8",
-  "anciens": "fa601fa85319a8759707c304d91ffe65af79889ddcfbef0056ba64e2162ca2c32e22cb5731892e73068a6ce8a6359fb51212719e82e70c17154f33fe6080fd7667ba36e778231400584abd027fd872618ad31e588b22cd8f772a5872ba1f68c2da28b5363887e4e69f"
+  "blocs": "d4213a4871256d4d7068147e10a3436588b06f100be4bad2bfed48e451e9e60c557538c104b3de13c805f58663e36691694bf1257a9f4c2a03b76ff981ce9724a3e1ae88ad18c3437f0c630389c83f17c2aef868f3d42ecdfa9f22cd8f772a5872ba1f68dcfbef0056ba64e2162c8a836f9116c0be1a8e93f873b7dcc8",
+  "anciens": "1cfdf1660217d5b3fb04386dec6f928b84084cc14d05c3219520b2495e9d3d8235918efa601fa85319a8759707c304d91ffe65af79889da2c32e22cb5731892e73068a6ce8a6359fb51212719e82e70c17154f33fe6080fd7667ba36e778231400584abd027fd872618ad31e588bc2da28b5363887e4e69f"
  },
  "https://republicains.fr/actualites/2026/09/16/produire-en-france-la-meilleure-des-solutions-ecologiques/": {
-  "hachage": "5d9ed80d34",
+  "hachage": "9270cdf36b",
   "vu": "2027-01-02",
-  "blocs": "90a9f14c3b38f8e27372cada6fa39f8f4cb1c76e939adff3dc25a2d1fff2d7ffcafc1d09a2965d404821259add0d54de5bcf4e0749cae2a913cc206f7af10bf3ab29fc44d2bc31d6093f36b0f7e563edc2aef868f3d42ecdfa9f22cd8f772a5872ba1f681400584abdd3f095a5c77b9e5d5f786080fd7667ba36e77823f873b7dcc8",
-  "anciens": "18ecb9a26a837d0a151fc304d91ffe65af79889d884c32eccab2ccdb2da3027fd872618ad31e588b20b2495e9d3d8235918e"
+  "blocs": "90a9f14c3b38f8e27372cada6fa39f8f4cb1c76e939adff3dc25a2d1fff2d7ffcafc1d09a2965d404821259add0d54de5bcf4e0749cae2a913cc206f7af10bf3ab29fc44d2bc31d6093f36b0f7e563edc2aef868f3d42ecdfa9f359fb51212719e82e70c17154f33fe3a8787e6008897a964af20b2495e9d3d8235918ef873b7dcc8",
+  "anciens": "22cd8f772a5872ba1f681400584abdd3f095a5c77b9e5d5f786080fd7667ba36e7782318ecb9a26a837d0a151fc304d91ffe65af79889d884c32eccab2ccdb2da3027fd872618ad31e588b"
  },
  "https://republicains.fr/nos-propositions": {
   "hachage": "decouvert",
@@ -1360,10 +1360,10 @@
   "vu": "2026-12-06"
  },
  "https://www.anousmaintenant.fr/": {
-  "hachage": "77b087046f",
+  "hachage": "e44a7d6fcc",
   "vu": "2027-01-02",
-  "blocs": "f915500bb88df9c0aa6e1b7b95d9b31a6b36794432c4f700d42352e1c8c163a8bbb9bdb25326eaba201ec71539c34491458a005dff4c4cb28fc4a12180bcfec1abfc175f57e416776e798f19bd746f1cc906ebbfb80f12cb195589de7cb0f47ba43d8f51fbe245a6c7875c40a35d4e03d5b1199caa95f0667a882e3c01a1dac609ec6eb53dc1d223d7939b79d6b22fec79a99a4d8b6d7324eab47254c92f2767464cc7b74189cd82e77d",
-  "anciens": ""
+  "blocs": "f915500bb88df9c0aa6e1b7b95d9b31a6b36794432c4f700d42352e1c8c163a8bbb9bdb25326eaba201ec71539c34491458a005dff4c4cb28fc4a12180bcfec1abfc175f57e416776e798f19bd746f1cc906ebbfb80f12cb195589de7cb0f47ba43d8f51fbe245a6c7875c40a35d4e03d5b1199caa95f0667a882e3c01a1dac609ec6eb53dc1d223d7939b79d6b22fec79a99a4d8b6d7324eab47254c92f2767464cc7b741",
+  "anciens": "89cd82e77d"
  },
  "https://www.avecretailleau.fr/presse/communiques/la-dissuasion-nucleaire-francaise-ne-se-partage-pas": {
   "hachage": "a6fabe589d",
