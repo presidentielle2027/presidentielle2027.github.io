@@ -1,6 +1,14 @@
 [
   {
     "date": "2027-01-01",
+    "resume": "Questionnaire : neuf réponses vérifiées ajoutées pour Attal, Glucksmann, Polony et Villepin. Retraites : Attal et Villepin sont désormais classés de la même façon.",
+    "fichiers": [
+      "data/questions.json"
+    ],
+    "commit": "30ddde7814"
+  },
+  {
+    "date": "2027-01-01",
     "resume": "Nouvelles mesures vérifiées pour Attal, Glucksmann, Mélenchon, Polony et Villepin.",
     "fichiers": [
       "data/propositions.json"
