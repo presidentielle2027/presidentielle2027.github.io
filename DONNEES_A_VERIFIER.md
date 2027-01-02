@@ -15,7 +15,7 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 Question ajoutée d'après le carrousel « Pour ou contre » d'HugoDécrypte (23 décembre
 2026), qui a servi d'index. Huit réponses ont été lues dans leur source d'origine. Restent :
 - **Bruno Retailleau** (« contre » dans le carrousel) : il a voté contre au Sénat le 9
-  décembre 2021 (scrutin n° 65, groupe LR : 146 contre, dont lui). Un vote passé n'est
+  décembre 2021 (scrutin n° 65, groupe LR : 145 contre, dont lui). Un vote passé n'est
   pas une réponse. À compléter s'il en parle pendant la campagne.
 - **Gabriel Attal** (« mitigé ») : RTL, 2019, sans texte trouvé. Un entretien à LCI du 26
   mars 2019 est transcrit sur vie-publique.fr, qui demande un contrôle anti-robot :
