@@ -6,6 +6,7 @@ import {
   Partis,
   Propositions,
   Journal,
+  ListesMesures,
   Questions,
   Themes,
   Videos,
@@ -14,6 +15,7 @@ import {
   type DocumentProgramme,
   type EtapeCalendrier,
   type EntreeJournal,
+  type ListeMesures,
   type Parti,
   type Proposition,
   toutesLesSources,
@@ -25,6 +27,7 @@ import calendrierJson from '../data/calendrier.json';
 import candidatsJson from '../data/candidats.json';
 import documentsJson from '../data/documents.json';
 import journalJson from '../data/journal.json';
+import mesuresJson from '../data/mesures.json';
 import partisJson from '../data/partis.json';
 import propositionsJson from '../data/propositions.json';
 import questionsJson from '../data/questions.json';
@@ -109,6 +112,12 @@ export const journal: EntreeJournal[] = valider(Journal, journalJson, 'journal.j
 
 export const questions: Question[] = valider(Questions, questionsJson, 'questions.json');
 
+/** Toutes les mesures des programmes publiés, une liste par candidat. */
+export const listesMesures: ListeMesures[] = valider(ListesMesures, mesuresJson, 'mesures.json');
+
+export const getListeMesures = (id: string): ListeMesures | undefined =>
+  listesMesures.find((l) => l.candidat_id === id);
+
 /** Entretiens filmés, du plus récent au plus ancien. */
 export const videos: Video[] = valider(Videos, videosJson, 'videos.json').sort(
   (a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id),
@@ -131,10 +140,17 @@ function verifierIntegrite(): void {
   doublons(candidats.map((c) => c.id), 'candidats.json');
   doublons(themes.map((t) => t.id), 'themes.json');
   doublons(propositions.map((p) => p.id), 'propositions.json');
+  doublons(listesMesures.map((l) => l.candidat_id), 'mesures.json');
 
   const idsPartis = new Set(partis.map((p) => p.id));
   const idsCandidats = new Set(candidats.map((c) => c.id));
   const idsThemes = new Set(themes.map((t) => t.id));
+
+  for (const l of listesMesures) {
+    if (!idsCandidats.has(l.candidat_id)) {
+      erreurs.push(`mesures.json : candidat inconnu « ${l.candidat_id} »`);
+    }
+  }
 
   for (const c of candidats) {
     if (c.parti_id !== null && !idsPartis.has(c.parti_id)) {

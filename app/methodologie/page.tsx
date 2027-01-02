@@ -94,6 +94,9 @@ export default function PageMethodologie() {
           Nous écartons les agrégateurs de programmes, les autres comparateurs et les documents de campagnes passées. Un texte publié par un parti seul n’est pas une mesure de son candidat. Une page hébergée par un parti sert de source seulement si le candidat y parle, la signe ou y présente son programme présidentiel.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
+          Quand un candidat a publié un programme, sa fiche mène à la liste de toutes les mesures que nous y avons relevées, chacune résumée en une phrase avec un lien vers son texte. Le nombre de mesures dépend de la longueur du programme. Il ne dit rien de sa qualité.
+        </p>
+        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Pour repérer des sources à lire, nous avons aussi consulté trois bases.{' '}
           <a href="https://www.data.gouv.fr/datasets/presidentielle-2027-candidatures-programmes-mesure-par-mesure-et-sondages-presitracker2027" target="_blank" rel="noopener noreferrer" className="lien">PresiTracker2027</a>{' '}
           (Licence Ouverte 2.0, données du 1er janvier 2027) a servi pour les douze thèmes. Nous suivons aussi ses nouveautés trois fois par jour : elles nous indiquent quoi lire.{' '}

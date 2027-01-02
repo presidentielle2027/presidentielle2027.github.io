@@ -22,6 +22,7 @@ import {
   candidats,
   documentsDuCandidat,
   getCandidat,
+  getListeMesures,
   getParti,
   propositionsDuCandidat,
   themes,
@@ -55,6 +56,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
   const couverts = themes.filter((t) => propositionsDuCandidat(candidat.id, t.id).length > 0);
   const docs = documentsDuCandidat(candidat.id);
   const entretiens = videosDuCandidat(candidat.id);
+  const liste = getListeMesures(candidat.id);
   // La fiche et ses positions sont relevées séparément : la plus récente fait foi.
   const releve = [candidat, ...propositionsDuCandidat(candidat.id)]
     .map((e) => e.derniere_verification)
@@ -210,6 +212,19 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
           {themes.length}. Un thème absent est une lacune de nos relevés, pas un silence du
           candidat.
         </p>
+
+        {liste && (
+          <Link
+            href={`/candidats/${candidat.id}/mesures/`}
+            className="carte flex min-h-11 items-center justify-between gap-4 p-4 font-semibold"
+          >
+            <span>
+              Voir toutes les mesures de son programme ({liste.mesures.length}
+              {!liste.complet && liste.total_annonce !== null && ` sur ${liste.total_annonce}`})
+            </span>
+            <span aria-hidden="true">→</span>
+          </Link>
+        )}
 
         {couverts.length > 2 && (
           <nav aria-label="Aller à un thème" className="flex flex-wrap gap-2">

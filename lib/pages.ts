@@ -2,7 +2,9 @@ import {
   candidats,
   candidatsDuParti,
   documentsDuCandidat,
+  getCandidat,
   getParti,
+  listesMesures,
   getTheme,
   partis,
   propositionsDuCandidat,
@@ -273,6 +275,23 @@ function construire(): FichePage[] {
     ),
 
     ...candidats.map(ficheCandidat),
+
+    ...listesMesures.map((l): FichePage => {
+      const nom = nomComplet(getCandidat(l.candidat_id)!);
+      const nombre = compter(l.mesures.length, 'mesure', 'mesures');
+      return {
+        chemin: `/candidats/${l.candidat_id}/mesures/`,
+        titre: `${nom} : les ${nombre} de son programme`,
+        description: `Les ${nombre} relevées dans le programme de ${nom} pour la présidentielle de 2027, résumées simplement et classées par sujet, avec le lien vers chaque source.`,
+        court: 'Toutes les mesures',
+        parent: `/candidats/${l.candidat_id}/`,
+        vignette: {
+          etiquette: 'Programme',
+          titre: `${nom} : ${nombre}`,
+          lignes: ['Résumées simplement, classées par sujet.'],
+        },
+      };
+    }),
 
     ...partis.map((p): FichePage => {
       const membres = candidatsDuParti(p.id);

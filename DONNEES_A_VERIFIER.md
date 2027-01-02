@@ -1545,3 +1545,12 @@ Non lus, car YouTube a demandé une vérification anti-robot : Grand Jury du 1er
 vidéo de candidature du 22 octobre. À chercher là : OTAN, retraites, 35 heures, ISF, régularisations.
 Justice des mineurs : elle veut rapprocher la peine du jugement, sans dire qu'un mineur doit être
 puni comme un adulte. Case laissée vide.
+
+## Listes complètes des mesures (2 janvier 2027)
+
+- **Jean-Luc Mélenchon** : pas de liste complète. Son site refuse la lecture automatique.
+  À relever si quelqu’un ouvre le programme dans un navigateur.
+- **Raphaël Glucksmann** : un seul document programme publié, sur le climat et l’énergie. Les autres parties sont annoncées.
+- **Joël Chevé** : seule la version résumée du projet a été lue.
+- **Éric Zemmour, Delphine Batho, Fabien Roussel** : leurs sites ne publient que des priorités ou des premières propositions.
+- Ces listes reprennent ce que le candidat écrit. Elles ne disent pas si une mesure est possible ni combien elle coûte.

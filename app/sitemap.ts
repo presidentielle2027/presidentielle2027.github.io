@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { questionnaireActif, questionsActives } from '@/lib/test';
 import { cheminsFamilles } from '@/lib/pages';
-import { candidats, derniereMiseAJour, partis, themes } from '@/lib/data';
+import { candidats, derniereMiseAJour, listesMesures, partis, themes } from '@/lib/data';
 
 export const dynamic = 'force-static';
 
@@ -36,6 +36,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...candidats.map((c) => ({
       url: url(`candidats/${c.id}/`),
       lastModified: new Date(c.derniere_verification),
+      priority: 0.6,
+    })),
+    ...listesMesures.map((l) => ({
+      url: url(`candidats/${l.candidat_id}/mesures/`),
+      lastModified: new Date(l.derniere_verification),
       priority: 0.6,
     })),
     ...questionsActives().map(({ question }) => ({

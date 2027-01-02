@@ -796,3 +796,70 @@ export const Candidats = z.array(Candidat);
 export const Themes = z.array(Theme);
 export const Propositions = z.array(Proposition);
 export const Questions = z.array(Question);
+
+/* ------------------------------------------------ mesures des programmes */
+
+/**
+ * Rubriques de la liste complète des mesures. Les douze thèmes du site n'en
+ * couvrent pas tous les sujets : culture, outre-mer ou animaux ont la leur.
+ */
+export const LIBELLES_RUBRIQUE = {
+  animaux: 'Animaux',
+  culture: 'Culture, médias et sport',
+  defense: 'Défense',
+  ecologie: 'Écologie, énergie et agriculture',
+  economie: 'Économie et travail',
+  education: 'Éducation et formation',
+  europe: 'Europe',
+  fiscalite: 'Impôts et budget',
+  immigration: 'Immigration',
+  institutions: 'Institutions et État',
+  logement: 'Logement',
+  monde: 'Monde',
+  numerique: 'Numérique et recherche',
+  'pouvoir-d-achat': 'Pouvoir d’achat',
+  retraites: 'Retraites',
+  sante: 'Santé',
+  securite: 'Sécurité et justice',
+  solidarites: 'Solidarités et famille',
+  territoires: 'Territoires et outre-mer',
+} as const;
+
+export type Rubrique = keyof typeof LIBELLES_RUBRIQUE;
+
+export const RUBRIQUES = Object.keys(LIBELLES_RUBRIQUE) as [Rubrique, ...Rubrique[]];
+
+/** Une mesure du programme, résumée par nous, avec l'adresse où la lire. */
+export const MesureRecensee = z
+  .object({
+    id: z.string().min(1),
+    rubrique: z.enum(RUBRIQUES),
+    resume: z.string().min(15).max(175).regex(/\.$/),
+    url: z.string().url(),
+    /** Numéro dans le programme, quand le candidat numérote ses mesures. */
+    repere: z.string().min(1).nullable(),
+  })
+  .strict();
+
+export const ListeMesures = z
+  .object({
+    candidat_id: Slug,
+    /** Vrai si toutes les mesures du document ont été relevées. */
+    complet: z.boolean(),
+    /** Nombre annoncé ou numéroté par le candidat, s'il existe. */
+    total_annonce: z.number().int().positive().nullable(),
+    note: z.string().min(10).nullable(),
+    documents: z.array(Source).min(1),
+    derniere_verification: DateISO,
+    mesures: z.array(MesureRecensee).min(1),
+  })
+  .strict()
+  .refine((l) => new Set(l.mesures.map((m) => m.id)).size === l.mesures.length, 'Mesure en doublon')
+  .refine(
+    (l) => l.total_annonce === null || !l.complet || l.total_annonce === l.mesures.length,
+    'Une liste dite complète doit compter toutes les mesures annoncées',
+  );
+
+export type ListeMesures = z.infer<typeof ListeMesures>;
+
+export const ListesMesures = z.array(ListeMesures);
