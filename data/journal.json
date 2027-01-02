@@ -1,6 +1,19 @@
 [
   {
     "date": "2027-01-02",
+    "resume": "Ajout de la liste des mesures de Jean-Luc Mélenchon. Correction de ses fiches éducation et logement d’après son programme.",
+    "fichiers": [
+      "data/mesures.json",
+      "data/propositions.json",
+      "data/questions.json",
+      "data/candidats.json",
+      "data/documents.json",
+      "data/themes.json"
+    ],
+    "commit": "a175a45c30"
+  },
+  {
+    "date": "2027-01-02",
     "resume": "Ajout des listes complètes de mesures de treize autres candidats.",
     "fichiers": [
       "data/mesures.json"
