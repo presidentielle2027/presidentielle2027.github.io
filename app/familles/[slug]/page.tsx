@@ -66,11 +66,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
           candidats ont déclaré</strong>. Elle ne dit pas ce que la famille « pense » :
           l’appartenance n’implique aucun accord entre ses membres. Le regroupement est une
           convention de ce site, bâtie sur les nuances du ministère de l’Intérieur -{' '}
-          <span className="whitespace-nowrap">{NUANCES[f.famille]}</span> - et détaillée dans la{' '}
-          <Link href="/methodologie/" className="lien">
-            méthodologie
-          </Link>
-          .
+          <span className="whitespace-nowrap">{NUANCES[f.famille]}</span>.
         </p>
       </header>
 

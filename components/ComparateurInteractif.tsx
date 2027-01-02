@@ -467,11 +467,7 @@ export default function ComparateurInteractif({
               Un thème n’est dit comparable que si deux candidats au moins ont avancé un chiffre
               sur la même grandeur. Sinon, le tableau le dit : il juxtapose deux textes, et c’est
               au lecteur de les lire. Ce repère annonçait auparavant que les positions étaient
-              « formulées différemment » - vrai sur chaque ligne, donc sans valeur.{' '}
-              <Link href="/methodologie/#comparateur" className="lien">
-                Pourquoi si peu de thèmes sont comparables
-              </Link>
-              .
+              « formulées différemment » - vrai sur chaque ligne, donc sans valeur.
             </p>
           </section>
         </>

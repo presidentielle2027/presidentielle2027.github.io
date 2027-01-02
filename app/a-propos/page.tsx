@@ -41,10 +41,6 @@ export default function PageAPropos() {
             <Link href="/test/" className="lien">Le questionnaire</Link> : votre avis sur des
             mesures concrètes, puis les candidats dont vous êtes proche.
           </li>
-          <li>
-            <Link href="/journal/" className="lien">Le journal</Link> : chaque mise à jour, avec sa
-            date.
-          </li>
         </ul>
       </section>
 
@@ -108,21 +104,6 @@ export default function PageAPropos() {
           - en indiquant si possible la page concernée et la source qui établit la correction.
           Une correction sourcée est appliquée ; une correction non sourcée est discutée.
         </p>
-        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Les limites déjà connues sont tenues à jour dans{' '}
-          <a
-            href={`${DEPOT}/blob/main/DONNEES_A_VERIFIER.md`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="lien"
-          >
-            DONNEES_A_VERIFIER.md
-            <span aria-hidden="true"> ↗</span>
-            <span className="sr-only"> (nouvelle fenêtre)</span>
-          </a>{' '}
-          : contradictions entre sources, champs non renseignés, sources à remplacer. Les y lire
-          avant de signaler évite les doublons.
-        </p>
       </section>
 
       <section aria-labelledby="comment" className="max-w-2xl space-y-3">
@@ -130,7 +111,7 @@ export default function PageAPropos() {
           Comment les données sont collectées
         </h2>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Les positions sont relevées dans les programmes, sur les sites de campagne et dans la presse, puis résumées avec l’aide d’une intelligence artificielle (Claude). Chaque position garde le lien vers sa source. Le détail est dans la <Link href="/methodologie/" className="lien">méthodologie</Link>.
+          Les positions sont relevées dans les programmes, sur les sites de campagne et dans la presse, puis résumées avec l’aide d’une intelligence artificielle (Claude). Chaque position garde le lien vers sa source.
         </p>
       </section>
 
@@ -143,9 +124,6 @@ export default function PageAPropos() {
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis). L’hébergeur peut tenir des journaux de connexion.
-        </p>
-        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Les portraits viennent de Wikimedia Commons, sauf huit : une image de vidéo YouTube sous licence libre, une photo d’un site de campagne qui permet la reproduction et six photos publiées avec autorisation. L’origine et les conditions d’utilisation sont indiquées pour chacune. Pour une demande de retrait, passez par le dépôt.
         </p>
       </section>
     </div>

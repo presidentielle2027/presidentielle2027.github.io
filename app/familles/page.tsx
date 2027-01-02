@@ -24,11 +24,7 @@ export default function PageFamilles() {
         </p>
         <p className="max-w-2xl note text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           <strong className="font-semibold">Ces regroupements sont une convention de ce site</strong>,
-          construite à partir des nuances du ministère de l’Intérieur et expliquée dans la{' '}
-          <Link href="/methodologie/" className="lien">
-            méthodologie
-          </Link>
-          . Ces pages décrivent qui est dans une famille et ce que ses membres disent. Elles ne
+          construite à partir des nuances du ministère de l’Intérieur. Ces pages décrivent qui est dans une famille et ce que ses membres disent. Elles ne
           définissent pas ce qu’une famille « pense » : appartenir à la même famille n’implique
           aucun accord, et deux candidats peuvent annoncer le même chiffre pour des raisons
           opposées.

@@ -84,12 +84,7 @@ export default function PageProgrammes() {
           dans le fichier lui-même.
         </p>
         <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
-          Plusieurs documents ont été écartés pour cette seule raison : ils dataient d’un autre
-          scrutin.{' '}
-          <Link href="/methodologie/#documents" className="lien">
-            La méthodologie
-          </Link>{' '}
-          dit lesquels, et pourquoi.
+          Plusieurs documents ont été écartés parce qu’ils dataient d’un autre scrutin.
         </p>
       </section>
 

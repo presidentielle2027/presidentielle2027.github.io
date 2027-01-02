@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Questionnaire from '@/components/Questionnaire';
 import { getCandidat, getParti, getTheme } from '@/lib/data';
 import { idsEnLice, questionnaireActif, questionsActives } from '@/lib/test';
@@ -29,10 +28,7 @@ export default function PageTest() {
       <section className="max-w-2xl space-y-4">
         <h1 className="titre-page">Le questionnaire n’est pas disponible</h1>
         <p className="leading-relaxed">
-          Trop peu de positions sont documentées pour calculer un résultat sérieux.{' '}
-          <Link href="/methodologie/#test" className="lien">
-            Voir la méthode
-          </Link>
+          Trop peu de positions sont documentées pour calculer un résultat sérieux.
         </p>
       </section>
     );

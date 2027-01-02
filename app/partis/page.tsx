@@ -17,12 +17,8 @@ export default function PagePartis() {
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="titre-page">Partis</h1>
         <p className="max-w-2xl text-sm text-encre-700 dark:text-encre-300">
-          Ordre alphabétique. La famille politique sert de repère pour le filtre des candidats ;
-          sa construction est expliquée dans la{' '}
-          <Link href="/methodologie/" className="underline underline-offset-2">
-            méthodologie
-          </Link>
-          .
+          Ordre alphabétique. La famille politique sert de repère pour le filtre des candidats.
+          Elle est construite à partir des nuances du ministère de l’Intérieur.
         </p>
       </header>
 

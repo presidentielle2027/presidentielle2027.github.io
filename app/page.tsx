@@ -221,10 +221,7 @@ export default function Accueil() {
         </ul>
         <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
           Ordre alphabétique. La liste officielle sera connue après le dépôt des parrainages. Le
-          nombre de positions reflète nos relevés, pas la richesse d’un programme.{' '}
-          <Link href="/methodologie/" className="lien">
-            Notre méthode
-          </Link>
+          nombre de positions reflète nos relevés, pas la richesse d’un programme.
         </p>
       </section>
 

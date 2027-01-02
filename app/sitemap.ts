@@ -22,9 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'videos/',
     'familles/',
     'comparateur/',
-    'methodologie/',
     'a-propos/',
-    'journal/',
   ];
 
   return [

@@ -477,9 +477,7 @@ Même structure, même niveau de détail et même ton factuel pour tous les
 candidats ; ordre alphabétique partout ; aucun classement éditorial. Le
 comparateur signale des divergences **structurelles** - positions renseignées
 formulées différemment, valeurs chiffrées qui diffèrent - et ne calcule aucun
-score de proximité (seul le questionnaire en calcule un) ni aucun placement sur un axe. La page Méthodologie du site
-expose ces règles, la correspondance entre nuances officielles et familles
-politiques, et les limites connues.
+score de proximité (seul le questionnaire en calcule un) ni aucun placement sur un axe.
 
 Les couleurs de parti sont un repère : une forme et un libellé portent toujours
 la même information. Les portraits viennent de Wikimedia Commons, librement

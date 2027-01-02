@@ -15,9 +15,7 @@ const GROUPES = [
   {
     titre: 'Comprendre le site',
     liens: [
-      { href: '/methodologie/', libelle: 'Méthodologie et limites' },
       { href: '/a-propos/', libelle: 'À propos, signaler une erreur' },
-      { href: '/journal/', libelle: 'Journal des données' },
     ],
   },
 ];
@@ -47,20 +45,6 @@ export default function PiedDePage() {
                   </Link>
                 </li>
               ))}
-              {groupe.titre === 'Comprendre le site' && (
-                <li>
-                  <a
-                    href="https://github.com/presidentielle2027/presidentielle2027.github.io"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="lien inline-block py-1.5"
-                  >
-                    Code et données
-                    <span aria-hidden="true"> ↗</span>
-                    <span className="sr-only"> (nouvelle fenêtre)</span>
-                  </a>
-                </li>
-              )}
             </ul>
           </nav>
         ))}

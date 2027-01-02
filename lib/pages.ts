@@ -241,17 +241,6 @@ function construire(): FichePage[] {
       },
     ),
     simple(
-      '/methodologie/',
-      'Méthodologie',
-      'Méthodologie et sources',
-      'Sources, règles de rédaction, critères d’inclusion et limites connues des données publiées sur ce site.',
-      {
-        etiquette: 'Méthodologie',
-        titre: 'Comment ce site est fait',
-        lignes: ['Sources, règles de rédaction et limites connues.'],
-      },
-    ),
-    simple(
       '/a-propos/',
       'À propos',
       'À propos du site',
@@ -260,17 +249,6 @@ function construire(): FichePage[] {
         etiquette: 'À propos',
         titre: 'Qui publie ce site',
         lignes: ['Et comment signaler une erreur.'],
-      },
-    ),
-    simple(
-      '/journal/',
-      'Journal',
-      'Journal des mises à jour',
-      'Ce qui a changé dans les données du site, à quelle date, et le lien vers la modification.',
-      {
-        etiquette: 'Le journal',
-        titre: 'Ce qui a changé, et quand',
-        lignes: ['Chaque modification des données est publique.'],
       },
     ),
 
