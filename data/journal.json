@@ -1,6 +1,16 @@
 [
   {
     "date": "2027-01-02",
+    "resume": "Nouvelle question « Pour ou contre » : le droit de vote dès 16 ans, avec huit réponses vérifiées",
+    "fichiers": [
+      "data/questions.json",
+      "data/propositions.json",
+      "data/themes.json"
+    ],
+    "commit": "06e2c38dbe"
+  },
+  {
+    "date": "2027-01-02",
     "resume": "Relecture complète de cinq pages de programme signalées comme réécrites (republicains.fr, attalpresident.fr) : mesures inchangées, seuls des blocs annexes avaient changé.",
     "fichiers": [
       "data/propositions.json"
